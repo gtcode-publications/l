@@ -2299,7 +2299,7 @@ body::before,
   color: var(--theme-muted);
 }
 
-.record-docket-strip time {
+.record-hero-copy .home-account-meta time {
   white-space: nowrap;
 }
 

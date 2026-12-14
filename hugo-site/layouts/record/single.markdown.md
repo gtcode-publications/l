@@ -4,6 +4,8 @@
 {{ partial "repos-source.html" $active.RawContent }}
 {{- else -}}# {{ .LinkTitle }}
 
+Published {{ .Date.Format "January 2, 2006" }} · Updated {{ .Lastmod.Format "January 2, 2006" }}
+
 **{{ .Params.account_title }}**
 
 *{{ .Params.account_description }}*

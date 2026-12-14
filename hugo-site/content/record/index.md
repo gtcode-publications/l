@@ -71,6 +71,7 @@ structured_data_graph:
       headline: "The Record: Threats, Attacks, and Official Misconduct"
       description: >-
         Ekewaka Lono names the people involved in reported death threats, attacks, courtroom interference, blocked police reports, and failed oversight in Hawaiʻi.
+      datePublished: "2026-11-21T00:00:00-10:00"
       dateModified: "2026-12-13T00:00:00-10:00"
       inLanguage: en-US
       isPartOf:

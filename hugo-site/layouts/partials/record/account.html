@@ -18,13 +18,16 @@
       <div class="record-hero-copy ou-feature-panel-copy">
         <p class="ou-section-label">Oahu Underground · Independent investigative reporting from Hawaiʻi by {{ partial "author/byline.html" . }}</p>
         <h1 id="home-account-title">{{ .LinkTitle }}</h1>
+        <p class="home-account-meta">
+          Published <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time> ·
+          Updated <time datetime="{{ $updated.Format "2006-01-02" }}">{{ $updated.Format "January 2, 2006" }}</time>
+        </p>
         <p class="record-subtitle">{{ .Params.account_title }}</p>
         <p class="home-account-intro">{{ .Params.account_description }}</p>
         <ul class="record-docket-strip" role="list">
           <li>25 entries</li>
           <li>2015–2026</li>
           <li>HPD 22-353421 / 22-365099</li>
-          <li>Updated <time datetime="{{ $updated.Format "2006-01-02" }}">{{ $updated.Format "January 2, 2006" }}</time></li>
           <li><a href="#responses-and-corrections">Responses &amp; corrections</a></li>
         </ul>
       </div>

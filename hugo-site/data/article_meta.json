@@ -3576,6 +3576,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-05T01:06:44.812627+00:00"
   },
+  "news/ai-research/petabyte-scale-streaming-copy-from-amazon-s3-to-hugging-face-buckets": {
+    "slug": "news/ai-research/petabyte-scale-streaming-copy-from-amazon-s3-to-hugging-face-buckets",
+    "meta_description": "Today we introduce hf-s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket . You can start it from a terminal...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets\",\n  \"description\": \"Today we introduce hf-s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket . You can start it from a terminal...\",\n  \"datePublished\": \"2026-12-14T03:17:38.659991+00:00\",\n  \"dateModified\": \"2026-12-14T03:17:38.659991+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/hf-s3ream\"\n  },\n  \"url\": \"https://huggingface.co/blog/hf-s3ream\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:17:57.555195+00:00"
+  },
   "news/ai-research/phonon-tts-now-speaks-15-languages": {
     "slug": "news/ai-research/phonon-tts-now-speaks-15-languages",
     "meta_description": "In October earlier this year, we released Phonon , a small text-to-speech (TTS) model that runs on your own device. Since then the Phonon models...",
@@ -5598,6 +5605,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Amazon Uncovers Attacks Exploited Cisco ISE and Citrix NetScaler as Zero-Day Flaws\",\n  \"description\": \"Amazon's threat intelligence team disclosed that it observed an advanced threat actor exploiting two then-zero-day security flaws in Cisco Identity Service Engine (ISE) and Citrix NetScaler ADC products as part of attacks designed to deliver custom malware.\",\n  \"datePublished\": \"2025-11-13T15:28:40+00:00\",\n  \"dateModified\": \"2025-11-13T15:28:40+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"\"\n    }\n  },\n  \"mainEntityOfPage\": \"https://thehackernews.com/2025/11/amazon-uncovers-attacks-exploited-cisco.html\",\n  \"sameAs\": \"https://thehackernews.com/2025/11/amazon-uncovers-attacks-exploited-cisco.html\"\n}",
     "agent_callout": "",
     "generated_at": "2025-11-13T15:29:30.940813+00:00"
+  },
+  "news/ai-security/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc": {
+    "slug": "news/ai-security/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc",
+    "meta_description": "After rumors of a major encryption attack, Anthropic released research on an AI-discovered quantum attack against the math behind NIST’s main...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC\",\n  \"description\": \"After rumors of a major encryption attack, Anthropic released research on an AI-discovered quantum attack against the math behind NIST’s main...\",\n  \"datePublished\": \"2026-12-14T03:17:23.405733+00:00\",\n  \"dateModified\": \"2026-12-14T03:17:23.405733+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc\"\n  },\n  \"url\": \"https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:17:57.082835+00:00"
   },
   "news/ai-security/an-abandoned-cdn-domain-was-re-registered-thousands-of-sites-still-call-it": {
     "slug": "news/ai-security/an-abandoned-cdn-domain-was-re-registered-thousands-of-sites-still-call-it",
@@ -8440,6 +8454,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"E4del and PINHOLE RATs Turn FTP Banners Into Dead Drops for Malware Commands\",\n  \"description\": \"Cybersecurity researchers are calling attention to a new campaign that employs FTP banners as dead drop resolvers ( DDRs ) to deliver two...\",\n  \"datePublished\": \"2026-09-26T20:05:05.143832+00:00\",\n  \"dateModified\": \"2026-09-26T20:05:05.143832+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/08/e4del-and-pinhole-rats-turn-ftp-banners.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/08/e4del-and-pinhole-rats-turn-ftp-banners.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-09-26T20:06:09.186713+00:00"
+  },
+  "news/ai-security/easydns-data-breach-impacts-customer-information": {
+    "slug": "news/ai-security/easydns-data-breach-impacts-customer-information",
+    "meta_description": "Canadian domain registrar and DNS/web hosting provider easyDNS has disclosed a data breach impacting customer AWS keys and other information.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"easyDNS Data Breach Impacts Customer Information\",\n  \"description\": \"Canadian domain registrar and DNS/web hosting provider easyDNS has disclosed a data breach impacting customer AWS keys and other information.\",\n  \"datePublished\": \"2026-12-14T03:17:22.626742+00:00\",\n  \"dateModified\": \"2026-12-14T03:17:22.626742+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/easydns-data-breach-impacts-customer-information\"\n  },\n  \"url\": \"https://www.securityweek.com/easydns-data-breach-impacts-customer-information\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:17:56.697656+00:00"
   },
   "news/ai-security/ec-council-expands-ai-certification-portfolio-to-strengthen-u-s-ai-workforce-readiness-and-security": {
     "slug": "news/ai-security/ec-council-expands-ai-certification-portfolio-to-strengthen-u-s-ai-workforce-readiness-and-security",
@@ -15560,6 +15581,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-06T21:51:29.936311+00:00"
   },
+  "news/ai-security/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation": {
+    "slug": "news/ai-security/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation",
+    "meta_description": "A threat actor stole over 50,000 credentials in a fully automated operation exploiting the React2Shell vulnerability, CloudSEK reports.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation\",\n  \"description\": \"A threat actor stole over 50,000 credentials in a fully automated operation exploiting the React2Shell vulnerability, CloudSEK reports.\",\n  \"datePublished\": \"2026-12-14T03:17:23.676719+00:00\",\n  \"dateModified\": \"2026-12-14T03:17:23.676719+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation\"\n  },\n  \"url\": \"https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:17:55.364199+00:00"
+  },
   "news/ai-security/react2shell-exploitation-delivers-crypto-miners-and-new-malware-across-multiple-sectors": {
     "slug": "news/ai-security/react2shell-exploitation-delivers-crypto-miners-and-new-malware-across-multiple-sectors",
     "meta_description": "React2Shell continues to witness heavy exploitation, with threat actors leveraging the maximum-severity security flaw in React Server Components...",
@@ -15608,6 +15636,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Recent UnrealIRCd Vulnerability Exploited in Attacks\",\n  \"description\": \"Threat actors started exploiting a high-severity vulnerability in the open source Internet Relay Chat (IRC) server UnrealIRCd one day after public...\",\n  \"datePublished\": \"2026-11-16T18:53:47.433683+00:00\",\n  \"dateModified\": \"2026-11-16T18:53:47.433683+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/recent-unrealircd-vulnerability-exploited-in-attacks\"\n  },\n  \"url\": \"https://www.securityweek.com/recent-unrealircd-vulnerability-exploited-in-attacks\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-16T18:54:16.906757+00:00"
+  },
+  "news/ai-security/reclaiming-ai-for-the-public-good": {
+    "slug": "news/ai-security/reclaiming-ai-for-the-public-good",
+    "meta_description": "This essay originally appeared as part of a round table discussion in The MIT Press . How do we ensure AI strengthens human agency and democracy...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Reclaiming AI for the Public Good\",\n  \"description\": \"This essay originally appeared as part of a round table discussion in The MIT Press . How do we ensure AI strengthens human agency and democracy...\",\n  \"datePublished\": \"2026-12-14T03:17:22.077083+00:00\",\n  \"dateModified\": \"2026-12-14T03:17:22.077083+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:17:56.279890+00:00"
   },
   "news/ai-security/reconstructing-ai-agent-activity-two-new-scripts-for-forensic-review-thu-oct-8th": {
     "slug": "news/ai-security/reconstructing-ai-agent-activity-two-new-scripts-for-forensic-review-thu-oct-8th",
@@ -18002,6 +18037,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Two Ivanti EPMM Zero-Day RCE Flaws Actively Exploited, Security Updates Released\",\n  \"description\": \"Ravie Lakshmanan Jan 30, 2026 Vulnerability / Enterprise Security Ivanti has rolled out security updates to address two security flaws impacting...\",\n  \"datePublished\": \"2026-01-30T08:15:12.919428+00:00\",\n  \"dateModified\": \"2026-01-30T08:15:12.919428+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/01/two-ivanti-epmm-zero-day-rce-flaws.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/01/two-ivanti-epmm-zero-day-rce-flaws.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:29.162235+00:00"
+  },
+  "news/ai-security/typo3-cms-vulnerability-exploited-in-attacks": {
+    "slug": "news/ai-security/typo3-cms-vulnerability-exploited-in-attacks",
+    "meta_description": "The US cybersecurity agency CISA on Monday warned federal agencies of the in-the-wild exploitation of a vulnerability in the Typo3 open source...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Typo3 CMS Vulnerability Exploited in Attacks\",\n  \"description\": \"The US cybersecurity agency CISA on Monday warned federal agencies of the in-the-wild exploitation of a vulnerability in the Typo3 open source...\",\n  \"datePublished\": \"2026-12-14T03:17:23.101119+00:00\",\n  \"dateModified\": \"2026-12-14T03:17:23.101119+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks\"\n  },\n  \"url\": \"https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:17:55.800997+00:00"
   },
   "news/ai-security/u-k-sanctions-cryptomus-for-ru-money-laundering": {
     "slug": "news/ai-security/u-k-sanctions-cryptomus-for-ru-money-laundering",
