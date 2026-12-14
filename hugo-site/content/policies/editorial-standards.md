@@ -3,11 +3,11 @@ exception: true
 title: "Editorial Standards"
 description: "How Oahu Underground by GTCode handles sourcing, verification, and publication updates."
 date: 2026-02-14
-lastmod: "2026-12-13"
+lastmod: "2026-12-14"
 type: "policies"
 # Contributor workflow: docs/investigations-editorial-workflow.md
 outputs: ["HTML", "Markdown"]
-modified_display: "December 13, 2026"
+modified_display: "December 14, 2026"
 ---
 
 # Editorial Standards
@@ -55,7 +55,13 @@ The Nod is the sole narrative account of the December 2, 2022 signal, denial, an
 
 Direct phrasing identifies the source as firsthand evidence; it does not convert firsthand testimony into independent corroboration or an adjudicated finding.
 
-**Updated:** December 13, 2026.
+## Questions and answers
+
+[The Record](/record/#questions-the-named-people-and-institutions-should-answer) collects the full requests for answers and records by person, institution and decision. Each investigation makes its own case. We keep the author’s testimony, accusations, decisive questions and demands for accountability beside the evidence. Links take readers to the full requests. The article itself explains the legal argument, the investigative steps and what the evidence can establish.
+
+[Responses and corrections](/record/#responses-and-corrections) gives readers one place to follow material replies and corrections. We correct errors wherever they appear and reserve dated correction notices for substantive changes to earlier claims or retractions. New evidence and additions carry the article’s update date.
+
+**Updated:** December 14, 2026.
 
 ## Source Archive Policy
 

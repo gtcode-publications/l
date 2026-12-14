@@ -615,6 +615,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-08T00:22:46.312646+00:00"
   },
+  "news/ai-research/bair-at-cdc-2026": {
+    "slug": "news/ai-research/bair-at-cdc-2026",
+    "meta_description": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15â18, 2026, at the Hilton Hawaiian Village in Honolulu, HawaiÊ»i,...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"BAIR at CDC 2026\",\n  \"description\": \"The 65th IEEE Conference on Decision and Control (CDC) takes place December 15â18, 2026, at the Hilton Hawaiian Village in Honolulu, HawaiÊ»i,...\",\n  \"datePublished\": \"2026-12-14T22:17:41.331488+00:00\",\n  \"dateModified\": \"2026-12-14T22:17:41.331488+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026\"\n  },\n  \"url\": \"https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T22:18:07.214536+00:00"
+  },
   "news/ai-research/bair-at-corl-2026": {
     "slug": "news/ai-research/bair-at-corl-2026",
     "meta_description": "Junyi Zhang, Jiaxin Ge, Hanjun Yoo, Letian Fu, Zihan Yang, Yaowei Liu, Raj Saravanan, Shaofeng Yin, Justin Yu, Dantong Niu, Zirui Wang, Roei...",
@@ -922,6 +929,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency\",\n  \"description\": \"[](https://www.radixark.com/images/daisyrose-27b/hero.png) Today we are releasing DaisyRose-27B , RadixArk’s first model, built on Qwen3.\",\n  \"datePublished\": \"2026-11-19T01:44:07.973753+00:00\",\n  \"dateModified\": \"2026-11-19T01:44:07.973753+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin\"\n  },\n  \"url\": \"https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-19T01:44:32.948956+00:00"
+  },
+  "news/ai-research/dan-huttenlocher-to-step-down-as-dean-of-the-mit-schwarzman-college-of-computing": {
+    "slug": "news/ai-research/dan-huttenlocher-to-step-down-as-dean-of-the-mit-schwarzman-college-of-computing",
+    "meta_description": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing\",\n  \"description\": \"As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly...\",\n  \"datePublished\": \"2026-12-14T22:17:40.582524+00:00\",\n  \"dateModified\": \"2026-12-14T22:17:40.582524+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214\"\n  },\n  \"url\": \"https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T22:18:07.981996+00:00"
   },
   "news/ai-research/daniela-rus-receives-bavarian-minister-president-s-high-tech-prize": {
     "slug": "news/ai-research/daniela-rus-receives-bavarian-minister-president-s-high-tech-prize",
@@ -1293,6 +1307,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Fine-tuning a 350M Model for Better Structured Outputs in 100 GRPO Steps\",\n  \"description\": \"This guide is a fully public, inexpensive recipe for making a small model substantially better at structured-output compliance. We fine-tune LFM2.\",\n  \"datePublished\": \"2026-10-03T05:01:04.716468+00:00\",\n  \"dateModified\": \"2026-10-03T05:01:04.716468+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/grpo-with-trl-ifstruct\"\n  },\n  \"url\": \"https://huggingface.co/blog/grpo-with-trl-ifstruct\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-03T05:02:06.477493+00:00"
+  },
+  "news/ai-research/finite-difference-flow-optimization-rl-post-training-for-flow-based-image-generators": {
+    "slug": "news/ai-research/finite-difference-flow-optimization-rl-post-training-for-flow-based-image-generators",
+    "meta_description": "This post originally appeared on David McAllister's blog . Epoch 0 Epoch 50 Results from before and after our human preference RL post-training.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators\",\n  \"description\": \"This post originally appeared on David McAllister's blog . Epoch 0 Epoch 50 Results from before and after our human preference RL post-training.\",\n  \"datePublished\": \"2026-12-14T22:17:42.347271+00:00\",\n  \"dateModified\": \"2026-12-14T22:17:42.347271+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://bair.berkeley.edu/blog/2026/12/13/fdfo\"\n  },\n  \"url\": \"https://bair.berkeley.edu/blog/2026/12/13/fdfo\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T22:18:06.409445+00:00"
   },
   "news/ai-research/fluid-natural-voice-translation-with-gemini-3-5-live-translate": {
     "slug": "news/ai-research/fluid-natural-voice-translation-with-gemini-3-5-live-translate",
@@ -3653,6 +3674,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-08T05:00:16.140484+00:00"
   },
+  "news/ai-research/programmatic-inference-compiling-requests-into-self-verifying-programs": {
+    "slug": "news/ai-research/programmatic-inference-compiling-requests-into-self-verifying-programs",
+    "meta_description": "Granite technology demonstration · IBM Research A language model can get the substance of a request right and still miss a checkable requirement.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Programmatic Inference: Compiling Requests into Self-Verifying Programs\",\n  \"description\": \"Granite technology demonstration · IBM Research A language model can get the substance of a request right and still miss a checkable requirement.\",\n  \"datePublished\": \"2026-12-14T22:17:42.970802+00:00\",\n  \"dateModified\": \"2026-12-14T22:17:42.970802+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/ibm-research/programmatic-inference\"\n  },\n  \"url\": \"https://huggingface.co/blog/ibm-research/programmatic-inference\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T22:18:06.804292+00:00"
+  },
   "news/ai-research/protecting-people-from-harmful-manipulation": {
     "slug": "news/ai-research/protecting-people-from-harmful-manipulation",
     "meta_description": "As AI models get better at holding natural conversations, we must examine how these interactions affect people and society.",
@@ -3897,6 +3925,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Scaling Indic Pretraining: 2.8 Trillion Tokens and an Open Data Generation Pipeline\",\n  \"description\": \"Native-script data for 22 languages, romanized data for twelve, and a reusable GPU-accelerated pipeline for translation, quality assessment, and...\",\n  \"datePublished\": \"2026-10-17T22:10:52.059045+00:00\",\n  \"dateModified\": \"2026-10-17T22:10:52.059045+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/nvidia/scaling-indic-pretraining\"\n  },\n  \"url\": \"https://huggingface.co/blog/nvidia/scaling-indic-pretraining\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-17T22:11:41.307244+00:00"
+  },
+  "news/ai-research/scaling-laws-for-rosetta-neurons-universality-superposition-and-specialization": {
+    "slug": "news/ai-research/scaling-laws-for-rosetta-neurons-universality-superposition-and-specialization",
+    "meta_description": "This post originally appeared on Amil Dravidâs blog . Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization\",\n  \"description\": \"This post originally appeared on Amil Dravidâs blog . Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta...\",\n  \"datePublished\": \"2026-12-14T22:17:41.896176+00:00\",\n  \"dateModified\": \"2026-12-14T22:17:41.896176+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling\"\n  },\n  \"url\": \"https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T22:18:07.589270+00:00"
   },
   "news/ai-research/scaling-up-reinforcement-learning-for-traffic-smoothing-a-100-av-highway-deployment": {
     "slug": "news/ai-research/scaling-up-reinforcement-learning-for-traffic-smoothing-a-100-av-highway-deployment",
@@ -5101,6 +5136,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"A few notes on AWS Nitro Enclaves: KMS integration\",\n  \"description\": \"Nitro Enclaves and Key Management Service (KMS) feel like a natural fit: since the KMS can verify attestation documents generated by the enclaves,...\",\n  \"datePublished\": \"2026-08-25T18:44:59.386762+00:00\",\n  \"dateModified\": \"2026-08-25T18:44:59.386762+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://blog.trailofbits.com/2026/08/05/a-few-notes-on-aws-nitro-enclaves-kms-integration\"\n  },\n  \"url\": \"https://blog.trailofbits.com/2026/08/05/a-few-notes-on-aws-nitro-enclaves-kms-integration\"\n}",
     "agent_callout": "",
     "generated_at": "2026-08-25T18:46:34.165646+00:00"
+  },
+  "news/ai-security/a-few-words-about-johannes-and-the-internet-storm-center-tue-dec-1st": {
+    "slug": "news/ai-security/a-few-words-about-johannes-and-the-internet-storm-center-tue-dec-1st",
+    "meta_description": "As some of you may already know, Dr. Johannes Ullrich will be stepping down as the director of the Internet Storm Center at the end of this year.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)\",\n  \"description\": \"As some of you may already know, Dr. Johannes Ullrich will be stepping down as the director of the Internet Storm Center at the end of this year.\",\n  \"datePublished\": \"2026-12-14T22:17:20.962472+00:00\",\n  \"dateModified\": \"2026-12-14T22:17:20.962472+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33564\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33564\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T22:18:05.154194+00:00"
   },
   "news/ai-security/a-little-bit-pivoting-what-web-shells-are-attackers-looking-for-tue-apr-7th": {
     "slug": "news/ai-security/a-little-bit-pivoting-what-web-shells-are-attackers-looking-for-tue-apr-7th",
@@ -7852,6 +7894,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Critical FortiMail Zero-Day Flaw Exploited in Attacks Allows Unauthenticated Arbitrary File Writes\",\n  \"description\": \"Ravie Lakshmanan Oct 02, 2026 Vulnerability / Enterprise Security The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Thursday,...\",\n  \"datePublished\": \"2026-10-07T03:43:23.062359+00:00\",\n  \"dateModified\": \"2026-10-07T03:43:23.062359+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/10/critical-fortimail-zero-day-flaw.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/10/critical-fortimail-zero-day-flaw.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-07T03:44:36.500908+00:00"
+  },
+  "news/ai-security/critical-fortinet-flaw-allowing-unauthenticated-code-execution-under-active-exploitation": {
+    "slug": "news/ai-security/critical-fortinet-flaw-allowing-unauthenticated-code-execution-under-active-exploitation",
+    "meta_description": "Ravie Lakshmanan Dec 10, 2026 Network Security / Vulnerability A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation\",\n  \"description\": \"Ravie Lakshmanan Dec 10, 2026 Network Security / Vulnerability A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come...\",\n  \"datePublished\": \"2026-12-14T22:17:24.544522+00:00\",\n  \"dateModified\": \"2026-12-14T22:17:24.544522+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T22:18:05.616060+00:00"
   },
   "news/ai-security/critical-gnu-inetutils-telnetd-flaw-lets-attackers-bypass-login-and-gain-root-access": {
     "slug": "news/ai-security/critical-gnu-inetutils-telnetd-flaw-lets-attackers-bypass-login-and-gain-root-access",
@@ -11850,6 +11899,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:40.722920+00:00"
   },
+  "news/ai-security/isc-stormcast-for-tuesday-december-1st-2026-https-isc-sans-edu-podcastdetail-10198-tue-dec-1st": {
+    "slug": "news/ai-security/isc-stormcast-for-tuesday-december-1st-2026-https-isc-sans-edu-podcastdetail-10198-tue-dec-1st",
+    "meta_description": "ISC Stormcast For Tuesday, December 1st, 2026 &lt;https://isc.sans.edu/podcastdetail/10198&gt;",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)\",\n  \"description\": \"ISC Stormcast For Tuesday, December 1st, 2026 &lt;https://isc.sans.edu/podcastdetail/10198&gt;\",\n  \"datePublished\": \"2026-12-14T22:17:23.877594+00:00\",\n  \"dateModified\": \"2026-12-14T22:17:23.877594+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33560\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33560\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T22:18:06.040864+00:00"
+  },
   "news/ai-security/isc-stormcast-for-tuesday-december-9th-2025-https-isc-sans-edu-podcastdetail-9730": {
     "slug": "news/ai-security/isc-stormcast-for-tuesday-december-9th-2025-https-isc-sans-edu-podcastdetail-9730",
     "meta_description": "ISC Stormcast For Tuesday, December 9th, 2025",
@@ -15097,6 +15153,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Palo Alto Fixes GlobalProtect DoS Flaw That Can Crash Firewalls Without Login\",\n  \"description\": \"Jan 15, 2026 Ravie Lakshmanan Network Security / Vulnerability Palo Alto Networks has released security updates for a high-severity security flaw...\",\n  \"datePublished\": \"2026-01-15T10:15:12.877229+00:00\",\n  \"dateModified\": \"2026-01-15T10:15:12.877229+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/01/palo-alto-fixes-globalprotect-dos-flaw.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/01/palo-alto-fixes-globalprotect-dos-flaw.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:16.560398+00:00"
+  },
+  "news/ai-security/palo-alto-networks-warns-of-exploited-pan-os-saml-flaw-that-can-disrupt-firewalls": {
+    "slug": "news/ai-security/palo-alto-networks-warns-of-exploited-pan-os-saml-flaw-that-can-disrupt-firewalls",
+    "meta_description": "Ravie Lakshmanan Dec 10, 2026 Network Security / Vulnerability Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls\",\n  \"description\": \"Ravie Lakshmanan Dec 10, 2026 Network Security / Vulnerability Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS...\",\n  \"datePublished\": \"2026-12-14T22:17:25.060686+00:00\",\n  \"dateModified\": \"2026-12-14T22:17:25.060686+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T22:18:04.784430+00:00"
   },
   "news/ai-security/palo-alto-pan-os-flaw-under-active-exploitation-enables-remote-code-execution": {
     "slug": "news/ai-security/palo-alto-pan-os-flaw-under-active-exploitation-enables-remote-code-execution",
@@ -19227,6 +19290,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"WhatsApp Worm Spreads Astaroth Banking Trojan Across Brazil via Contact Auto-Messaging\",\n  \"description\": \"Jan 08, 2026 Ravie Lakshmanan Malware / Financial Crime Cybersecurity researchers have disclosed details of a new campaign that uses WhatsApp as a...\",\n  \"datePublished\": \"2026-01-08T21:28:28.663849+00:00\",\n  \"dateModified\": \"2026-01-08T21:28:28.663849+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/01/whatsapp-worm-spreads-astaroth-banking.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/01/whatsapp-worm-spreads-astaroth-banking.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:52.419941+00:00"
+  },
+  "news/ai-security/when-a-significant-cryptographic-weakness-is-not-a-critical-cyber-security-issue-tue-dec-1st": {
+    "slug": "news/ai-security/when-a-significant-cryptographic-weakness-is-not-a-critical-cyber-security-issue-tue-dec-1st",
+    "meta_description": "Over the past couple of months, we’ve seen quite a few examples of AI-assisted research yielding results, which had previously eluded human...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"When a \\\"significant\\\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)\",\n  \"description\": \"Over the past couple of months, we’ve seen quite a few examples of AI-assisted research yielding results, which had previously eluded human...\",\n  \"datePublished\": \"2026-12-14T22:17:22.394789+00:00\",\n  \"dateModified\": \"2026-12-14T22:17:22.394789+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33562\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33562\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T22:18:04.369127+00:00"
   },
   "news/ai-security/when-an-ai-agent-goes-wrong-can-you-stop-it": {
     "slug": "news/ai-security/when-an-ai-agent-goes-wrong-can-you-stop-it",
@@ -23484,6 +23554,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:16.245597+00:00"
   },
+  "news/comp-journalism/once-upon-a-paywall-a-fairy-tale-of-ai-fair-use-and-journalism": {
+    "slug": "news/comp-journalism/once-upon-a-paywall-a-fairy-tale-of-ai-fair-use-and-journalism",
+    "meta_description": "The year is 2026, and the scraper agent spawned by Black Hole 5.8 , the latest frontier model from the AI tech giant, Free Agent , was making its...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Once upon a paywall: A fairy tale of AI, fair use, and journalism\",\n  \"description\": \"The year is 2026, and the scraper agent spawned by Black Hole 5.8 , the latest frontier model from the AI tech giant, Free Agent , was making its...\",\n  \"datePublished\": \"2026-12-14T22:17:58.092688+00:00\",\n  \"dateModified\": \"2026-12-14T22:17:58.092688+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/once-upon-a-paywall-a-fairy-tale-of-ai-fair-use-and-journalism\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/once-upon-a-paywall-a-fairy-tale-of-ai-fair-use-and-journalism\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T22:18:08.851315+00:00"
+  },
   "news/comp-journalism/one-in-five-britons-now-using-ai-to-access-news": {
     "slug": "news/comp-journalism/one-in-five-britons-now-using-ai-to-access-news",
     "meta_description": "Daily time spent with news in UK. Source: Ofcom News Report Around one in five people in the UK say they now use AI apps as a source of news.",
@@ -23819,6 +23896,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Prospect CEO Mark Beard leaving to join Ireland’s Business Post\",\n  \"description\": \"Prospect chief executive Mark Beard. Picture: Prospect Publishing Mark Beard is stepping down as chief executive of current affairs magazine...\",\n  \"datePublished\": \"2026-04-02T12:15:58.883014+00:00\",\n  \"dateModified\": \"2026-04-02T12:15:58.883014+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/the-wire/media-jobs-uk-news/prospect-ceo-mark-beard-leaving-to-join-irelands-business-post\"\n  },\n  \"url\": \"https://pressgazette.co.uk/the-wire/media-jobs-uk-news/prospect-ceo-mark-beard-leaving-to-join-irelands-business-post\"\n}",
     "agent_callout": "",
     "generated_at": "2026-04-02T12:16:13.765735+00:00"
+  },
+  "news/comp-journalism/protect-what-your-neighborhood-knows-for-whoever-comes-next": {
+    "slug": "news/comp-journalism/protect-what-your-neighborhood-knows-for-whoever-comes-next",
+    "meta_description": "Picture your neighborhood. The old greenhouse by the cemetery. Neighbors unloading vegetables in a church basement. The teacher who’s taught...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Protect what your neighborhood knows, for whoever comes next\",\n  \"description\": \"Picture your neighborhood. The old greenhouse by the cemetery. Neighbors unloading vegetables in a church basement. The teacher who’s taught...\",\n  \"datePublished\": \"2026-12-14T22:17:57.226555+00:00\",\n  \"dateModified\": \"2026-12-14T22:17:57.226555+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/protect-what-your-neighborhood-knows-for-whoever-comes-next\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/protect-what-your-neighborhood-knows-for-whoever-comes-next\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T22:18:10.083397+00:00"
   },
   "news/comp-journalism/protein-grams-and-retirement-plans-service-journalism-enters-its-next-era": {
     "slug": "news/comp-journalism/protein-grams-and-retirement-plans-service-journalism-enters-its-next-era",
@@ -24618,6 +24702,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:25.136001+00:00"
   },
+  "news/comp-journalism/the-fractional-news-leader-is-coming": {
+    "slug": "news/comp-journalism/the-fractional-news-leader-is-coming",
+    "meta_description": "There was a recurring sketch on the ’90s comedy show “In Living Color” featuring a family of Caribbean immigrants whose patriarch routinely...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The fractional news leader is coming\",\n  \"description\": \"There was a recurring sketch on the ’90s comedy show “In Living Color” featuring a family of Caribbean immigrants whose patriarch routinely...\",\n  \"datePublished\": \"2026-12-14T22:17:56.350516+00:00\",\n  \"dateModified\": \"2026-12-14T22:17:56.350516+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-fractional-news-leader-is-coming\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-fractional-news-leader-is-coming\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T22:18:08.389345+00:00"
+  },
   "news/comp-journalism/the-golden-age-wasnt-so-golden": {
     "slug": "news/comp-journalism/the-golden-age-wasnt-so-golden",
     "meta_description": "People have felt grave doubts about the press long before the Internet or social media, at times when politics was polarized and at times when it...",
@@ -24814,6 +24905,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-02T16:16:08.147864+00:00"
   },
+  "news/comp-journalism/the-year-journalism-builds-its-own-tech-stack": {
+    "slug": "news/comp-journalism/the-year-journalism-builds-its-own-tech-stack",
+    "meta_description": "This is the year journalism takes back control over the infrastructure it relies on and the year journalism gains a whole new audience.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The year journalism builds its own tech stack\",\n  \"description\": \"This is the year journalism takes back control over the infrastructure it relies on and the year journalism gains a whole new audience.\",\n  \"datePublished\": \"2026-12-14T22:17:57.696460+00:00\",\n  \"dateModified\": \"2026-12-14T22:17:57.696460+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-year-journalism-builds-its-own-tech-stack\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-year-journalism-builds-its-own-tech-stack\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T22:18:09.734409+00:00"
+  },
   "news/comp-journalism/these-16-new-journalism-jobs-could-help-publishers-future-proof-their-newsrooms": {
     "slug": "news/comp-journalism/these-16-new-journalism-jobs-could-help-publishers-future-proof-their-newsrooms",
     "meta_description": "Ten years ago, the phrase “chatbots with specific character voices” would not have appeared in a journalism job posting. But here we are in 2026,...",
@@ -24848,6 +24946,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Thomson Reuters boss says AI licensing deals only involve archive text\",\n  \"description\": \"Steve Hasker, president and CEO, Thomson Reuters, speaking at the Truth Tellers Summit in London on Wednesday 6 May 2026.\",\n  \"datePublished\": \"2026-05-15T02:03:53.874613+00:00\",\n  \"dateModified\": \"2026-05-15T02:03:53.874613+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/publishers/wires_and_agencies/thomson-reuters-boss-says-ai-licensing-deals-only-involve-archive-text\"\n  },\n  \"url\": \"https://pressgazette.co.uk/publishers/wires_and_agencies/thomson-reuters-boss-says-ai-licensing-deals-only-involve-archive-text\"\n}",
     "agent_callout": "",
     "generated_at": "2026-05-15T02:04:11.764805+00:00"
+  },
+  "news/comp-journalism/those-in-power-will-say-journalists-are-a-threat-to-security-the-opposite-is-true": {
+    "slug": "news/comp-journalism/those-in-power-will-say-journalists-are-a-threat-to-security-the-opposite-is-true",
+    "meta_description": "Across the world, we have seen a troubling trend take hold that we only expect to intensify in 2027: journalists branded as threats to national...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Those in power will say journalists are a threat to security. The opposite is true\",\n  \"description\": \"Across the world, we have seen a troubling trend take hold that we only expect to intensify in 2027: journalists branded as threats to national...\",\n  \"datePublished\": \"2026-12-14T22:17:56.901115+00:00\",\n  \"dateModified\": \"2026-12-14T22:17:56.901115+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/those-in-power-will-say-journalists-are-a-threat-to-security-the-opposite-is-true\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/those-in-power-will-say-journalists-are-a-threat-to-security-the-opposite-is-true\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T22:18:09.266827+00:00"
   },
   "news/comp-journalism/tikok-will-serve-ads-alongside-mail-and-metro-videos-in-uk-first-deal": {
     "slug": "news/comp-journalism/tikok-will-serve-ads-alongside-mail-and-metro-videos-in-uk-first-deal",

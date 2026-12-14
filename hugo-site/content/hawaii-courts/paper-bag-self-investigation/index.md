@@ -7,14 +7,14 @@ seo_title: "Hawaii AG, SB2107, and SIPD: The Paper Bag Inquiry"
 subtitle: "Closed Loop Part II on special counsel authority and executive self-investigation limits"
 description: "Public records compare AG testimony on SB2107 with later statements in the $35,000 paper bag inquiry and map executive-branch self-investigation limits."
 date: 2026-02-20
-lastmod: 2026-11-21
+lastmod: "2026-12-14"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "February 20, 2026"
-modified_display: "November 21, 2026"
+modified_display: "December 14, 2026"
 
 # SEO & Indexing
 canonical: "https://gtcode.com/hawaii-courts/paper-bag-self-investigation/"
@@ -56,7 +56,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2026-02-20T00:00:00Z"
-article_modified_time: "2026-11-21T00:00:00-10:00"
+article_modified_time: "2026-12-14T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Closed Loop"
@@ -106,7 +106,7 @@ structured_data_graph:
       url: "https://gtcode.com/hawaii-courts/paper-bag-self-investigation/"
       image: "https://gtcode.com/img/ou-paper-bag-og-1200x630.jpg"
       datePublished: "2026-02-20T00:00:00Z"
-      dateModified: "2026-11-21T00:00:00-10:00"
+      dateModified: "2026-12-14T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -192,7 +192,7 @@ This article draws on public records, federal filings, official statements, legi
 
 ### I. The Process Design
 
-This is Part II of The Closed Loop. [Part I](/hawaii-courts/zero-commission-judicial-conduct/) examined the judicial branch, where the Supreme Court appoints all seven Commission on Judicial Conduct members. From FY 2018–2019 through FY 2023–2024, the annual reports listed every processed complaint as dismissed; FY 2022–2023 reported zero processed complaints. The [FY 2024–2025 report](https://www.courts.state.hi.us/wp-content/uploads/2026/04/AR-24-25.pdf) listed 11 complaints processed, 6 dismissed, and 5 pending at year-end.
+This is Part II of The Closed Loop. [Part I](/hawaii-courts/zero-commission-judicial-conduct/) examines the judicial branch, where the Supreme Court appoints all seven members of the Commission on Judicial Conduct. From FY 2018–2019 through FY 2023–2024 the [Commission’s tables](/hawaii-courts/zero-commission-judicial-conduct/#exhibit-commission-on-judicial-conduct--complaint-data-fy-20172025) list 40 complaints processed and 40 dismissed. The [FY 2024–2025 report](https://www.courts.state.hi.us/wp-content/uploads/2026/04/AR-24-25.pdf#page=2) listed 11 complaints processed, 6 dismissed and 5 pending at year-end. The [FY 2025–2026 report](https://www.courts.state.hi.us/wp-content/uploads/2026/11/AR-25-26.pdf#page=2) says the Commission disposed of all five carryovers. Neither table tells a complainant who examined the evidence or why a particular file was closed.
 
 [Rule 8.4](https://www.courts.state.hi.us/wp-content/uploads/2025/10/rsch.htm) keeps complaint-stage proceedings and records confidential, subject to specified disclosures if formal discipline begins. [OIP Opinion F22-02](https://ags.hawaii.gov/oip/f22-02/) upheld denial of a date-stamped complaint copy under UIPA in that case. Part I also examines appointments, disclosure of conflicts, and complaint outcomes.
 

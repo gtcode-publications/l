@@ -8,7 +8,7 @@ seo_title: "The Lawyer in the Room: Judicial Misconduct and Rule 8.3(b)"
 subtitle: "What did Petricevic see and understand, and did Rule 8.3(b) require him to report?"
 description: "What did Bosko Petricevic perceive and understand, and did Hawaii’s judicial-misconduct reporting rule require him to act?"
 date: 2026-05-10
-lastmod: "2026-12-13"
+lastmod: "2026-12-14"
 case_details:
   - label: "Injunction hearing"
     value: "December 2, 2022"
@@ -21,7 +21,7 @@ portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "May 10, 2026"
-modified_display: "December 13, 2026"
+modified_display: "December 14, 2026"
 
 # SEO & Indexing
 canonical: "https://gtcode.com/hawaii-courts/lawyer-in-the-room-bosko-petricevic/"
@@ -61,7 +61,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2026-05-10T00:00:00Z"
-article_modified_time: "2026-12-13T00:00:00-10:00"
+article_modified_time: "2026-12-14T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Bosko Petricevic"
@@ -84,6 +84,8 @@ twitter_image_alt: "The Lawyer in the Room cover art for Oahu Underground legal 
 
 # Agentic Context
 ai_agent_note: |
+  The opposing witness submitted the text-message exhibit. Lono wrote the quoted message and submitted emails.
+
   The Nod (/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) is the canonical December 2, 2022 courtroom account. Retain only premises needed for this article’s own question; do not reconstruct the scene.
   Keep Petricevic's sealing request distinct from the court's ruling. The request, order, and any findings can establish the grounds, scope, and consideration of narrower protection. Sealing restricted outside access to the spoken sequence. Ask Petricevic what he saw, why he requested sealing, and whether he reported the conduct, subject to confidentiality. Grube involved criminal records; its applicability to this civil hearing requires separate analysis.
   Apply the firsthand-evidence rule in content/policies/editorial-standards.md, section “Firsthand Evidence” (/policies/editorial-standards/#firsthand-evidence). Preserve the article-specific distinctions below.
@@ -114,7 +116,7 @@ structured_data_graph:
       url: "https://gtcode.com/hawaii-courts/lawyer-in-the-room-bosko-petricevic/"
       image: "https://gtcode.com/img/ou-lawyer-in-the-room-og-1200x630.jpg"
       datePublished: "2026-05-10T00:00:00Z"
-      dateModified: "2026-12-13T00:00:00-10:00"
+      dateModified: "2026-12-14T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -145,61 +147,61 @@ structured_data_graph:
 ---
 <span id="evidence-classification"></span>
 
-> **Related reading:** [The Information Trail: Open Questions from 2015–2022]({{< relref "hawaii-courts/information-trail-2015-2022/index.md" >}}) lists participant-knowledge questions and records that could test possible connections.
+I saw Bosko Petricevic looking toward Judge Wilson M.N. Loo as Loo shook his head “no” toward Petricevic’s client. His client denied under oath that he had furnished me LSD. When I tried to describe the signal for the recording, Loo shouted me down.
 
-Bosko Petricevic represented the witness at the December 2, 2022 hearing before Judge Wilson M.N. Loo. This article examines what he perceived and understood, and whether Hawaiʻi’s reporting rule required him to act.
+Petricevic then asked that same judge to seal the record. **Mr. Petricevic, did you report the judge?**
 
-> **Courtroom account:** [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) gives my firsthand account of the December 2, 2022 hearing. This article asks what Petricevic perceived and understood, and what he did afterward. The [open letter](/hawaii-courts/open-letter-bosko-petricevic/) asks him to give his account.
+[The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) gives my account of the December 2, 2022 hearing. My [open letter](/hawaii-courts/open-letter-bosko-petricevic/) asks Petricevic to give his. [The Information Trail](/hawaii-courts/information-trail-2015-2022/) examines the separate question of what each participant knew before the hearing.
 
-Hawaiʻi Rule of Professional Conduct 8.3(b) requires a lawyer who knows of a judicial-conduct violation raising a substantial question as to the judge’s fitness for office to inform an appropriate authority. Rule 8.3(c) excludes information protected by Rule 1.6 from required disclosure.[^1] Whether Petricevic had actual knowledge, whether the conduct met the seriousness threshold, and whether disclosure was permitted determine whether he had a reporting duty. A violation also requires proof that the required report was not made.
+Hawaiʻi Rule of Professional Conduct 8.3(b) requires a lawyer who knows of a judicial-conduct violation raising a substantial question as to the judge’s fitness for office to inform an appropriate authority. Rule 8.3(c) excludes information protected by Rule 1.6 from required disclosure.[^1]
 
-I have seen no report by Petricevic to the Commission or another appropriate authority. Did he report what he saw? The recipient, date, and any confidential intake record could answer that question through authorized review.
+I have seen no report by Petricevic to the Commission or another appropriate authority. If he made one, identify the [recipient, date and intake record](/record/#questions-petricevic) for authorized review.
 
-## The Stress Test
+## Two questions about knowledge {#the-stress-test}
 
-The legal stress test assumes that the conduct described in [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) constituted intentional judicial interference and that Petricevic perceived and understood it. Those are separate propositions to establish, not conclusions supplied by his presence.
+**What did Petricevic know about his client’s answer?** I asked the question on cross-examination. His client submitted the text-message exhibit. I wrote “I took the acid” and submitted emails. Mr. Petricevic, what did the complete exchange tell you about the transfer inside Stonefish Grill? When your client denied it under oath, did you know he was lying?
 
-On those assumptions, the intentional shaping of sworn testimony presents a serious judicial-fitness question. Whether counsel violated a reporting duty still depends on actual knowledge, Rule 8.3(c), and whether a required report was made. Crediting my visual account does not alone resolve those separate questions.
+Who handed up the exhibit is only the beginning. Under Rule 3.3(a)(2), a lawyer may not knowingly withhold a material fact from the court when disclosure is necessary to avoid assisting a client’s criminal or fraudulent act. Rule 3.3(a)(4) prohibits knowingly offering false evidence. If counsel later learns that material evidence he offered was false, he must take the remedial steps reasonably necessary to rectify the consequences.[^1]
+
+Comment 5 addresses false evidence offered by the client. Once the lawyer ascertains that material evidence is false, he should press the client to correct it immediately. If persuasion fails, he must act.[^1]
+
+This was a civil injunction hearing. Comment 6 explains the general rule outside the defense of a criminal accused. When disclosure is necessary to correct a client’s deception, counsel must disclose it to the court or the other party.[^1]
+
+Comment 11 describes the usual course after false testimony, beginning with a private effort to persuade the client. If that fails, counsel should seek withdrawal if it would remedy the situation. If withdrawal is impossible or would leave the problem unresolved, counsel should disclose the matter to the court. Under Rule 3.3(b), the duties continue through the end of the proceeding even when compliance requires disclosure otherwise protected by Rule 1.6(a).[^1]
+
+**What did you know, when did you know it, and what did you do to correct the record while the case was still open?**
+
+**What did Petricevic know about Loo’s conduct?** He could recognize a judge directing an answer without knowing what happened inside Stonefish Grill. For Rule 8.3(b), ask what he understood about the movement, what he heard when Loo interrupted me, and whether he knew of a violation serious enough to call Loo’s fitness into question. Assess what he could disclose under Rule 8.3(c) separately.[^1]
 
 ## The Rule Is Limited, But This Report Is Serious
 
 Rule 8.3(b) is intentionally limited. Hawaiʻi’s own comment to Rule 8.3 explains that requiring lawyers to report every rules violation would be unenforceable. The rule reaches only those offenses that a self-regulating profession must vigorously endeavor to prevent, and “substantial” refers to the seriousness of the possible offense, not the amount of evidence available to the lawyer. [^1] The ABA commentary to Model Rule 8.3 tracks the same limiting principle. [^2]
 
-That limitation matters. A lawyer need not report every sharp remark, every impatient ruling, every evidentiary mistake, or every instance of judicial discourtesy. Rule 8.3(b) should not become a weapon for relitigating adverse rulings through bar complaints.
-
-The signal I saw Loo give the sworn witness and his interruption when I tried to put it on the record raise the fitness question. This article examines whether Petricevic knew of that conduct and what duties followed.
+I watched a judge give a sworn witness the answer to my question. The witness gave that answer. The judge then silenced me when I tried to describe what he had just done. **If directing sworn testimony does not raise a substantial question about a judge’s fitness, what does?**
 
 ## The Knowledge Question
 
-Rule 8.3(b) requires actual knowledge. That is a mental-state requirement, but it does not require an ulterior purpose, agreement, intent to conceal, or intent to assist. Presence and line of sight establish an opportunity to perceive; they do not alone establish knowledge. [^1]
+[I saw Petricevic facing the bench](/record/#account-14). Rule 1.0(f) permits an inference of actual knowledge from the circumstances.[^1] **Weigh the entire sequence. You don’t need an admission from Petricevic.**
 
-The inquiry is whether Mr. Petricevic perceived the gesture, understood it as communicating a desired answer to the witness, and had actual knowledge of conduct constituting a judicial violation serious enough to raise a substantial question as to fitness for office. A reporting-duty finding does not depend on his admitting that knowledge or reciting a particular rule number. If the alleged signal did not occur, it cannot supply the predicate; if counsel lacked actual knowledge, this reporting theory fails.
-
-I watched Loo turn toward the witness, look directly at him, and make a broad, side-to-side “no” signal before the witness answered. [I saw Petricevic facing the bench and looking toward Loo](/record/#account-14) at that moment. [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) gives the full courtroom sequence. What Petricevic saw, heard, and understood are questions for him and the people who were present.
-
-Hawaiʻi's Rule 1.0(f) defines knowledge as actual knowledge that may be inferred from circumstances. The relevant circumstances include the sequence, timing, participants' positions, the question and answer, and the immediate attempt to describe the gesture on the record. Petricevic was looking toward Loo during the signal and later requested sealing. Ask him what he saw, what he understood, and why he requested the seal. [^1]
-
-The argument depends on actual perception and actual understanding shown by surrounding circumstances, not negligence-style “should have known” reasoning or sealing alone. If the surrounding circumstances show actual perception and actual understanding, the rule does not require him to admit that knowledge before the duty can be analyzed.
+I saw him looking toward Loo. His client gave the answer I saw Loo signal. Loo stopped me from describing it. Petricevic then asked Loo to seal the record. Ask each man separately when Loo turned, which way he moved his head and when the answer came. Play my unfinished sentence and Loo’s response. Compare what Petricevic says he understood with the view from his seat, the words he heard and what he did next.
 
 HRPC Rule 8.4(f) separately prohibits knowingly assisting a judge in conduct violating judicial-conduct rules or other law. A sealing request or post-event concealment alone does not establish knowing assistance. [^1]
 
 ## Judicial Signaling to a Witness Is a Fitness Problem
 
-The Hawaiʻi Revised Code of Judicial Conduct Rule 1.2 requires conduct promoting confidence in judicial independence, integrity, and impartiality; Rule 2.2 requires fair and impartial performance of judicial duties; and Rule 2.6 protects the right to be heard according to law. A judge who intentionally communicates a desired answer to a sworn witness on a material question would implicate the core duties of impartiality and fairness and present a serious judicial-fitness question. An interruption matters insofar as evidence shows it prevented a lawful attempt to preserve the reported conduct; an interruption alone does not establish such a violation. [^3]
+A judge who directs a witness’s answer takes part in shaping the evidence. Rule 1.2 of the Hawaiʻi Revised Code of Judicial Conduct requires conduct promoting confidence in judicial independence, integrity and impartiality. Rule 2.2 requires fair and impartial performance of judicial duties. Rule 2.6 protects the right to be heard according to law.[^3]
 
-The Code defines impropriety to include conduct that materially impairs a judge’s independence, integrity, impartiality, temperament, or fitness to fulfill judicial duties. It defines impartiality as the absence of bias or prejudice and the maintenance of an open mind, and it treats knowledge as actual knowledge that may be inferred from circumstances. Judicial signaling to a sworn witness about a material answer, if supported by outside review, would strike directly at those definitions. [^3]
-
-A judge who intentionally directs a witness’s answer takes part in shaping the evidence. If the cutoff was intended to prevent preservation of the signal, it also bears on interference with review. Intent requires evidence beyond the interruption itself.
+Consider the order of events. Loo faced the witness when he shook his head. He turned his authority on me when I tried to describe it. What reason did he have to stop me at precisely that point?
 
 ## The Right to Make the Record
 
-Courts recognize that judicial gestures, tone, and facial expressions can affect fairness without appearing in a transcript. In *Butler v. United States*, the D.C. Circuit held it was error to prevent defense counsel from particularizing objections to judicial gesticulation and facial expression for the record.[^4] The case illustrates the value of contemporaneous description; it does not establish a Hawaiʻi rule that every interruption forecloses all later preservation.
+Courts recognize that judicial gestures, tone, and facial expressions can affect fairness without appearing in a transcript. In *Butler v. United States*, the D.C. Circuit held it was error to prevent defense counsel from particularizing objections to judicial gesticulation and facial expression for the record.[^4] That is the practical problem I faced in Honolulu. How was I supposed to preserve a headshake on an audio recording if the judge would not let me describe it?
 
-A spoken description can preserve an account of visual conduct in audio and a transcript. Other lawful means of supplementing the record may remain available. Here, Loo stopped my immediate attempt.
+Hawaiʻi’s Principle 6 addresses the opportunity to make a complete and accurate record without unreasonable interruption. It states a professional expectation and creates no additional disciplinary ground.[^10] Loo stopped my immediate description. If anyone gave me another opportunity that day, identify where on the recording it happened.
 
 ## Nonverbal Witness Coaching Is Legally Cognizable
 
-Nonverbal signaling is not legally meaningless. Courts understand that nods, headshakes, and mouthed words can communicate.
+A yes-or-no question can be answered with a single movement of the head. That is why the direction of Loo’s movement and the instant he made it matter.
 
 An unpublished, nonprecedential Ninth Circuit table memorandum in *United States v. Flint* affirmed convictions against a sufficiency challenge where the record permitted an inference that a defendant encouraged perjury through a nod. The disposition proves neither what happened in the December 2, 2022 proceeding nor that every head movement is subornation. It illustrates how the circumstances can give a nod evidentiary meaning. [^5]
 
@@ -215,29 +217,25 @@ After the kick at Starbucks I wrote off the $200. On July 24 I demanded in writi
 
 Petricevic used [my ride past Long Bridge](/hawaii-courts/the-man-who-tried-to-run-me-down/#haleiwa-road) to make the same accusation in court. I was already on the path, pedaling toward Kaiaka. His client overtook me, slowed alongside me and growled. I called 911. I never got to answer Petricevic in court.
 
-Mr. Petricevic, where did I turn to follow your client? Where did I wait for him or change my speed or direction to pursue him? Name the witness or play the recording that shows me doing it.
+**I was riding ahead of the man I was supposedly following.** Mr. Petricevic, where did I turn, wait or change direction to pursue your client? [Identify the act you called stalking](/record/#questions-petricevic) and the evidence you put before the judge. Then point to where Loo let me answer you.
 
-On September 21 I was walking on Waialua Beach Road and his client passed going the other way. The [911 call about the ride](/hawaii-courts/the-report-numbers/#dispatch-only) came after I confirmed service. Play that call alongside Petricevic’s argument. Then play the remainder of the hearing and identify where Loo permitted me to answer that accusation. [I’ve asked him what evidence he relied on.](/hawaii-courts/open-letter-bosko-petricevic/#who-followed-whom)
+On September 21 I was walking on Waialua Beach Road and his client passed going the other way. The [911 call about the ride](/hawaii-courts/the-report-numbers/#dispatch-only) came after I confirmed service. The call can test the account he gave the judge. The recording of the hearing can establish where Loo cut me off. [I’ve asked him what evidence he relied on.](/hawaii-courts/open-letter-bosko-petricevic/#who-followed-whom)
 
 ## The Sealing Request Restricted Outside Review
 
 Before the hearing, Petricevic urged me to accept cross-injunctions. I refused. I wanted to testify. Later, [Petricevic asked for sealing](/record/#account-14) and Loo granted it. That order restricted outside access to the recording of counsel’s argument and [Loo’s interruption](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence).
 
-The request and the court’s ruling raise separate questions: what did Petricevic ask to seal, and why? What did the judge authorize, and what authority and findings supported it? Was narrower protection considered for the question, answer, attempted statement for the record, and interruption? The written or recorded request, docket entries, order, and any findings could supply those answers.
+The [sealing request, docket entries, order and findings](/record/#questions-sealing) could establish what Petricevic sought, what Loo authorized and whether the court considered narrower protection for the exchange I tried to preserve.
 
 In *Grube v. Trader*, the Hawaiʻi Supreme Court required specific justification and consideration of narrower alternatives to sealing criminal court records. Public access, it explained, protects against “unfairness, discrimination, undue leniency, favoritism, and incompetence.”[^7] The case supplies an analogy for this civil hearing, where public access also permits scrutiny of the judge’s conduct.
 
 ## The Commission's Jurisdictional Endpoint
 
-For alleged judicial misconduct, the Commission on Judicial Conduct was an appropriate authority while it retained jurisdiction. This article does not resolve whether a report to another authority could also satisfy Rule 8.3(b).
+I reported Loo to the Commission on Judicial Conduct immediately after the hearing. My report could never tell us whether the lawyer who faced the bench fulfilled his own duty.
 
-That matters because Hawaiʻi’s disciplinary system covers full-time and part-time judges, and RSCH Rule 8.2(b) provides that the Commission’s jurisdiction extends to reported conduct only if the conduct is reported no later than 90 days after the judge leaves office. [^8]
+The Commission’s jurisdiction extends to full-time and part-time judges. RSCH Rule 8.2(b) measures its 90-day reporting limit from the judge’s departure. HRPC Rule 8.3 sets no separate 90-day deadline for lawyers.[^1][^8]
 
-The ninety-day period runs from departure from office, not from the December 2022 hearing. Rule 8.3 itself states no fixed number of days for a lawyer to report; the Commission's jurisdictional endpoint is not a separate attorney disciplinary deadline. [^1] [^8]
-
-The later expiration of jurisdiction does not establish that Mr. Petricevic failed to report or caused the closure. Those conclusions would require evidence about whether reports were made and what review would otherwise have remained available.
-
-The “lawyer in the room” matters because a pro se litigant may not know the disciplinary architecture. A member of the public may not know the deadline. But a Hawaiʻi lawyer is an officer of the court operating inside the professional system. Rule 8.3(b) exists because lawyers are expected to act when they know judicial misconduct has crossed the line from ordinary error into a substantial fitness question.
+The Commission says it closed an earlier complaint for “insufficient evidence” in March 2023. Loo was still on the bench. The [Commission’s interview records](/record/#commission-decision) could show whether anyone asked the lawyer facing the bench what he saw. [The Zero Commission](/hawaii-courts/zero-commission-judicial-conduct/#who-listened) examines the Commission’s power to obtain the evidence.
 
 ## The Confidentiality Limitation
 
@@ -245,9 +243,7 @@ Rule 8.3(c) excludes information protected by Rule 1.6 from required disclosure.
 
 The confidentiality of a disciplinary recipient does not itself authorize disclosure. The inquiry requires identifying what information was protected and whether client consent, an applicable exception, or other legal authority permitted disclosure. Hawaiʻi's Rule 8.3 comment encourages lawyers to seek client consent where reporting would not substantially prejudice the client's interests. [^1]
 
-If Rule 1.6 barred disclosure, Rule 8.3 does not require a report revealing that information. The existence of some protected information does not itself answer whether a report could have been made without revealing that information; that too depends on the facts and Rule 1.6. If a lawful basis for disclosure existed, the knowledge and substantial-fitness requirements still determine whether reporting was mandatory. Public materials do not resolve those questions here.
-
-Neither Rule 8.3 nor Rule 1.6 imposes a requirement to create or publicly disclose a written ethics analysis. Rule 1.6 permits disclosure as necessary to obtain legal advice about compliance with the Rules. The absence of a publicly produced memorandum or an answer to the open letter does not establish a reporting violation. [^1]
+Loo made the gesture in front of us. The confidentiality issue turns on what Petricevic could disclose about the judge’s conduct without revealing protected information. Rule 1.6 permits disclosure as necessary to obtain legal advice about compliance.[^1]
 
 ## ABA Formal Opinion 522: Noncontrolling Guidance
 
@@ -255,71 +251,41 @@ ABA Formal Opinion 522 discusses Model Rule 8.3(b)’s knowledge and seriousness
 
 ## Why Lawyers Should Care
 
-The reported hearing and possible nonreporting raise a larger question about the conditions under which professional self-regulation means anything.
+I represented myself. The one lawyer I saw looking at the judge as he signaled represented the man who benefited. When I tried to describe the signal for the microphone, the judge stopped me. Then the lawyer asked for sealing and the judge granted it.
 
-Rule 8.3(b) exists because the legal profession cannot depend entirely on injured litigants to police judicial misconduct. A pro se party may not know the reporting architecture. A transcript may not capture visual misconduct. A sealed record may prevent public scrutiny. And a judge who controls the courtroom may also control whether the reported misconduct ever becomes reviewable.
-
-Hawaiʻi’s own comment to Rule 8.3 recognizes that reporting is especially important where the victim is unlikely to discover the offense. [^1] By analogy, the same institutional concern is implicated where alleged misconduct is discovered but the record structure makes external review unusually difficult.
-
-That is precisely when the lawyer’s role matters.
-
-The lawyer is a partisan advocate and an officer of the court operating inside a self-regulating profession. That status does not require him to disclose information protected by Rule 1.6 or become counsel for the opposing party. When a lawyer has actual knowledge of qualifying judicial misconduct and Rule 8.3(c) does not exclude the information from required disclosure, client advocacy does not excuse nonreporting.
-
-Nonreporting, if established, would therefore be a professional violation when those conditions are met. Some forms of judicial misconduct implicate the integrity of the legal system beyond the tactical interests of the parties; the reporting rule addresses that concern while preserving its express confidentiality limitation.
-
-Rule 8.3(b) matters most when reported judicial misconduct is fleeting, nonverbal, visual, beneficial to one side, and procedurally buried before review can occur.
-
-If the reporting rule has force anywhere, it has force there.
+Hawaiʻi’s comment to Rule 8.3 stresses the importance of reporting where the victim is unlikely to discover the offense.[^1] I discovered it. I tried to put it on the record. **What happens when the judge himself stops you?**
 
 ## The Scope of the Duty
 
-The potential duty was specific: to inform an appropriate authority if Mr. Petricevic had actual knowledge of judicial misconduct raising a substantial question as to fitness and Rule 8.3(c) did not exclude the information from required disclosure. That is a reporting obligation, not a separate duty to produce a written account of his ethics deliberations.
-
-That scope matters. Mr. Petricevic was not required to become opposing counsel to his own client. He was not required to concede his client lied. He was not required to accuse the judge in open court without first evaluating his duties. He was not required to prove a federal crime. He was not required to solve the institutional failures of Hawaiʻi judicial discipline by himself.
-
-The question is whether a lawyer who actually witnessed judicial signaling to a sworn witness could later treat that event as merely advantageous litigation noise. Rule 8.3(b) exists because some misconduct belongs to the legal system, not merely to the parties.
-
-That means the legally relevant question turns on whether the rule was triggered, not whether reporting would have been comfortable or tactically useful to his client.
-
-If the evidence establishes the judicial signaling, Mr. Petricevic's actual knowledge of qualifying judicial misconduct, and no Rule 8.3(c) barrier to the necessary disclosure, the reporting duty was triggered.
+If Petricevic knew of judicial misconduct raising a substantial question about Loo’s fitness and Rule 8.3(c) did not exclude the necessary disclosure, Rule 8.3(b) required him to inform an appropriate authority. His client’s advantage in the case supplies no exception. A reporting violation turns on whether he failed to make a required report.[^1]
 
 ## Records Needed {#limits-of-the-public-record}
 
-The reporting-duty analysis depends on what counsel saw and understood and whether Rule 1.6 barred an appropriate report. Public materials alone leave unresolved whether Mr. Petricevic saw the gesture, understood it as judicial signaling, had knowledge sufficient to trigger Rule 8.3(b), or could report without violating Rule 1.6. The analysis rests on the courtroom sequence, not on Mr. Petricevic's biography, employment history, or professional proximity to anyone else.
+For candor, identify what evidence Petricevic offered, what he learned about its truth during the proceeding and any steps he took to correct it. For reporting, compare his account of the judge’s conduct with the courtroom layout, the witness’s account, the audio, any contemporaneous notes and any report received by an appropriate authority. The sealing record bears on who could review that evidence.
 
 ### Public-Record Employment Timeline: Hawaiʻi Deputy Attorney General (2013–2019)
 
-Public records—including Mr. Petricevic's curriculum vitae on file with the Hawaiʻi Labor Relations Board—establish that Bosko Petricevic served as a Deputy Attorney General in the Employment Law Division of the Hawaiʻi Department of the Attorney General from June 2013 to March 2019.
-
-He had moved to private practice before the December 2, 2022 hearing before Judge Wilson Loo. These employment dates do not establish knowledge of the earlier prosecution or of Loo’s courtroom signal, and supply no independent element of this reporting-duty theory.
+Petricevic’s [2024 résumé on file with the Hawaiʻi Labor Relations Board](https://labor.hawaii.gov/hlrb/files/2024/01/Bosko-Petricevic-RESUME-2024.pdf) lists his service as a Deputy Attorney General in the Employment Law Division from June 2013 to March 2019. He was in private practice by the December 2, 2022 hearing.
 
 <span id="what-would-falsify-this"></span>
 
-Evidence that could materially weaken or defeat the reporting-duty theory includes sealed-record review showing a materially different audio sequence; court-file review showing absence of the described exhibit or a materially different exhibit; a full record showing an uninterrupted attempted record statement; contrary courtroom testimony supporting absence of the gesture, blocked line of sight, or lack of contextual understanding; evidence that Rule 1.6 barred the necessary disclosure; or evidence that a report satisfying Rule 8.3(b) was made to an appropriate authority. All eyewitness accounts, including mine, should be evaluated for specificity, opportunity to observe and line of sight, consistency with the audio and court file, and independent support.
-
-These are ways to test the investigative theory, not a burden on counsel to disprove it. A finding that Rule 8.3(b) was violated would require sufficient evidence of qualifying judicial misconduct, Mr. Petricevic's actual knowledge, a reporting obligation consistent with Rule 8.3(c), and failure to make the required report.
-
 ## Why This Is a Public-Accountability Issue
 
-A litigant without counsel may depend on someone else in the room to recognize and report serious judicial misconduct. Here, the potentially duty-bound lawyer represented the opposing party. [The Reporting Duty](/hawaii-courts/reporting-duty-hrpc-8-3b/#the-design-defect-in-hrpc-83b) examines that conflict in the reporting system. This article asks the narrower question: what did Petricevic perceive, what could he lawfully disclose, and was a required report made?
+[The Reporting Duty](/hawaii-courts/reporting-duty-hrpc-8-3b/#the-design-defect-in-hrpc-83b) examines a conflict built into professional self-regulation. The lawyer in the best position to report the judge can be the lawyer whose client just got the answer he needed.
 
 ## Conclusion
 
-This analysis rests on stated conditions.
+My [open letter](/hawaii-courts/open-letter-bosko-petricevic/) asks Petricevic what he saw. [My questions for him](/record/#questions-petricevic) go to what he understood and did next. **His client benefited from the judge’s intervention. That gave counsel no exemption from the reporting rule.** If Petricevic knew of a violation raising a substantial question about Loo’s fitness and Rule 8.3(c) did not exclude the information from required disclosure, he had to inform the appropriate authority.[^1]
 
-The duty turns on whether the judge intentionally communicated a desired answer to the sworn witness, whether Mr. Petricevic had actual knowledge of qualifying judicial misconduct, and whether Rule 8.3(c) excluded the information from required disclosure. A reporting violation also requires proof that the required report was not made.
+Where Rule 8.3(b) applies, the word is “shall.”[^1] If the rule has force anywhere, it has force in a courtroom where the judge silences the unrepresented litigant trying to document the judge’s own conduct.
 
-If the conditions triggering Rule 8.3(b) were met, the reporting duty was mandatory. The rule says “shall.” The Commission was a direct avenue for judicial-discipline review while jurisdiction remained open. Sealing restricted outside access, and departure from office limited that avenue's duration; neither establishes counsel's actual knowledge, nonreporting, or intent to conceal.
+**Chief Disciplinary Counsel, did your office investigate whether Petricevic met his duties of candor and reporting?** Rule 2.6(b)(1) of the Rules of the Supreme Court of Hawaiʻi requires you to investigate allegations of misconduct brought to your attention, whether by complaint or otherwise.[^11]
 
-That is the public-interest case.
-
-The [open letter](/hawaii-courts/open-letter-bosko-petricevic/) asks Mr. Petricevic what he saw.
-
-This article states the professional consequence if the knowledge, seriousness, and disclosure conditions were met and no required report was made.
+Establish what Petricevic knew, what he could lawfully disclose and whether he reported it. Identify who examined his conduct, what evidence they reviewed and what they decided. If nobody investigated, explain why. **If you found a violation, what disciplinary action followed? If you declined to act, on what grounds?**
 
 ## Sources and Notes
 
-[^1]: Hawaii State Judiciary, [Hawaiʻi Rules of Professional Conduct](https://www.courts.state.hi.us/wp-content/uploads/2024/09/hrpcond_ada.htm), Rules 1.0(f), 1.6, 8.3, 8.4(f), and Rule 8.3 comments. The knowledge, confidentiality, and reporting provisions relied on here were operative on December 2, 2022 and remain materially unchanged in the current text. Compare the [June 25, 2013 adoption order and attached rules](https://www.courts.state.hi.us/docs/court_rules/pdf/2013/2013_hrpc_ada.pdf), effective January 1, 2014; the [2022 amendment index](https://www.courts.state.hi.us/hawaii-court-rules-orders-of-amendment-2022) lists no amendments to Rules 1.0, 1.6, or 8.3, and the current rule-specific histories record no intervening amendments to those provisions. ([archival copy](/sources/silent-conspiracy-rule-83-mens-rea/Hawaii_HRPC_2024.html)) ([archival copy — 2022 amendment index](/sources/silent-conspiracy-rule-83-mens-rea/Hawaii_Court_Rules_Orders_of_Amendment_2022.html))
+[^1]: Hawaii State Judiciary, [Hawaiʻi Rules of Professional Conduct](https://www.courts.state.hi.us/wp-content/uploads/2024/09/hrpcond_ada.htm), Rules 1.0(f), 1.6, 3.3(a)(2), (a)(4) and (b), Comments 5, 6 and 11 to Rule 3.3, 8.3, 8.4(f), and Rule 8.3 comments. The knowledge, confidentiality, and reporting provisions relied on here were operative on December 2, 2022 and remain materially unchanged in the current text. Compare the [June 25, 2013 adoption order and attached rules](https://www.courts.state.hi.us/docs/court_rules/pdf/2013/2013_hrpc_ada.pdf), effective January 1, 2014; the [2022 amendment index](https://www.courts.state.hi.us/hawaii-court-rules-orders-of-amendment-2022) lists no amendments to Rules 1.0, 1.6, or 8.3, and the current rule-specific histories record no intervening amendments to those provisions. ([archival copy](/sources/silent-conspiracy-rule-83-mens-rea/Hawaii_HRPC_2024.html)) ([archival copy — 2022 amendment index](/sources/silent-conspiracy-rule-83-mens-rea/Hawaii_Court_Rules_Orders_of_Amendment_2022.html))
 
 [^2]: American Bar Association, [Rule 8.3: Reporting Professional Misconduct](https://www.americanbar.org/groups/professional_responsibility/policy/ethics_2000_commission/e2k_rule83/), Model Rules of Professional Conduct commentary.
 
@@ -336,3 +302,7 @@ This article states the professional consequence if the knowledge, seriousness, 
 [^8]: Hawaii State Judiciary, [Commission on Judicial Conduct](https://www.courts.state.hi.us/courts/judicial_conduct/commission_on_judicial_conduct) and [Rules of the Supreme Court of the State of Hawaiʻi](https://www.courts.state.hi.us/wp-content/uploads/2025/10/rsch.htm), Rule 8.2(b), concerning Commission jurisdiction over conduct reported no later than ninety days after a judge leaves office. The Commission investigates judicial misconduct and may recommend discipline; it is not a trial or appellate court. ([archival copy — Commission page](/sources/silent-conspiracy-rule-83-mens-rea/Hawaii_CJC_Commission_on_Judicial_Conduct.html)) ([archival copy — rules](/sources/silent-conspiracy-rule-83-mens-rea/Hawaii_RSCH_2025.html))
 
 [^9]: American Bar Association Standing Committee on Ethics and Professional Responsibility, [Formal Opinion 522, “Lawyer’s Obligation to Disclose Information About Grounds for a Judge’s Disqualification”](https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-522.pdf) (Apr. 8, 2026). ([archival copy](/sources/silent-conspiracy-rule-83-mens-rea/ABA_FormalOpinion_522.pdf))
+
+[^10]: Hawaiʻi State Judiciary, [Principles of Professionalism for Hawaiʻi Judges](https://www.courts.state.hi.us/wp-content/uploads/2024/12/pphj_ada.htm), preamble and Principle 6, amended May 2, 2017, effective July 1, 2017. ([archival copy](/sources/loo-hearing-right-to-be-heard/Hawaii_Principles_Professionalism_2017.html))
+
+[^11]: Hawaiʻi State Judiciary, [Rules of the Supreme Court of the State of Hawaiʻi](https://www.courts.state.hi.us/wp-content/uploads/2025/10/rsch.htm), Rule 2.6(b)(1)–(2) and (c), investigation, disposition, review and delegation by Chief Disciplinary Counsel. ([archival copy](/sources/silent-conspiracy-rule-83-mens-rea/Hawaii_RSCH_2025.html))

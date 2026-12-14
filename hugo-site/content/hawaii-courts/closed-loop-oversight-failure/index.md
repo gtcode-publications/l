@@ -7,14 +7,14 @@ seo_title: "Hawaii Oversight Loop: CJC, Attorney General, SIPD"
 subtitle: "A series on the Hawaii Commission on Judicial Conduct, Attorney General, SIPD, and gaps in public oversight"
 description: "Series map of Hawaii oversight and self-investigation focused on the Hawaii Commission on Judicial Conduct, Attorney General, SIPD, and accountability gaps."
 date: 2026-02-15
-lastmod: 2026-11-21
+lastmod: "2026-12-14"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "February 15, 2026"
-modified_display: "November 21, 2026"
+modified_display: "December 14, 2026"
 layout: "series"
 
 
@@ -55,7 +55,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2026-02-15T00:00:00Z"
-article_modified_time: "2026-11-21T00:00:00-10:00"
+article_modified_time: "2026-12-14T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Closed Loop"
@@ -104,7 +104,7 @@ structured_data_graph:
       url: "https://gtcode.com/hawaii-courts/closed-loop-oversight-failure/"
       image: "https://gtcode.com/img/ou-closed-loop-og-1200x630.jpg"
       datePublished: "2026-02-15T00:00:00Z"
-      dateModified: "2026-11-21T00:00:00-10:00"
+      dateModified: "2026-12-14T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -158,7 +158,7 @@ structured_data_graph:
           headline: "The Zero Commission"
           url: "https://gtcode.com/hawaii-courts/zero-commission-judicial-conduct/"
           datePublished: "2026-02-15T00:00:00Z"
-          dateModified: "2026-10-08T00:00:00-10:00"
+          dateModified: "2026-12-14T00:00:00-10:00"
           position: 1
         - "@type": "NewsArticle"
           "@id": "https://gtcode.com/hawaii-courts/paper-bag-self-investigation/#newsarticle"
@@ -166,12 +166,12 @@ structured_data_graph:
           headline: "The Paper Bag and the Architecture of Self-Investigation"
           url: "https://gtcode.com/hawaii-courts/paper-bag-self-investigation/"
           datePublished: "2026-02-20T00:00:00Z"
-          dateModified: "2026-11-21T00:00:00-10:00"
+          dateModified: "2026-12-14T00:00:00-10:00"
           position: 2
 ---
 Hawaii's oversight bodies are often appointed by or work through the institutions they review. In this series, a "closed loop" means that appointments, information, and decisions remain close to the institution under scrutiny. Proceedings are often confidential, and reform bills can fail before changing the process.
 
-The series compares judicial, executive, and police oversight. Records must establish why a complaint was closed, a prosecution declined, or a reform proposal failed. Can the public test the independence of a review when the institution under scrutiny controls appointments, information, or decisions? Ordinary explanations need to be tested against the records too. The arrangements themselves do not establish coordination between branches.
+The series compares judicial, executive, and police oversight. Records must establish why a complaint was closed, a prosecution declined, or a reform proposal failed. Can the public test the independence of a review when the institution under scrutiny controls appointments, information, or decisions? Who picked the reviewers? Who controlled access to the evidence? Who had the last word?
 
 ---
 
@@ -190,8 +190,8 @@ The series compares judicial, executive, and police oversight. Records must esta
 |---|---|---|---|
 | **Oversight body** | Commission on Judicial Conduct | Attorney General / SIPD | Police Commission / SHOPO |
 | **Appointed by** | Supreme Court (all 7 members) | Governor | Mayor (7 members) |
-| **Track record** | FY24–25: 11 processed / 6 dismissed / 5 pending | [July 24, 2026: Luke and four others indicted in the AG/SIPD case](https://www.civilbeat.org/2026/07/bribery-charges-sylvia-luke-ex-state-rep-and-others-indicted-in-corruption-case/); charges are not findings of guilt | ~75% of fired officers reinstated via arbitration |
-| **Legislation and contracts** | HB 3056 (2008) — did not advance out of committee | SB2107 (2024) — passage recommended by Judiciary and Ways and Means despite AG opposition; not enacted | [2025–2029 compensation award issued through September 2025 arbitration](https://www.hawaiipublicradio.org/local-news/2025-11-20/police-across-the-state-set-to-receive-largest-raises-in-nearly-2-decades); county approvals followed. Current discipline terms not verified |
+| **Track record** | [FY 2025–26](https://www.courts.state.hi.us/wp-content/uploads/2026/11/AR-25-26.pdf#page=2) · 5 carried over, 11 processed for the year, 14 dismissed, 2 pending | [July 24, 2026: Luke and four others indicted in the AG/SIPD case](https://www.civilbeat.org/2026/07/bribery-charges-sylvia-luke-ex-state-rep-and-others-indicted-in-corruption-case/); charges are not findings of guilt | ~75% of fired officers reinstated via arbitration |
+| **Legislation and contracts** | [HB 3056, H.D. 1 (2008)](https://data.capitol.hawaii.gov/sessions/session2008/Bills/HB3056_HD1_.pdf#page=2) proposed a different appointment system. It did not take effect. | SB2107 (2024) — passage recommended by Judiciary and Ways and Means despite AG opposition; not enacted | [2025–2029 compensation award issued through September 2025 arbitration](https://www.hawaiipublicradio.org/local-news/2025-11-20/police-across-the-state-set-to-receive-largest-raises-in-nearly-2-decades); county approvals followed. Current discipline terms not verified |
 | **Confidentiality** | Rule 8.4: complaint-stage confidentiality, with specified public disclosures if formal discipline begins | Department generally does not confirm or deny investigations | Arbitration proceedings private |
 
 ---
@@ -199,7 +199,9 @@ The series compares judicial, executive, and police oversight. Records must esta
 ## Part I: The Zero Commission
 ### The Judicial Branch
 
-Seven members, all appointed by the Supreme Court. In FY 2024–2025 the Commission reported 1,355 inquiries, 11 complaints processed, 6 dismissed, and 5 pending at year-end. Proceedings remain confidential enough that the public cannot reconstruct the merits or screening path from the annual totals alone.
+The Supreme Court appoints all seven members. The Commission told me it closed an earlier complaint for “insufficient evidence” on March 22, 2023. Its [annual report for that year](https://www.courts.state.hi.us/wp-content/uploads/2025/07/AR-22-23.pdf#page=2) lists 651 inquiries and zero complaints processed. [The Zero Commission](/hawaii-courts/zero-commission-judicial-conduct/#complaint-classification) traces the gap between the two accounts. [My questions about how the Commission counted my report](/record/#commission-screening) start at intake.
+
+The [2025–26 report](https://www.courts.state.hi.us/wp-content/uploads/2026/11/AR-25-26.pdf#page=2) accounts for all five matters pending at the end of the previous year. It puts 928 of 939 inquiries outside the complaint count. How many people reported misconduct only to have their submissions end there?
 
 **Published:** February 15, 2026
 

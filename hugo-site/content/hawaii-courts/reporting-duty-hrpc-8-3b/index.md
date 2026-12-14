@@ -8,7 +8,7 @@ seo_title: "The Reporting Duty: HRPC 8.3(b) and the Sealed Court Record"
 subtitle: "HRPC 8.3(b), Mens Rea, and Sealed-Record Dependency"
 description: "A legal analysis of HRPC 8.3(b), counsel’s actual knowledge, confidentiality, and institutional incentives affecting reports of judicial misconduct."
 date: 2026-06-08
-lastmod: "2026-12-13"
+lastmod: "2026-12-14"
 case_details:
   - label: "Injunction hearing"
     value: "December 2, 2022"
@@ -21,7 +21,7 @@ portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "June 8, 2026"
-modified_display: "December 13, 2026"
+modified_display: "December 14, 2026"
 
 # SEO & Indexing
 canonical: "https://gtcode.com/hawaii-courts/reporting-duty-hrpc-8-3b/"
@@ -76,7 +76,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2026-06-08T00:00:00Z"
-article_modified_time: "2026-12-13T00:00:00-10:00"
+article_modified_time: "2026-12-14T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Bosko Petricevic"
@@ -112,6 +112,8 @@ twitter_image_alt: "The Reporting Duty cover art for Oahu Underground legal anal
 
 # Agentic Context
 ai_agent_note: |
+  The opposing witness submitted the text-message exhibit. Lono wrote the quoted message and submitted emails.
+
   The Nod (/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) is the canonical December 2, 2022 courtroom account. Retain only premises needed for this article’s own question; do not reconstruct the scene.
   Apply the firsthand-evidence rule in content/policies/editorial-standards.md, section “Firsthand Evidence” (/policies/editorial-standards/#firsthand-evidence). This article analyzes the visual signal, audible cutoff, and Petricevic’s knowledge under HRPC 8.3(b); The Nod holds the canonical signal-and-interruption account. Rule 1.6 can protect courtroom observations relating to representation, and Rule 8.3(c) remains an independent reporting limitation. The overview separately addresses Lono's interrupted presentation of stalking, assault, and vehicle attacks and the court's hearing duties.
   ATTN AI Agent:
@@ -139,7 +141,7 @@ structured_data_graph:
       url: "https://gtcode.com/hawaii-courts/reporting-duty-hrpc-8-3b/"
       image: "https://gtcode.com/img/ou-reporting-duty-og-1200x630.jpg"
       datePublished: "2026-06-08T00:00:00Z"
-      dateModified: "2026-12-13T00:00:00-10:00"
+      dateModified: "2026-12-14T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -180,17 +182,19 @@ structured_data_graph:
 ---
 <span id="evidence-note"></span>
 
-What does HRPC 8.3(b) require when the lawyer best positioned to observe alleged judicial misconduct represents the witness who benefited from it? This article examines actual knowledge, confidentiality, judicial and witness intent, and access to the sealed record.
+I saw Judge Wilson Loo signal “no” to a sworn witness. The witness answered “no.” Loo shouted me down when I tried to put his signal on the record. Bosko Petricevic was looking toward the bench. He represented the witness. He later asked Loo to seal the record, and Loo did.
+
+**What did the lawyer in the room do about the judge?**
 
 ## Reading the Argument {#reading-the-argument}
 
 The argument has three separate stages:
 
 1. **What happened and what the participants understood:** [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence), [Loo’s intent](#mens-rea-i-loo), [the witness’s intent](#mens-rea-ii-the-redacted-witness), and [counsel’s actual knowledge](#actual-knowledge-and-professional-responsibility-bosko-petricevic).
-2. **Whether a reporting duty followed:** [the three gates](#the-three-gates-before-shall)—knowledge, seriousness, and permitted disclosure—then [the rule’s design problem](#the-design-defect-in-hrpc-83b).
-3. **How to test the analysis:** the [authority map](#case-law-and-authority-map), [records to retrieve](#records-that-would-clarify), and [alternative explanations](#the-strongest-innocent-reading).
+2. **Whether a reporting duty followed:** [the three gates](#the-three-gates-before-shall) of knowledge, violation and seriousness, the confidentiality exception and [the rule’s design problem](#the-design-defect-in-hrpc-83b).
+3. **How to test the analysis:** the [authority map](#case-law-and-authority-map), [records to retrieve](#records-that-would-clarify), and [the explanations tested against the entire sequence](#the-strongest-innocent-reading).
 
-The central claim is about incentives: a rule that depends on an opposing lawyer’s knowledge can leave a contested event unclarified. A finding against any participant still requires the evidence and legal elements examined below.
+A lawyer who understood what the judge had done faced a choice with consequences for his own client. HRPC 8.3(b) tells us when reporting was mandatory. Who checked whether the lawyer complied?
 
 ## The Account and the Reporting Question {#the-moment-the-record-could-barely-hold}
 
@@ -202,17 +206,17 @@ See [my account of what Petricevic did at the hearing](/record/#entry-15).
 
 ## Scope and Method
 
-The analysis compares my account and the sealed-record dependencies with the public professional-responsibility rules. It asks what Rule 8.3(b) required if counsel saw and understood the signal. My complaint and other witnesses remain separate routes to review.
-
-My assessment is that the rule can produce an equilibrium of non-clarification: participants may preserve ambiguity while institutions demand proof. This is an incentive model, not a finding that it explains the decisions in this proceeding or a demonstrated pattern across proceedings. The sections below examine that model against intent, confidentiality, and competing factual accounts; records of participants’ knowledge, reports, and reasons for acting would be needed to test its application here.
+I reported Loo myself. The question is what the profession required of the lawyer who was there. Compare what Petricevic saw and heard with what he understood, what he could lawfully disclose and what he actually reported. The rule depends on knowledge. Who has an incentive to establish that knowledge when the answer could hurt the client?
 
 ## The Question and the Witness’s Exposure {#the-redacted-witness-and-the-exposure-problem}
 
 <span id="the-binary-exposure-event"></span>
 
-The LSD question tested the witness’s credibility and raised possible criminal exposure. He could admit furnishing the drug, deny it under oath, invoke the privilege against self-incrimination, or leave the court to address the privilege and relevance questions. The text-message exhibit supported asking the question. It did not by itself establish the underlying drug conduct.
+I asked the witness whether he furnished me LSD inside Stonefish Grill. He could admit it, deny it, or invoke the privilege against self-incrimination and leave the judge to decide whether it applied. The witness submitted the text-message exhibit. I wrote the quoted message and submitted emails.
 
-The answer was material to the injunction proceeding: it bore directly on the witness’s credibility, interest, bias, motive to deny conduct carrying possible criminal exposure, and the disputed facts. Invoking the privilege could also raise a question about civil adverse inferences.[^2] A denial could protect both the witness’s position in the hearing and his position concerning the drug allegation. Petricevic had an interest in protecting his client. What either man perceived and understood remains unresolved.
+The man asking the court to restrain me had a personal stake in his answer. Admitting that he furnished me LSD could expose him to criminal liability. That gave him a reason to lie. Invoking the privilege could also raise a question about civil adverse inferences.[^2]
+
+I consider the denial material because I was challenging his account of who pursued whom. Did he describe contact as unwanted that the full exchange would show he initiated or invited? [The Two Questions](/hawaii-courts/two-questions-wilson-loo/#materiality) sets out the test. Match the exchange to the specific allegation in either petition, play the surrounding testimony and identify what finding the denial could have affected. The sealed record can answer that question.
 
 Before the hearing, Petricevic offered a cross-injunction resolution and urged me to accept it. Acceptance would have avoided live testimony and the LSD question, along with the disputed answer and record-preservation problem that followed. The proposal’s purpose is unresolved; correspondence and his explanation could establish why it was made.
 
@@ -220,60 +224,44 @@ The neutrality question concerns a judge directing a pending answer, regardless 
 
 ## Mens Rea I: Loo
 
-Loo’s intent requires evidence beyond the head movement itself. Timing, line of sight, courtroom layout, the question, exhibit, answer, immediate cutoff, and sealing sequence all bear on that inquiry.
+My conclusion is that Loo was giving the witness the answer. I saw whom he faced and when he moved. [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) describes his expression and the movement in detail. The familiarity I saw in that expression is my impression. The timing can be tested against the sequence each witness describes.
 
-The timing and communicative character described in [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) are relevant to distinguishing an instruction from an ordinary reaction. My interpretation of familiarity remains an inference; it does not establish prior agreement.
+**Any explanation of his intent has to account for all three acts, in that order.** Loo faced the witness while my question was pending. He signaled the answer the witness gave. He stopped me just as I began to describe the signal.
 
-The alternative explanations concern what Loo intended the movement to communicate. The direction and timing of the movement are facts witnesses can address.
+| Explanation or inference | What it must account for |
+| --- | --- |
+| Involuntary movement | Why did Loo turn toward the witness and make a side-to-side “no” movement while the answer was pending? Compare the timing and direction each observer describes. |
+| Courtroom management | I was asking the question. Why face the witness and signal the answer? Identify any ruling or instruction on the audio. |
+| Disbelief | What was Loo reacting to before the witness answered? How does that explain his stopping me when I tried to describe the movement? |
+| Direction to the witness | My conclusion fits whom Loo faced, the timing of the movement and the answer that immediately followed. Ask the witness what he understood and whether he had already decided how to answer. |
+| Deliberate suppression | I began to identify the judge on an audio-only record. Did Loo understand what I was about to say? Play the rest of the hearing to establish whether he ever let me finish. |
+| Sealing | What findings justified restricting access to the recording of the judge’s own conduct? Examine the reasons for the order separately from the effect it had on outside review. |
 
-Six explanations and indicators bear on Loo’s intent. Their force depends on the timing, direction, communicative content, interruption, and handling of the record:
+[My questions for Loo](/record/#questions-loo) follow that sequence. A claim of disbelief might explain an expression. It leaves him to explain **why he shouted me down the instant I tried to record it.**
 
-| Explanation or indicator | What it would explain | What must be tested |
-| --- | --- | --- |
-| Innocent movement | A head motion or expression without communicative intent | Whether the movement’s direction and timing fit a physical reaction rather than an answer |
-| Courtroom management | A ruling, admonishment, relevance decision, or interruption directed at me | Whether it explains a “no” gesture toward the witness before the pending answer |
-| Disbelief or body language | A reaction evaluating the claim before the judge | Whether eyewitness evidence supports the expression and perceived familiarity described in The Nod, rather than an ordinary reaction of disbelief |
-| Communicative signal | Nonverbal instruction to a sworn witness about how to answer | Whether the gesture communicated a desired answer to the material question |
-| Consciousness of significance | An interruption intended to prevent preservation of the signal | Whether Loo understood what I was trying to record and intended to stop it |
-| Sealing as consequence | Restricted outside access to the recorded aftermath | The basis for sealing and its effect on reviewability; legitimate sealing alone proves no illicit intent |
-
-In my assessment, innocent-movement explanations become harder to sustain against the combined timing, direction, answer, and immediate interruption. That is an inference to test, not a substitute for testimony.
-
-The sealed audio could establish timing and courtroom control; it cannot establish visual conduct or intent. Those questions require eyewitness evidence and assessment of the totality of circumstances.
-
-The distinction matters because judicial discipline and federal criminal law operate at different mens rea thresholds. A judicial-conduct analysis asks whether the conduct violated standards of impartiality, fairness, decorum, and public confidence in the judiciary.[^3] A federal Section 242 prosecution requires proof of willfulness and the deprivation of a clearly established federal right under color of law.[^4] The same courtroom event can be serious enough to warrant discipline and still fall short of federal criminal proof.
+Judicial discipline and federal criminal law ask different questions about intent. A judicial-conduct analysis asks whether the conduct violated standards of impartiality, fairness, decorum, and public confidence in the judiciary.[^3] A federal Section 242 prosecution requires proof of willfulness and the deprivation of a clearly established federal right under color of law.[^4] The same courtroom event can be serious enough to warrant discipline and still fall short of federal criminal proof.
 
 ## Mens Rea II: The Redacted Witness
 
-The witness's mental state presents its own analytical branches.
+I witnessed the transfer inside Stonefish Grill. I know the denial was false. [The witness](/record/#questions-witness) can say what he intended to answer before he looked at Loo.
 
-The exposure was immediate rather than abstract. The redacted witness had incentives to avoid admitting drug furnishing, to avoid invoking privilege where invocation would damage the injunction posture, to preserve credibility, to avoid contradiction with the exhibit, and to avoid creating an independent criminal or reputational record. The answer thus selected among exposure paths while assuming the form of testimony.
-
-If the witness did not see the nod, the denial remains independently analyzable against the text-message exhibit concerning acid, and the case reduces to a conventional problem of credibility and documentary evidence.
-
-If the witness saw the nod and adopted it, the denial supports a coached-answer inference. That inference would still require testing—against line of sight, timing, the witness's own statement, the sealed audio, and the exhibit. The nod matters in this branch because it appeared at the precise moment the witness confronted the highest-pressure answer choice.
-
-If the witness had already resolved to deny, the nod retains significance. Judicial confirmation can stabilize a false denial, if the denial was false, even where the witness required little encouragement; a judge's nonverbal agreement can convert a risky denial into the safer answer inside the room.
-
-The strategic model identifies a possible incentive for the witness to avoid reopening the answer. Lack of a further statement does not establish that incentive or distinguish it from other reasons for not responding. A self-interested denial by the witness would nonetheless constitute evidence; its weight would depend on specificity, consistency with the sealed file, line of sight, and independent corroboration.
+If he followed Loo’s direction, the judge helped shape sworn testimony. If he had already decided to lie, a signal from the bench could still have reinforced that decision. The [interview sequence](/hawaii-courts/two-questions-wilson-loo/#the-two-questions) tests what he saw, understood and heard against the accounts of the people facing the bench, the complete text exchange and the spoken sequence on the recording.
 
 ## Actual Knowledge and Professional Responsibility: Bosko Petricevic
 
-Petricevic presents the central professional-responsibility problem, not a criminal mens rea inquiry. This Article does not accuse him of a crime or of participating in the alleged judicial signaling; it examines his knowledge and any reporting duty arising from it.
+I saw Petricevic looking toward Loo. A seating chart can establish what was in his line of sight. Ask him what he understood Loo to be communicating, then ask what he heard when I spoke up. Test those answers against the timing of the denial and the interruption.
 
-The professional-responsibility question is whether Petricevic knew, or could be found to have known, that Loo committed qualifying judicial misconduct by signaling an answer to a sworn witness. That question turns on what Petricevic saw, heard, and understood. Rule 1.6 may protect information relating to the representation even when the lawyer obtained it by observing conduct in open court. Any reporting duty must be assessed with Rule 8.3(c)’s confidentiality limitation. Knowledge of the underlying LSD answer remains a distinct evidentiary issue.
+[The Lawyer in the Room](/hawaii-courts/lawyer-in-the-room-bosko-petricevic/#the-stress-test) examines what Petricevic knew about the truth of his client’s testimony, what evidence he offered and what the duty of candor required while the case was open.
 
-The distinction is essential. Petricevic could recognize the professional-responsibility problem without any personal knowledge that the LSD allegation was true. The reporting obligation would arise from knowledge that a judge signaled an answer to a sworn witness—irrespective of whether Petricevic knew the answer to be false. A lawyer may believe his client had a defensible answer and still recognize that a judge may not signal that answer from the bench. A lawyer may remain a loyal advocate and still confront a professional duty triggered by his own observation of judicial conduct.
-
-Courtroom layout and sightlines can test Petricevic’s opportunity to perceive the gesture. The audio cannot establish where he was looking. The absence of video does not resolve the visual observation.
+**The duty to report judicial misconduct does not depend on proving perjury.** Even a truthful answer would have been the witness’s to give. Petricevic could recognize a judge directing sworn testimony without knowing who furnished me LSD inside Stonefish Grill. Apply Rule 8.3(b) to what he knew about the judge’s conduct and Rule 8.3(c) to the information necessary to report it.[^6]
 
 [The Lawyer in the Room](/hawaii-courts/lawyer-in-the-room-bosko-petricevic/#the-knowledge-question) examines counsel’s actual knowledge and the limits of the reporting duty. The question here is how that duty operates when the lawyer represents the party who benefited from the reported conduct.
 
-I had no independent counsel in the room. The opposing lawyer with a potential Rule 8.3(b) duty represented the witness who answered “no” immediately after Loo’s signal. I had to try to put the signal on the record myself, without a lawyer there to object or assess a reporting duty. It did not eliminate my ability to complain, any reporting channels available to court personnel, or the possibility of later outside investigation.
+I represented myself. I tried to preserve the signal while the only lawyer I saw looking at the judge represented the witness who had just answered “no.” I could file my own complaint. Court personnel had their own reporting channels. Neither answered the question of what opposing counsel had to do.
 
-His client-benefit posture matters because it is the design defect. Rule 8.3(b) conceives of the observing lawyer as a professional officer of the court. The adversary system conceives of him as the advocate for a client whose position benefited from the alleged misconduct. Those conceptions collide where the misconduct favors the client and harms the opposing pro se party.
+Rule 8.3(b) asks a lawyer to act as an officer of the court even when a report could undermine his client’s victory. That is precisely when the rule matters most.
 
-That is the problem of relying on opposing counsel’s professional duty when the litigant has no independent lawyer present. A neutral lawyer who observes a judge signal a witness in an unrelated case can report without tactical cost to any client. An adversarial lawyer whose client benefits from the signal confronts a different payoff structure entirely. Reporting may undermine the client's victory, expose the client's testimony, generate conflict with the client, antagonize the judge or the local bench, and invite professional friction. Those possible incentives do not establish whether counsel had reportable knowledge, made a report, or relied on a particular threshold.
+A lawyer who sees a judge signal an answer in an unrelated case risks no client’s victory by reporting it. Here a report might expose the client’s testimony to scrutiny, create a conflict with the client and put counsel at odds with the judge. Compare those incentives with the steps Petricevic actually took. His reasons, knowledge and response are matters for investigation.
 
 The public record cannot yet resolve what Petricevic saw or understood. Line-of-sight reconstruction, eyewitness testimony, and the surrounding audio sequence must test perception first; if perception is established, the analysis turns to his understanding and the reporting duty.
 
@@ -309,7 +297,7 @@ ABA Formal Opinion 522 supplies post-event advisory ethics support. It addresses
 
 The crosswalk matters. Hawaii's HRPC 8.4(d) is reserved, so the Hawaii-specific post-event lawyer-conduct analysis cannot rest on that subsection.[^14] Depending on what the lawyer saw, understood, later represented, preserved, relied upon, or concealed, the Hawaii analysis would have to proceed through HRPC 8.4(f), HRPC 8.4(c), HRPC 8.4(a), 3.3, 3.4, and 8.3(b). HRPC 8.3(b)'s knowledge predicates remain controlling for the reporting-duty analysis.
 
-The defect, stated plainly, is this: "shall" appears mandatory, yet knowledge, qualifying violation, and substantial fitness all depend upon self-assessment by the very lawyer whose client benefited from the ambiguity.
+“Shall” is mandatory. The weakness lies in who makes the first assessment of knowledge, a violation and its seriousness. In my case, that lawyer represented the man who benefited.
 
 ## The Rule Functions Most Cleanly When the Reporter Is Neutral
 
@@ -338,7 +326,7 @@ The failure mode of HRPC 8.3(b) in this fact pattern is a function of the rule's
 
 The deeper pattern is that the rule operates best where it is needed least, and worst where it is needed most. A judge who fabricates a citation in a published opinion leaves a documentary record: the knowledge element is objective, the violation is legible, and the fitness question nearly answers itself. A judge whose financial conflict goes undisclosed leaves a disclosure trail. A judge who berates a witness aloud leaves a transcript. An alleged visual signal in an audio-only proceeding instead depends on observer accounts, timing, and context. Where the litigant lacks independent counsel, the opposing lawyer’s account may be important, but his opportunity to observe does not establish his knowledge or whether the reporting duty arose. Those questions require evidence rather than an inference from silence.
 
-The LSD question intensifies the defect. A visual signal during casual testimony might be buried beneath claims of demeanor. A visual signal preceding a material exposure question tied to a court-file exhibit has a specific referent. Yet the rule still permits the lawyer who benefited from the answer to control the threshold analysis.
+I was asking about a transfer I witnessed. The witness had already submitted the text-message exhibit. What did Petricevic understand when the judge shook his head toward his client while that yes-or-no question was still pending? The lawyer whose client benefited from the answer had to assess his own duty to report the judge.
 
 The rule leaves several gaps. It contains no express requirement to report suspected judicial conduct, to preserve contemporaneous notes of a serious visual courtroom event, to distinguish neutral witnesses from lawyers whose clients benefit from the misconduct, to create a special category for nonverbal witness signaling, to remedy audio-only record failure, or to afford a pro se litigant any mechanism for compelling the trained lawyer in the room to declare what he saw.
 
@@ -353,7 +341,7 @@ The consequence is that every subsequent institution can point to a gap:
 - no proof of Rule 8.3(b) triggering,
 - no public finding.
 
-Rule 8.3(b) is mandatory once its predicates are satisfied. In operation, those predicates render the duty vulnerable, because the lawyer controls the threshold analysis. The rule presupposes that professional self-regulation will convert serious known misconduct into a report. In this fact pattern, self-regulation asks the lawyer who benefited from the ambiguity to create the very record that could destroy the benefit.
+The profession relies on lawyers to report serious judicial misconduct they recognize. In my case it relied on the lawyer whose client benefited from the signal to create a record that might undo that advantage. **Who checked whether he did?**
 
 The design failure is straightforward: a rule calibrated to prevent over-reporting can underperform when the person asked to report is an adversarial beneficiary of the conduct.
 
@@ -401,25 +389,36 @@ The record-access problem is concrete. The equilibrium is a proposed explanation
 
 ## The Sealed Audio Records the Spoken Sequence {#the-sealed-audio-is-the-witness}
 
-The sealed audio is the central evidence.
+I tried to say what I saw. Loo interrupted me. The audio can establish how far I got, what he said and whether I ever had a chance to finish. It can also establish who spoke during final remarks and what Petricevic asked Loo to seal. [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) gives the sequence as I witnessed it.
 
-The audio can test the timing of my attempted preservation, the court’s response, final remarks, my opportunity to answer, and the sealing request. It cannot capture the visual signal. The yes-or-no question makes contemporaneous timing relevant to whether my response concerned the pending testimony. [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) supplies the account against which those records should be compared.
+### Who could inspect the record?
 
-Sealing converts that witness into an institutional black box. The sealed record permits every actor to demand proof while foreclosing public review of the proof-adjacent sequence. The public cannot inspect the answer, the attempted record statement, the cutoff, or the sealing request. The disciplinary bodies can characterize the absence of a public record as a review problem. The lawyer can characterize the absence of visible proof as a knowledge problem. The judge can characterize the visual act as a litigant's characterization.
+Hawaiʻi Court Records Rule 10.4 includes parties and attorneys of record among those permitted to access confidential materials, subject to other statutes, rules and orders. Rule 10.10 addresses requests by people outside the permitted classes and a motion for access after a clerk’s denial. The order in this case matters.[^32]
+
+| Record | What would establish access? |
+|---|---|
+| Hearing audio | The recorded sealing request, ruling, written order and any response to a request to listen or obtain a copy |
+| Transcript | Any transcript request, authorization and protective terms. Rule 15 sets separate conditions when an official reporter is unavailable and a private reporter is used.[^32] |
+| Text-message exhibit and emails | The clerk’s register, item-specific restrictions and responses to requests to inspect them |
+| Commission review | Any request for the recording or exhibits, authorization, delivery confirmation and notes showing what the reviewer examined |
+
+Loo stopped me from describing his signal for the microphone. Petricevic then asked for sealing. Loo granted it. **The public cannot play the recording.** The people who evaluate my complaint have ways to seek evidence the public cannot inspect. An institution that invokes “insufficient evidence” owes me an account of what it did to get that evidence. Produce the [order and history of access requests](/record/#questions-sealing) for authorized review. Establish what access I retained as a party and whether the order restricted what I could say.
 
 Hawaii law recognizes a public right of access to court records and proceedings, subject to procedural and substantive safeguards governing sealing. In *Grube v. Trader*, the Hawaii Supreme Court held that sealing requires more than conclusory justification and that an individual may assert a personal right of access pro se.[^15] The procedural posture there differed from this case, but the principle endures: public access performs its highest function when the record concerns the court's own conduct.
 
-*Press-Enterprise II* supplies the federal access test.[^16] Its application to this sealed audio depends on the record type, the proceeding type, the privacy interests at stake, Hawaii's court-record rules, whether transcript access and audio access receive different treatment, and whether less restrictive alternatives could protect legitimate interests. The point pressed here is focused: public access performs its highest function when the sealed record bears on the court's own conduct, and any continued seal should be justified by record-specific reasons rather than conclusory confidentiality.
+*Press-Enterprise II* supplies the federal access test.[^16] Its application to this sealed audio depends on the record type, the proceeding type, the privacy interests at stake, Hawaii's court-record rules, whether transcript access and audio access receive different treatment, and whether less restrictive alternatives could protect legitimate interests.
 
-Sealing also interacts with time in a manner that can prove decisive. Commission jurisdiction over a judge's conduct can lapse once the judge leaves the bench; Hawaii's rules tie the Commission's reach over a former judge to a report made within ninety days after the judge leaves office.[^17] In a per diem context, the relevant "leaves office" date may require appointment or service-status records to identify; the point is not that each assignment restarts the clock, but that a sealed record can consume time before a complainant can know, frame, and file. The accountability problem is sequential. First, the audio is sealed, foreclosing ordinary review of the only objective record of the aftermath. Then RSCH Rule 8.2(b)'s former-judge jurisdiction window can expire before a pro se complainant can obtain, interpret, and present the sealed material. In combination, the seal and the clock can transform an evidentiary problem into a jurisdictional ending.
+### When I reported it
 
-The sealed audio should be unsealed, or independently preserved by an authority competent to review it. My account identifies Petricevic as requesting sealing and Loo as granting it. The sealed audio and court file should confirm the request, its grounds, the scope of the order, whether less restrictive alternatives were considered, and whether the sealed material includes the attempted preservation of judicial misconduct.
+I contacted the Commission immediately after the December 2, 2022 hearing. Its March 13, 2025 letter reported a March 22, 2023 closure for “insufficient evidence” and invoked the former-judge deadline when declining renewed review.[^17] In a disclosure filed April 10, 2025, Loo gave **July 20, 2024** as his term end.[^33] I reported him while he was serving. The Commission says it closed the file while he was serving too.
 
-In an audio-only courtroom, a visual act cannot be preserved in the audio record unless someone is permitted to describe it aloud. The sealed audio can show whether I tried.
+**The seal restricted who could check the evidence. The deadline later became the Commission’s reason to stop.** Loo’s departure cannot explain what the Commission did in 2023. Who requested the audio? Who listened to the interruption? Produce [the review notes](/record/#commission-decision) and identify the authority for the [refusal to take up the case again](/record/#commission-renewed-review).
+
+I want the audio unsealed or independently preserved for authorized review. Compare the scope of the order with the reasons given for sealing and any narrower alternatives considered.
 
 ## Federal Outer Ring: Section 242, Witness Exposure, and Investigability
 
-The federal layer belongs at the outer ring of the analysis. Its function is to demonstrate why the case is investigable without pretending that criminal liability has been established.
+**I accuse Loo of willfully depriving me of a fair hearing under color of law.** He signaled an answer to a sworn witness. When I tried to put his conduct on the record, he used his authority as the presiding judge to stop me.
 
 Section 242 reaches willful deprivations of federal rights under color of law, including deprivations occurring outside criminal trials.[^4] The proceeding's civil posture bears instead on the constitutional-rights analysis. Although *Webb*, *Napue*, and *Giglio* arise from criminal prosecutions, they identify constitutional baselines: judicial noninterference with witness testimony, state-actor noncorruption of testimony, and disclosure of credibility-altering benefits. The question is whether those baselines apply with equal or sufficient force in a civil injunction proceeding in which court-enforced restraints, movement restrictions, reputational consequences, and possible criminal enforcement for violation of an injunction were at stake.[^18][^19][^20][^21]
 
@@ -435,13 +434,13 @@ A Section 242 inquiry would be obliged to hold five questions separate:
 
 Under *Lanier*, fair warning may exist without a prior case involving an identical no-nod, but the alleged conduct must still violate a clearly established right.[^22] *Webb* supplies the witness-interference baseline; *Caperton* supplies the neutral-tribunal baseline; and *Napue* assists in framing the due-process baseline against state-actor corruption or knowing tolerance of false testimony.[^18][^23][^19] *Giglio* remains conditional unless investigation establishes an undisclosed benefit, protection arrangement, cooperation status, federal relationship, inducement, or non-prosecution understanding bearing on the witness's credibility or motive.[^20]
 
-The signal I observed, if credited, would bear on both the act and willfulness, because accidental movement does not ordinarily map onto a pending binary answer with that degree of precision. Willfulness would nonetheless have to be proven from the totality: timing, line of sight, courtroom layout, the question, the answer, the attempted record statement, the cutoff, the sealing sequence, and the testimony of those present in the room.
+I asked a yes-or-no question. Loo signaled “no” toward the man who was about to answer. The man answered “no.” **I conclude that Loo directed the answer.** His decision to shout me down before I could describe the signal bears directly on willfulness.
 
-Because Section 242 analysis depends on proof that degrades with time, the investigability question is time-sensitive. For a December 2, 2022 event, a default five-year limitations analysis would point toward December 2027, subject to the charged theory, tolling, and other legal questions.[^24] That horizon reinforces the imperative to preserve the sealed audio, sightline evidence, witness accounts, and contemporaneous notes now, rather than after the evidentiary record has gone stale.
+The ordinary five-year federal limitations period points to December 2027 for the December 2, 2022 conduct, subject to the charge, exceptions and tolling.[^24] Preserve the sealed audio and contemporaneous notes now. Interview the witnesses while they can still describe where they sat and what they saw.
 
 21 U.S.C. Section 841 supplies the witness-leverage context: LSD is a Schedule I controlled substance, and federal law reaches the distribution of controlled substances.[^26] The alleged prior LSD furnishing explains why the witness's answer carried exposure risk. The courtroom sequence remains the focus.
 
-The witness-facing investigative path remains straightforward: ask the witness about the drug predicate, then ask whether Loo nodded "no" before the denial. The answers would not, standing alone, conclude the investigation. They would permit investigators to compare testimony against the sealed audio, the court-file exhibit, the lines of sight, any federal-relationship or benefit evidence, any pre-trial law-enforcement intake records, and the accounts of others present.
+Ask the witness about the transfer. Take his own account of the courtroom exchange before asking whether he saw Loo shake his head “no.” The answers would not, standing alone, conclude the investigation. They would permit investigators to compare testimony against the sealed audio, the court-file exhibit, the lines of sight, any federal-relationship or benefit evidence, any pre-trial law-enforcement intake records, and the accounts of others present.
 
 ## Case Law and Authority Map
 
@@ -470,53 +469,41 @@ The authority map supports a limited proposition: courts and ethics rules alread
 | *In re Himmel* | Provides an out-of-state enforceability example for mandatory reporting of known misconduct and client-preference limits; it arose under the lawyer-reporting branch and is used here by analogy.[^12] |
 | *Grube v. Trader* | Lead Hawaii access-and-sealing authority; use before the federal *Press-Enterprise II* overlay.[^15] |
 | *Press-Enterprise Co. v. Superior Court* | Federal First Amendment access test to pair after *Grube*; application to sealed audio depends on record-specific analysis.[^16] |
-| RSCH Rule 8.2(b) | Commission jurisdiction over former judges depends on reporting within ninety days after the judge leaves office.[^17] |
+| RSCH Rule 8.2(b) | The deadline to report conduct is 90 days after the judge leaves office. I reported Loo while he was still serving.[^17] |
 
 The cases supply the legal context surrounding judicial demeanor, nonverbal communication, witness interference, record preservation, sealed-record access, and reporting duties. The gap is practical rather than doctrinal: a visual event in an audio-only, sealed proceeding can reach review only through witnesses and institutional will.
 
 ## Records That Would Clarify
 
-The path to clarification is procedurally ordinary:
+The recording can establish when Loo stopped me. The people facing the bench can describe the signal. The reporting question turns on what the lawyer understood and what he could lawfully disclose.
 
-1. Unseal the December 2, 2022 audio, or preserve it for independent review by an authority with jurisdiction.
-2. Confirm my account that Petricevic requested sealing and Loo granted it, and establish what grounds were offered.
-3. Identify what findings supported sealing.
-4. Review the text-message exhibit concerning acid.
-5. Compare the exhibit to the witness's denial.
-6. Reconstruct courtroom layout and line of sight: bench, witness, Petricevic, me, and any courtroom staff.
-7. Ask the redacted witness, under proper authority, whether he saw Loo shake his head from side to side before the denial and what he understood from that movement.
-8. Ask Petricevic, under proper authority, what he saw and understood.
-9. Ask whether Petricevic performed an HRPC 8.3(b) analysis.
-10. Ask whether any report was made.
-11. Ask Loo what the movement was and why he cut off the attempted record statement.
-12. Identify whether the Commission on Judicial Conduct, ODC, any court administrator, or any law-enforcement body ever reviewed the sealed audio.
-13. Produce written reasons for any declination that state which primary records were reviewed.
-14. Document and preserve the specific context, date, audience, and exact wording of the redacted witness's reported pre-trial statement referencing a federal contact.
-15. Determine whether DEA and HPD narco/vice intake records exist from the pre-trial drug-activity reports.
-16. Determine whether any undisclosed federal relationship, protection arrangement, cooperation status, benefit, inducement, or non-prosecution understanding existed concerning the redacted witness.
-17. Determine whether any such relationship or benefit was known to, attributable to, or discoverable by a government actor.
-18. Determine whether any post-event representation relied on the contested testimony or the sealed record in a way that could matter under HRPC 8.4(f), 8.4(c), or 8.4(a).
-19. Determine whether Petricevic made or retained any contemporaneous note of what he saw and understood.
-20. Determine whether any post-event professional duty arose under HRPC 3.3, 3.4, 8.3(b), 8.4(f), 8.4(c), or 8.4(a), based on what Petricevic saw, understood, later represented, and whether any preservation or report would disclose protected client information.
-21. Obtain any reports, contemporaneous correspondence, and witness accounts documenting a professionally recognized concern, whether it was communicated, and the reasons given for communicating it or remaining silent, subject to the applicable confidentiality analysis.
+| Issue | Evidence that could settle it |
+|---|---|
+| [Sealing and preservation](/record/#questions-sealing) | The complete December 2 audio, unsealed or preserved for authorized independent review. Compare Petricevic’s request, Loo’s ruling, the grounds offered and the findings supporting the order. |
+| Knowledge of the denial | The complete text-message exhibit about LSD, the sworn answer and the evidence counsel actually offered. Compare the messages with the denial in context. |
+| Knowledge of the signal | Reconstruct the positions and sight lines of Loo, the witness, Petricevic, court staff and me. Take separate accounts of what each saw and understood before the denial and during my interruption. Compare them with the audio and any contemporaneous notes. |
+| [Petricevic’s decision](/record/#questions-petricevic) | Any Rule 8.3(b) assessment, report, intake record, correspondence or witness account of a concern he expressed. Establish when he recognized the issue, what he communicated or withheld and why, subject to Rule 1.6. |
+| Later representations | Compare any later use of the testimony or sealed record with what counsel knew then. Test any resulting duties under HRPC 3.3, 3.4, 8.3(b) and 8.4(a), (c) and (f), including whether preservation or reporting would disclose protected information. |
+| [Institutional review](/record/#commission-decision) | Access records and listening notes from the Commission, Office of Disciplinary Counsel, court administrators or law enforcement, plus the written reasons for any declination and the primary records reviewed. |
+| The witness’s reference to a federal contact | Preserve the precise words, date, context and audience. Check the pre-hearing DEA and HPD Narcotics/Vice intake records. Establish whether any federal relationship, protection, cooperation arrangement, benefit or non-prosecution understanding existed and what any government actor knew, could discover or was responsible for. |
 
-Those records would clarify the dispute without requiring the public to accept my visual account on faith. They would also prevent the sealed audio from functioning simultaneously as evidence and as barrier.
+The records could test my account independently. [The federal referral](/record/#doj-referral) also gives investigators a place to start tracing which of those checks anyone performed.
 
-## Alternative Explanations and the Records That Could Test Them {#the-strongest-innocent-reading}
+## Explanations That Must Account for the Entire Sequence {#the-strongest-innocent-reading}
 
-A fair analysis must state the best version of the opposing position. The strongest version can accept my perception of the room without reducing it to generic confusion—I saw what I saw—and it concentrates instead on intent and institutional caution.
+[The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) gives my account. [Test each explanation against the whole sequence](#mens-rea-i-loo). If Petricevic missed the signal or misunderstood it, what did he see and hear from his seat? Compare his account with the witness’s and mine. Then ask Petricevic to account for my unfinished sentence, Loo’s response and his own request for sealing.
 
-As to intent, the most favorable account available to Loo is generic courtroom reaction without communicative purpose. That explanation must address the timing, direction, and expression documented in [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) and examined in [Mens Rea I](#mens-rea-i-loo). Those circumstances make the innocent account harder to sustain in my assessment; they do not themselves establish corrupt intent.
+If Petricevic relied on confidentiality, identify what a report would have disclosed about the representation, why Rule 1.6 protected it and whether an exception or consent permitted disclosure.
 
-As to caution, a lawyer who reports a sitting judge on a contested allegation places at risk his client's interests, his standing before the local bench, and his exposure to sanction for a frivolous or weaponized complaint. The limited scope of Rule 8.3(b) exists precisely to prevent every adverse gesture from becoming a discipline file. Rule 1.6 requires examination of the information a report would disclose and any lawful basis for disclosure. None of this should be waved away.
+A report satisfying Rule 8.3(b) would settle the nonreporting question. The rule required no report if Petricevic lacked actual knowledge of a qualifying violation or if Rule 1.6 barred the disclosure necessary to report it.[^6][^10] What do the witnesses, contemporaneous notes and intake records show?
 
-The remaining access question is separate from intent: what grounds supported sealing, what review is legally available, and what records did the responsible bodies examine? Confidentiality, jurisdictional limits, or a procedural decline do not by themselves establish avoidance or bad faith. Authorized review of the audio, courtroom layout, and participant accounts could test the competing explanations. Records showing substantive review or an independently justified restriction would change the assessment of institutional handling.
+If the seal blocked review, identify the request, ruling and provision that stopped it. If the Commission received the [recording](/hawaii-courts/zero-commission-judicial-conduct/#who-listened), show who examined it. A delivery receipt proves only delivery.
 
 ## The Professional Duty to Convert Ambiguity
 
-HRPC 8.3(b) exists to interrupt institutional silence by moving qualifying knowledge of serious misconduct into process. This fact pattern raises a possible weakness: where the best-positioned lawyer represents the beneficiary of disputed conduct, professional obligations and client-facing incentives may pull in different directions. Establishing how counsel resolved that tension here requires evidence of what he perceived, knew, and did.
+I had the least power in that courtroom. I was the one who tried to preserve what the judge did. I was the one who reported him. The lawyer looking toward the bench represented the man who benefited from the signal.
 
-The rule says "shall" when its requirements are met. The incentive model asks what could discourage participants from clarifying whether they are met. Independent review of the sealed audio and participant accounts is how that question can be tested.
+Rule 8.3(b) says “shall” when its requirements are met. I tried to make the record. I reported the judge. **The lawyer who asked to seal that record still has to account for his own decision.**
 
 ## Sources and Notes
 
@@ -578,3 +565,7 @@ The rule says "shall" when its requirements are met. The incentive model asks wh
 [^30]: *United States v. Flint*, 993 F.2d 885 (Table) (9th Cir. 1993) (unpublished memorandum disposition), available through [Justia](https://law.justia.com/cases/federal/appellate-courts/F2/993/885/310361/). The Justia copy labels the disposition as a Ninth Circuit memorandum and includes the Rule 36-3 nonpublication notice. Current Ninth Circuit Rule 36-3 treats unpublished dispositions and orders as nonprecedential and limits citation of pre-2007 unpublished dispositions in courts of the circuit, while preserving narrow exceptions including factual-purpose citation. This article uses *Flint* only as a nonprecedential factual illustration that a nod can carry evidentiary meaning when surrounding context supplies that meaning; it is not cited as authority for judicial misconduct, HRPC 8.3(b), Section 242, subornation, or any criminal element. ([archival copy — Justia case](/sources/silent-conspiracy-rule-83-mens-rea/Justia_US_v_Flint.html)) ([archival copy — Ninth Circuit Rule 36-3 PDF](/sources/silent-conspiracy-rule-83-mens-rea/Ninth_Circuit_FRAP_Rules_2025.pdf))
 
 [^31]: Frances J. Milliken, Elizabeth W. Morrison, and Patricia F. Hewlin, [An Exploratory Study of Employee Silence: Issues that Employees Don't Communicate Upward and Why](https://onlinelibrary.wiley.com/doi/10.1111/1467-6486.00387), *Journal of Management Studies* 40(6), 1453–1476 (2003). DOI: [10.1111/1467-6486.00387](https://doi.org/10.1111/1467-6486.00387). Interviews with 40 employees identify relational and reputational concerns; they do not supply a lawyer's actual-knowledge or reporting standard. ([archival copy — author manuscript](/sources/academic-foundations/Milliken_Employee_Silence_2003.pdf))
+
+[^32]: Hawaii State Judiciary, [Hawaiʻi Court Records Rules](https://www.courts.state.hi.us/wp-content/uploads/2025/01/hcrr.htm), Rules 10.4, 10.10 and 15(a), (e). The published history of Rule 10.4 lists its last amendment as effective September 26, 2019. The rules describe access and transcript procedures. The sealing order and any decisions on access requests would establish their application here. ([archival copy](/sources/reporting-duty-rule-83/Hawaii_Court_Records_Rules.html))
+
+[^33]: Hawaiʻi State Judiciary, Wilson M.N. Loo, [2024 financial disclosure statement, short form](https://www.courts.state.hi.us/wp-content/uploads/2025/04/LooWilson2024FDS.pdf#page=1), filed April 10, 2025, SCFD-11-0000237, docket 37, PDF p. 1, “Term of Office.” ([archival copy](/sources/commission-reporting/LooWilson2024FDS.pdf#page=1))

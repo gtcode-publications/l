@@ -78,5 +78,15 @@
     "archived_on": "2026-10-06",
     "sha256": "35f4f214654a0d48a66ce14c084b35eb7db4db476d94d6e4089298c76ffaeae0",
     "bytes": 16256
+  },
+  {
+    "file": "Hawaii_HRE_Rule_614.html",
+    "publisher": "Hawaiʻi State Legislature",
+    "title": "Hawaiʻi Rules of Evidence, Rule 614",
+    "publication_date": "1980",
+    "source_url": "https://data.capitol.hawaii.gov/hrscurrent/Vol13_Ch0601-0676/HRS0626/HRS_0626-0001-0614.htm",
+    "archived_on": "2026-12-14",
+    "sha256": "2df3b8c576e9e1d28a5ad57f3c9b4a23a28ce4bf7ab0138609a0340f57f39f75",
+    "bytes": 5348
   }
 ]

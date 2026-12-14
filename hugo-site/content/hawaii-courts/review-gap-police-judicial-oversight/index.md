@@ -2,7 +2,7 @@
 exception: true
 title: "The Review Gap"
 date: 2025-08-26
-lastmod: "2026-12-13"
+lastmod: "2026-12-14"
 author: Ekewaka Lono
 draft: false
 type: "investigation"
@@ -12,7 +12,7 @@ portfolio_index: "/hawaii-courts/"
 homepage_exclude: true
 seo_title: "The Review Gap: HPD Reports and Judicial Oversight"
 published_display: "August 26, 2025"
-modified_display: "December 13, 2026"
+modified_display: "December 14, 2026"
 case_details:
   - label: "HPD 22-353421"
     value: "September 12, 2022 · Classified “MISC PUB”"
@@ -54,7 +54,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2025-08-26T00:00:00Z"
-article_modified_time: "2026-12-13T00:00:00-10:00"
+article_modified_time: "2026-12-14T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Wilson Loo"
@@ -98,7 +98,7 @@ structured_data_graph:
       description: "HPD marked the attack entry “MISC PUB.” A prosecutor closed my assault referral without contact. The Commission on Judicial Conduct declined renewed review."
       image: "https://gtcode.com/img/ou-review-gap-og-1200x630.jpg"
       datePublished: "2025-08-26T00:00:00Z"
-      dateModified: "2026-12-13T00:00:00-10:00"
+      dateModified: "2026-12-14T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -151,25 +151,25 @@ HPD personnel responded to reports about Judge Loo by calling him "honorable." T
 
 Police received my reports. The Commission received my complaint. Their responses are set out below.
 
-Who received each complaint? For every complaint closed, who closed it, what evidence had they examined and what reason did they put in writing?
+**Who received each complaint? Who closed it?** Identify the evidence each decision-maker examined and the reason each put in writing.
 
 ### Law Enforcement
 
-I want HPD to account for each decision between my call and the copy it handed me. [The Report Numbers](/hawaii-courts/the-report-numbers/#report-register) identifies the files. [The Man Who Tried to Run Me Down](/hawaii-courts/the-man-who-tried-to-run-me-down/) gives the events behind them.
+I want [HPD to account for each decision](/record/#questions-hpd) between my call and the copy it handed me. [The Report Numbers](/hawaii-courts/the-report-numbers/#report-register) identifies the files. [The Man Who Tried to Run Me Down](/hawaii-courts/the-man-who-tried-to-run-me-down/) gives the events behind them.
 
 | Stage | What I brought to HPD | What I want answered |
 | --- | --- | --- |
-| Intake | I called 911 after he crossed the double yellow and identified him to police. | Which dispatch event and officer assignment correspond to the call at about 9:50 a.m.? |
-| Documentation | The entry I saw was **22-353421**. The September 12 card transcription gives **22-353654**. | What did each file contain before redaction? Who approved “MISC PUB”? |
-| Investigation | In June he accelerated his truck at me and skidded to a stop just short of me. In July he sped past within a foot and cut across my bicycle’s path. | Who compared my calls with the July 24 demand to leave me alone and the September attack? |
+| Intake | I called 911 after he crossed the double yellow and identified him to police. | Identify the dispatch event and officer assignment for my call at about 9:50 a.m. |
+| Documentation | The entry I saw was **22-353421**. The September 12 card transcription gives **22-353654**. | Who approved “MISC PUB”? Produce the original entries for authorized review and compare them with the redacted copies. |
+| Investigation | In June he accelerated his truck at me and skidded to a stop just short of me. In July he sped past within a foot and cut across my bicycle’s path. | Who compared my calls, my July 24 demand to be left alone and the September attack? Show the review notes. |
 | Service | I delivered the order on September 16 under **22-359628**. I called again on September 20 under **22-365099**. | What did the station ledger show at eight that morning and four that afternoon? |
-| Referral | HPD sent the Starbucks assault to prosecutors. | Which other incidents went with it? Who decided what the prosecutor would see? |
-| Charging | The prosecutor closed the assault referral after the hearing. | What did she review and why did she close it without asking me about the date? |
-| Follow-up | I supplied additional information on May 26, 2024, concerning **24-173698**. | Who got the supplement, what did they do with it and what decision did they communicate? |
+| Referral | HPD sent the Starbucks assault to prosecutors. | Who chose the incidents that went to the prosecutor? Identify the referral packet and related reports. |
+| Charging | The prosecutor closed the assault referral after the hearing. | Produce the [assault prosecutor’s decision notes](/record/#questions-prosecutor). Why close the referral without asking me about the date? |
+| Follow-up | I supplied additional information on May 26, 2024, concerning **24-173698**. | Who received the supplement, what action followed and what decision did you communicate to me? |
 
 I went to HPD Records before the hearing. HPD had advised me to avoid PaaLaa Road. I changed my route. When he overtook me on Haleʻiwa Road I called 911, and [his lawyer used the ride against me](/hawaii-courts/lawyer-in-the-room-bosko-petricevic/#who-followed-whom).
 
-Did anyone reviewing my complaints compare [HPD’s account of that call and its release history](/hawaii-courts/the-report-numbers/#police-records-in-court) with the exhibits and Petricevic’s argument on the hearing audio? Identify the reviewer and the comparison in the review file.
+Compare [HPD’s account of that call and its release history](/hawaii-courts/the-report-numbers/#police-records-in-court) with the exhibits and Petricevic’s argument on the hearing audio. Who made that comparison? Identify the reviewer and the findings.
 
 Officer Shatoo responded to the September 12 attack. On the morning of September 20 he told me the man had been served with my protective order. I reported the Breakers encounter that afternoon under **22-365099**. I remember Officer Brandt telling me the man had been served but could still harass me because the return of service hadn’t been processed. I later called HPD and confirmed service.
 
@@ -179,15 +179,17 @@ My earlier written account says I was told he had “not yet been served.” I a
 
 **Starbucks assault referral and date correction.** HPD investigated the Starbucks assault and referred it to prosecutors, as the [reporting chronology](/disclosures/prior-law-enforcement-contact/#additional-reported-events) records. My original report gave November 2021. A contemporaneous photograph I found in 2026 established January 2022. The referral was still open at the December 2, 2022 hearing. The prosecutor closed it later that December without contacting me. In 2026 I sent her the photograph and corrected date and received no response. The [account of the referral](/record/#account-23) gives that sequence and identifies the outstanding questions.
 
-None of my reports resulted in a prosecution of the defendant. I never received an answer covering the full course of conduct I reported. Identify the officer or prosecutor who reviewed those incidents together and produce the decision.
+I identified the man who tried to run me down. I reported the earlier vehicle attacks. I sought protection from HPD and then went to court. None of my reports resulted in his prosecution. I never received an answer covering the full course of conduct I reported.
+
+**Who examined the full course of conduct I reported?** Identify the officer, supervisor or prosecutor, the evidence that person reviewed and the decision that followed. If nobody reviewed the incidents together, say so.
 
 ### Who reviewed both of Brandt’s encounters with me? {#brandt-review}
 
-After 2022, Brandt stopped another officer from taking my [report of the Hartmann death threat](/disclosures/before-the-tax-office/#years-later-trying-to-put-the-threat-into-a-police-record). Identify the officer he stopped. What had I already told that officer? What did he hear Brandt say? Had he taken notes, contacted Communications or begun entering the complaint? Account for any record he started and what became of it.
+After 2022, Brandt stopped another officer from taking my [report of the Hartmann death threat](/disclosures/before-the-tax-office/#years-later-trying-to-put-the-threat-into-a-police-record). The other officer’s account, notes and any entry he began could establish what happened to it.
 
-Once Brandt stopped him, who took responsibility for my complaint? Did anyone assign another officer, create a report, notify a supervisor or contact me afterward? Did a supervisor review Brandt’s decision before learning I was challenging it? Give the dates of the intervention, the first notice to a supervisor and the first review.
+The timing of any reassignment, notice to a supervisor and review matters. A supervisor who had already reviewed Brandt’s decision before I challenged it could have left a record independent of my challenge.
 
-Did anyone review both the Breakers response and this later intervention? Identify the reviewer and produce the findings. Did the reviewer interview the officer Brandt stopped? Produce that officer’s account and identify any material differences between the two officers’ explanations. Compare [what Brandt knew about me](/hawaii-courts/the-report-numbers/#brandt-records) before each encounter with his account of why he acted.
+[HPD, identify the reviewer](/record/#questions-hpd) who examined both encounters. Did that person interview the officer Brandt stopped? Produce the findings. Compare [what Brandt knew about me](/hawaii-courts/the-report-numbers/#brandt-records) before each encounter with his account of why he acted.
 
 Hupe and Hill's account of frontline discretion places individual decisions within overlapping governance and accountability relationships.[^1] That framework makes the distinctions between intake, investigation, prosecutor referral, and charging consequential: a decision at one stage can determine what information reaches the next institution.
 
@@ -200,6 +202,8 @@ Other articles in this series examine SHOPO arbitration and officer reinstatemen
 
 **Public record (Hawaiʻi State Judiciary website, May 2025):** The website listed **Wilson M.N. Loo** as an active First Circuit Per Diem Judge, after the Commission's March 2025 letter stated that he had left service in July 2024.
 {{< /evidence-callout >}}
+
+On April 10, 2025, Loo filed his own disclosure giving **July 20, 2024** as the end of his per diem term.[^2] I reported him while he was on the bench. The Commission’s [first decision](/record/#commission-decision) came before the term end he supplied. Its [refusal to review the matter again](/record/#commission-renewed-review) came afterward.
 
 ### The Procedural Gap
 
@@ -234,7 +238,7 @@ My complaints entered official channels. The Commission reported a 2023 insuffic
 - The Hartmann threat
 - The defendant’s statement, “I have another buddy who is federal.”
 
-This matter has been referred to the **DOJ Public Integrity Section**, which acknowledged receipt of the complaint.
+This matter has been referred to the [**DOJ Public Integrity Section**](/record/#doj-referral), which acknowledged receipt of the complaint.
 
 Successor reporting examines specific elements of this case in greater detail: *[The Two Questions](/hawaii-courts/two-questions-wilson-loo/)* addresses the evidentiary path to resolution. *[The Nod](/hawaii-courts/the-nod-visual-allegation/)* holds the canonical firsthand courtroom account. *[The Zero Commission](/hawaii-courts/zero-commission-judicial-conduct/)* documents the oversight body's reviewability failure. *[The Paper Bag](/hawaii-courts/paper-bag-self-investigation/)* examines Hawaiʻi's self-investigation model. *[Mechanisms of Review Failure](/hawaii-courts/mechanisms-of-review-failure/)* supplies general vocabulary only; case evidence remains in the article-specific records and witness questions.
 
@@ -251,3 +255,5 @@ These files do not establish coordination between police and judicial oversight.
 ## Sources and Notes
 
 [^1]: Peter Hupe and Michael Hill, [Street-Level Bureaucracy and Public Accountability](https://onlinelibrary.wiley.com/doi/10.1111/j.1467-9299.2007.00650.x), *Public Administration* 85(2), 279–299 (2007). DOI: [10.1111/j.1467-9299.2007.00650.x](https://doi.org/10.1111/j.1467-9299.2007.00650.x). Their framework concerns frontline discretion within governance and accountability relationships. ([archival copy — institutional publication record and abstract](/sources/academic-foundations/Hupe_Hill_Accountability_2007.html))
+
+[^2]: Hawaiʻi State Judiciary, Wilson M.N. Loo, [2024 financial disclosure statement, short form](https://www.courts.state.hi.us/wp-content/uploads/2025/04/LooWilson2024FDS.pdf#page=1), filed April 10, 2025, SCFD-11-0000237, docket 37, PDF p. 1, “Term of Office.” ([archival copy](/sources/commission-reporting/LooWilson2024FDS.pdf#page=1))

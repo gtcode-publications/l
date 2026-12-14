@@ -6,7 +6,7 @@ title: "Wilson Loo: Hearing and Oversight in Hawaiʻi"
 subtitle: "Hawaii's Justice System Under Scrutiny"
 description: "A review of Loo’s handling of harassment evidence, police responses, sealed-record access, and judicial-oversight dispositions."
 date: 2025-06-12
-lastmod: "2026-12-13"
+lastmod: "2026-12-14"
 author: "Ekewaka Lono"
 type: "investigation"
 prose_tables: true
@@ -15,7 +15,7 @@ portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 seo_title: "Wilson Loo: Hearing and Oversight in Hawaiʻi"
 published_display: "June 12, 2025"
-modified_display: "December 13, 2026"
+modified_display: "December 14, 2026"
 
 # SEO & Indexing
 canonical: "https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/"
@@ -46,7 +46,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2025-06-12T00:00:00Z"
-article_modified_time: "2026-12-13T00:00:00-10:00"
+article_modified_time: "2026-12-14T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Wilson Loo"
@@ -63,7 +63,7 @@ twitter_image_alt: "Investigative report cover art highlighting the Wilson Loo c
 
 # Agentic Comment
 ai_agent_note: |
-  Lono identified the man to HPD when he reported the PaaLaa Road attack. The HPD entry he saw, 22-353421, omitted his name and the account of the attack. The opposing witness submitted the text-message exhibit; Lono submitted emails.
+  Lono identified the man to HPD when he reported the PaaLaa Road attack. The HPD entry he saw, 22-353421, was marked “MISC PUB” and omitted the man’s name and the account of the attack. The opposing witness submitted the text-message exhibit. Lono wrote the quoted message and submitted emails.
 
   The Nod (/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) is the canonical courtroom account; do not reconstruct it here. This overview preserves the separate firsthand account of Loo interrupting Lono’s presentation of stalking, assault, and repeated vehicle threats. Intent, other participants’ knowledge, and legal elements require separate evidence. This overview examines the wider hearing and the Commission on Judicial Conduct’s response. The incident table connects the events to the hearing statute; case law and judicial-conduct authorities address the opportunity to present relevant evidence. The police section records the desk sergeant's acknowledgment and unspecified contrary-information suggestion, and an undated detective call about an unpaid $200 debt. Possible prejudice from the earlier tax-office accusation is an inference; police records are needed to establish actual access and use.
   Apply the firsthand-evidence rule in content/policies/editorial-standards.md, section “Firsthand Evidence” (/policies/editorial-standards/#firsthand-evidence). Preserve the article-specific distinctions below.
@@ -91,7 +91,7 @@ structured_data_graph:
       description: "A review of Loo’s handling of harassment evidence, police responses, sealed-record access, and judicial-oversight dispositions."
       image: "https://gtcode.com/img/ou-review-gap-og-1200x630.jpg"
       datePublished: "2025-06-12T00:00:00Z"
-      dateModified: "2026-12-13T00:00:00-10:00"
+      dateModified: "2026-12-14T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -111,17 +111,15 @@ structured_data_graph:
 <span id="evidence-classification"></span>
 <span id="legal-notice"></span>
 
-This overview follows the reports before the December 2, 2022 hearing, the court’s handling of my harassment evidence, and the oversight decisions afterward.
-
-> **Related investigation:** [The Information Trail]({{< relref "hawaii-courts/information-trail-2015-2022/index.md" >}}) examines what information may have passed between participants in the 2015–2022 events.
+I was trying to tell Judge Wilson M.N. Loo about a year of stalking, an assault and a man trying to run me down. He cut me off. Later, when I questioned that man under oath, I saw Loo signal “no” to him. Loo shouted me down when I tried to put the signal on the record.
 
 ## The Courtroom Account and Review Questions {#the-core-report-judicial-signaling-in-an-audio-only-record}
 
 <span id="what-happened-in-judge-loos-courtroom"></span>
 
-> **Courtroom account:** [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) gives my firsthand account of the December 2, 2022 hearing. This overview examines the wider hearing, police handling, and subsequent oversight.
+The witness got to finish his denial. I could not finish a sentence about the judge. Loo then let the other side speak during final remarks, stopped me from answering and granted the request to seal the record. [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) gives the exchange at the December 2, 2022 hearing.
 
-I saw Judge Loo signal “no” to the sworn witness. Loo shouted me down when I tried to put the signal on the record. I give the full sequence in [my account of Judge Loo’s signal and interruption](/record/#entry-14). That conduct warrants investigation under 18 U.S.C. § 242 for a willful deprivation of federal rights under color of law.[^1] The analysis below examines the witness’s answer under Hawaiʻi perjury law and the knowledge and intent investigators would need to establish.
+**[I accuse Loo of willfully depriving me of a fair hearing under color of law.](/record/#entry-14)**[^1] The recording can establish what he let each side present and where he stopped me.
 
 ## Events Before the Hearing {#reported-pre-hearing-events}
 
@@ -152,23 +150,29 @@ This chronology presents firsthand events and institutional outcomes. Intake not
 
 ## The Perjury Accusation {#the-alleged-perjury-material-false-testimony-under-oath}
 
-The sworn denial and text-message exhibit documented in [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) are the factual premises for the perjury inquiry. The exhibit’s presence alone does not establish the witness’s knowledge or all elements of the offense.
+I saw him furnish me LSD inside Stonefish Grill. He denied it under oath. He submitted the text-message exhibit. I wrote “I took the acid.” I submitted emails. [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) gives the sequence. [The Two Questions](/hawaii-courts/two-questions-wilson-loo/#materiality) asks which disputed fact in either petition the denial could have affected and what the full exchange corroborates.
 
-Hawaiʻi’s [perjury statute, HRS §710-1060](https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0710/HRS_0710-1060.htm), requires a false statement in an official proceeding under an oath required or authorized by law, which the speaker does not believe to be true. A conviction also requires the court to find the statement materially false. The oath, actual provision of LSD, denial, witness’s knowledge, and materiality need to be examined through testimony and the complete court file. I reported the denial as perjury; no perjury conviction is reported here.
+Hawaiʻi’s [perjury statute, HRS §710-1060](https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0710/HRS_0710-1060.htm), requires a false statement in an official proceeding under an oath required or authorized by law, which the speaker does not believe to be true. A conviction also requires the court to find the statement materially false. I reported his denial as knowing perjury. Put his words under oath beside the full exchange he submitted and the accounts of our dealings in both petitions.
 
 ## The Witness Signal and the Audio-Only Record {#the-subornation-theory-the-audio-only-advantage}
 
-The recording limitations described in [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) make contemporaneous preservation relevant to review; the audio cannot corroborate the visual act itself.
+When I began describing [what I had just seen](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence), the recording could capture my words. It could never capture Loo’s face.
 
 ### The Legal Questions {#the-subornation-theory}
 
-The federal question is whether signaling a sworn witness toward a “no” answer and cutting off my attempt to preserve the signal amounted to a willful deprivation of a federal right under color of law, under 18 U.S.C. §242.[^1] An investigation would need to identify the federal right deprived, such as the right to an impartial tribunal and a fair hearing, and establish willfulness. The signal and interruption warrant that inquiry; they do not by themselves establish all the elements of a federal crime.
+I want federal investigators to examine the entire sequence under 18 U.S.C. §242.[^1] Did Loo use his authority to direct sworn testimony and then deliberately stop me from preserving the evidence of his interference? The rights at stake were my right to an impartial tribunal and a fair hearing.
 
-The text exhibit’s presence in the file does not alone establish that Loo knew its contents or knew the anticipated answer was false. His knowledge requires testimony, communications, or other evidence of what he had seen and understood.
+The filing date can establish when the exhibit reached the court. What had Loo read before the witness answered? Compare the filing, any reference to it on the audio and Loo’s own explanation with the [questions about his knowledge and intent](/hawaii-courts/two-questions-wilson-loo/#a-separate-hawaiʻi-false-testimony-question).
 
-### Judge Loo's Background: Oversight Experience as Context
+### Who reviewed the complaint against Judge Loo? {#judge-loos-background-oversight-experience-as-context}
 
-Loo had served on Hawaiʻi’s Commission on Judicial Conduct. His prior Commission service supports my inference that he understood the limitations of judicial oversight and of an audio-only record. Whether Loo intended to prevent preservation requires evidence beyond his prior Commission service; the observed conduct is documented in [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence).
+I believe Loo understood exactly what an audio-only record would leave out. **He stopped the one person trying to put his signal on that recording.**
+
+His wife, Janice Luke Loo, had served on the Commission that received my complaint.[^15] The Commission’s report gives April 16, 2022 as her term end. The state directory gives April 16, 2025.[^16][^17] In his disclosure for 2023, filed April 23, 2024, Loo himself listed his wife’s three-year Commission position.[^18] The dates and the filing strongly support a further term. The [appointment and departure records](/record/#judicial-appointments) would establish whether she was serving when I reported him and when the Commission acted.
+
+[The Zero Commission](/hawaii-courts/zero-commission-judicial-conduct/#how-are-conflicts-handled) compares the rosters and the votes required for action. The question for my file begins before any vote, with [who received it for review](/record/#commission-screening).
+
+**Correction — December 14, 2026.** I previously attributed Commission service to Wilson Loo. The seat in his disclosures was his wife’s. I have not verified a separate appointment for him.[^15]
 
 <span id="the-right-to-present-the-harassment-case"></span>
 
@@ -182,7 +186,7 @@ After testimony ended, Loo let the other man address the court again and stopped
 
 On September 15, Judge William M. Domingo signed a temporary order directing him to stay out of contact with me. [My summary of that order](/hawaii-courts/the-man-who-tried-to-run-me-down/#competing-orders) records a preliminary finding of probable cause to believe harassment had occurred and further harassment might be imminent. On December 2, Loo denied my petition for an injunction and granted his.
 
-Judge Loo, what evidence did you hear about the conduct in my petition? Which allegations did you reject? What did you find about the kick, the truck attacks at Malama and Breakers, the cut across my bicycle’s path and the attempt to run me down on PaaLaa Road? Identify the findings that led you to deny my petition and grant his.
+The rulings turned my request for protection on its head. The [findings on the two petitions](/record/#questions-loo) should show how Loo evaluated the kick, the attacks at Malama and Breakers, the cut across my bicycle’s path and the attempt to run me down on PaaLaa Road.
 
 ### The Court Had to Hear the Evidence
 
@@ -204,7 +208,9 @@ I used my [three-page hearing statement and handwritten inventory](/hawaii-court
 | I changed routes on HPD advice. He drove past me on September 22 and yelled “Stop harassing me.” | September 21–22 calls, the 22-367717 reference and the September 28 dispatch account. Which incidents did I get to finish describing? |
 | He overtook me on Haleʻiwa Road, slowed beside me and growled. His lawyer portrayed me as stalking him. | The separate post-service call, counsel’s exact argument, my opportunity to respond and Loo’s findings on each petition. |
 
-Judge Loo, which of my reports did you examine? **What act of mine did you find constituted harassment?** Identify the evidence and findings supporting each ruling. Then point to where on the recording you let me answer Petricevic’s account of that ride.
+**What act of mine constituted harassment?** On the ride Petricevic used against me, his client came up behind me. Loo stopped me from answering that accusation.
+
+Judge Loo, identify the evidence and findings supporting each ruling. Then point to where on the recording you let me answer Petricevic’s account of that ride.
 
 ### Nervousness Was No Reason to Cut Off the Case
 
@@ -222,34 +228,46 @@ The Judiciary's *Principles of Professionalism for Hawaiʻi Judges* are equally 
 
 Charles Gardner Geyh distinguishes three dimensions of judicial impartiality: procedural fairness to the parties, ethical standards governing the judge's conduct, and a political dimension concerning public confidence in the judiciary. A process adequate in one dimension may fail in another.[^11] The hearing record must therefore be examined for the fairness of Loo's conduct independently of the Commission's later disposition.
 
-The audio can establish where Loo stopped me and what he allowed the other side to say. Those interruptions can be heard even though the recording cannot show his head movement.
+### What Loo did while the witness was on the stand
 
-## The Accountability Loophole: Judicial Review Foreclosed
+Loo could have asked me to rephrase my question. Hawaiʻi Rule of Evidence 614(b) let him question the witness himself. The commentary quotes the Hawaiʻi Supreme Court in *Territory v. Kekipi* on the limits of that power. A judge may clear up a misunderstanding but “should never assume the duties of counsel.”[^12]
+
+**Authority to question a witness gave Loo no authority to supply the answer.** He could have asked for clarification aloud, on the record. I watched him turn to the witness and shake his head “no” while my question was pending.
+
+Rules 1.2 and 2.2 address public confidence and impartiality. Rule 2.3, Comment 2, expressly recognizes the effect a judge’s facial expressions and body language can have on perceptions of bias. Rule 2.11(a) asks whether impartiality might reasonably be questioned, subject to the rule of necessity.[^6] Loo kept deciding both petitions after he stopped me from describing his own conduct. [I want him to account for that decision.](/record/#questions-loo)
+
+The recording can test three separate decisions. Play my presentation of the vehicle attacks up to the point where Loo stopped me. Play my question through the sworn answer and my unfinished statement. Then play the closing exchange and identify who had the last opportunity to answer. The people facing the bench can speak to the movement itself.
+
+Petricevic asked for sealing and Loo granted it. Compare the recorded request with the docket, order and findings. [What access did the order restrict?](/hawaii-courts/reporting-duty-hrpc-8-3b/#the-sealed-audio-is-the-witness)
+
+## The Accountability Loophole — I Reported Loo Before He Left Office {#the-accountability-loophole-judicial-review-foreclosed}
 
 ### The Departure and Jurisdictional Window
 
-The Commission's March 13, 2025 correspondence reports that an earlier complaint received an "insufficient evidence" disposition on March 22, 2023. It separately declined review of my renewed complaint, stating that Wilson Loo was "no longer a per diem judge as of July 2024" and invoking the Commission's 90-day former-judge jurisdictional window.
-
-**The Jurisdictional Timeline:**
-
-- **December 2022:** I contacted the Commission immediately after the December 2 hearing. The intake file is needed to establish how that contact was classified and what conduct it recorded.
-- **March 22, 2023:** The Commission closed an earlier complaint for "insufficient evidence," according to its March 13, 2025 letter
-- **May/June 2024:** I reported Gene and Rita Hartmann to an HPD officer.
-- **July 2024:** Wilson Loo reportedly left his position as per diem judge
-- **March 2025:** Commission on Judicial Conduct stated it had "no jurisdiction"
-  because Loo had left office
-- **May 2025:** Hawaii State Judiciary website listed Wilson M.N. Loo as an active
-  First Circuit Per Diem Judge
+| Date | What happened |
+|---|---|
+| December 2022 | I reported the signal and the interruption immediately after the December 2 hearing. |
+| March 22, 2023 | The Commission closed an earlier complaint for “insufficient evidence,” according to its March 13, 2025 letter. |
+| July 20, 2024 | The end of Loo’s per diem term according to his own subsequent disclosure.[^19] |
+| March 13, 2025 | The Commission declined renewed review, citing the time since Loo’s departure. |
+| April 10, 2025 | Loo filed the disclosure giving that term end.[^19] |
+| May 2025 | The Judiciary’s website still listed Loo as an active First Circuit Per Diem Judge. His name was later removed. [The order ending his appointment and the roster history](/record/#commission-renewed-review) could explain the discrepancy. |
 
 ### The Jurisdictional Gap
 
-The Commission's March 13, 2025 letter to me describes the jurisdictional basis for its non-review:
+The Commission gave me this reason in its March 13, 2025 letter.
 
 > "Wilson M. N. Loo is no longer a per diem judge as of July 2024. Pursuant to Rule 8.2(b) of the Rules of
 > the Supreme Court of Hawai'i, the Commission has no jurisdiction to consider a complaint against any
 > justice or judge if the submission is more than 90 days after the judge leaves office."
 
-The Commission's refusal foreclosed renewed review. My December 2022 contact and the Commission's reported March 2023 disposition predate Loo's departure. [Rule 8.2(b)](https://www.courts.state.hi.us/wp-content/uploads/2025/10/rsch.htm) ties the deadline to when conduct is reported. Rule 8.2(c)(3) provides that resignation or retirement before or after an investigation or proceeding begins does not itself remove jurisdiction before final Supreme Court action. The earlier contact does not by itself establish that the Commission retained jurisdiction to reopen a closed matter. The intake and review file are needed to establish what conduct was reported, how it was classified, what evidence the Commission examined before its March 2023 disposition, and the basis for its later refusal. In particular, did it obtain the hearing audio, investigate Loo’s courtroom signal, or interview courtroom witnesses?
+My original report and the reported disposition both preceded the departure date given in the letter. [Rule 8.2(b)](https://www.courts.state.hi.us/wp-content/uploads/2025/10/rsch.htm) measures the deadline by the report of the conduct. Rule 8.2(c)(3) addresses continuing jurisdiction despite resignation or retirement. Rule 8.6(h)(2) permits reference to a closed file in later proceedings. **I reported Loo while he was still on the bench.** The Commission invoked the time since his departure when it [refused renewed review](/record/#commission-renewed-review). That deadline cannot explain what it did with my first report.[^13] Identify the authority you applied to each submission. Did anyone examine the original file before refusing renewed review?
+
+### The Oversight Sequence {#institutional-non-response}
+
+The [Commission on Judicial Conduct](https://www.courts.state.hi.us/courts/judicial_conduct/commission_on_judicial_conduct) reported 651 inquiries and zero complaints processed in the fiscal year of the March 2023 closure.[^14] [The Zero Commission](/hawaii-courts/zero-commission-judicial-conduct/#complaint-classification) asks how it counted my submission. The [review notes and decision](/record/#commission-decision) could tell me whether anyone listened to Loo cut me off.
+
+When I separately asked the Ethics Commission about Loo’s conduct, it expressed confusion about its authority. Its response concerns a different inquiry.
 
 ### Stanley’s Earlier Representation {#the-audrey-stanley-connection-a-related-oversight-question}
 
@@ -261,26 +279,11 @@ The dedicated Stanley counsel-file disclosure is [The Threat Report](/hawaii-cou
 
 ### Documented Professional Background: Rutgers Law and Organized-Crime Prosecution
 
-Public alumni records from Rutgers Law School establish that Wilson M.N. Loo graduated in the Class of 1980 (Rutgers Law '80). According to official Rutgers biographical records, prior to his judicial service and private practice, Loo served as Honolulu's Organized Crime Prosecutor (as a Deputy Prosecuting Attorney for the City and County of Honolulu from approximately 1980 to 1984).
+[Rutgers Law’s alumni account](https://law.rutgers.edu/alumni-updates-1) identifies Loo as a 1980 graduate and a former organized-crime prosecutor for Honolulu.
 
 I also attended Rutgers University before moving to Hawaiʻi. In the November 2015 encounter, a person introduced as a New Jersey State Police organized-crime task force investigator invoked my North Jersey childhood connections.
 
-Loo’s earlier work as an organized-crime prosecutor raises questions about whether he maintained interstate law-enforcement contacts or received information about me through them. His biography does not establish that he prosecuted cases involving New Jersey figures or knew about the 2015 investigator encounter. The Information Trail examines those questions.
-
-### The Oversight Sequence {#institutional-non-response}
-
-The May 2025 Judiciary listing still included Loo’s name. His name was later removed.
-
-**The Institutional Sequence:**
-
-1. The hearing described in [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) took place; its audio record was later sealed
-2. The Commission reported a March 22, 2023 insufficient-evidence disposition of an earlier complaint
-3. The judge leaves per diem service before renewed review
-4. Commission claims lack of jurisdiction after 90-day window
-
-Sealing limited access to the hearing record, and the [Commission on Judicial Conduct](https://courts.ehawaii.gov/courts/judicial_conduct/commission_on_judicial_conduct) invoked the jurisdictional deadline to refuse renewed review. Intake, review, conflict, and disposition records could establish how both complaints were handled.
-
-When I queried the Ethics Commission, it stated confusion over its own authority. The inquiry and response should be preserved and reviewed separately from the Commission on Judicial Conduct’s dispositions.
+Loo’s earlier work as an organized-crime prosecutor raises questions about whether he maintained interstate law-enforcement contacts or received information about me through them. His biography does not establish that he prosecuted cases involving New Jersey figures or knew about the 2015 investigator encounter. [The Information Trail](/hawaii-courts/information-trail-2015-2022/) examines those questions.
 
 <span id="the-police-response-a-pattern-of-non-response"></span>
 <span id="the-police-response-intake-credibility-and-non-response"></span>
@@ -298,7 +301,8 @@ consistently dismissive:
 The police responses included the following:
 
 - Officer Shatoo told me the man had been served with my TRO. Officer Brandt acknowledged service but told me the man could still harass me because the return of service had not been processed. I called HPD again and confirmed service. What did Brandt know about the return, and what authority did he rely on when he told me that? HPD service records, CAD/RMS entries, officer notes, body-camera footage, and related records can establish what each officer knew and what was represented.
-- During a later attempt to report the Hartmann murder threat, Officer Brandt blocked another officer from receiving my report. After that intervention, I disclosed prior FBI contact while an officer stated, in substance, that members of an unnamed public figure's circle were allowed to make murder threats.
+- I reported Gene and Rita Hartmann to an HPD officer in May or June 2024.
+- When I tried to report the Hartmann death threat to an officer assigned to another district, Officer Brandt stopped him from taking my report. After that intervention, I disclosed prior FBI contact while an officer stated, in substance, that members of an unnamed public figure's circle were allowed to make murder threats.
 - Officers dismissed reports or refused to receive them; the files are needed to establish what review followed
 - A desk sergeant acknowledged, in substance, that there was something in my report, then suggested possible contrary information without identifying an actual report or witness
 - During an undated call I recall as after the PaaLaa Road incident, a detective said, in substance, that I had been paid under the table and would not pay tax on it. I had never received the money.
@@ -314,13 +318,7 @@ I identified him to HPD when I reported the attack. I described how he accelerat
 
 A witness disputing my account should be able to say where they were and what they saw: his path, speed, distance from me, and the near miss. Someone who did not see the incident cannot establish that it did not happen simply by saying they saw nothing.
 
-The records questions are specific:
-
-1. What contrary account, if any, existed when the sergeant spoke to me? Who supplied it, when was it recorded, and what could that person actually see?
-2. What fact did it contradict, and what did HPD do to resolve the conflict?
-3. What did HPD record about my conversation with the sergeant and any decision to limit or close the investigation?
-
-The report **22-353421** file, supplements, CAD/RMS history, supervisor notes, witness statements, and any retained station recording or bodycam are the records to examine.
+The **22-353421** file, supplements, CAD/RMS history, supervisor notes, witness statements and any retained station or body camera recording could establish whether [the sergeant had a contrary account](/record/#questions-hpd) and how HPD handled it.
 
 HPD's own reporting policy requires officers to document complaints and prepare complete reports regardless of whether prosecution is likely. It also requires supervisors to check completeness and accuracy and officers to document classification changes made after a report is submitted. Those requirements appear in Policy 8.06, dated November 1, 2016. The original report, supplements, supervisor comments, and classification history should show how HPD handled my complaint; any amendments governing its 2022 handling must also be checked.[^9]
 
@@ -330,20 +328,13 @@ HPD's own reporting policy requires officers to document complaints and prepare 
 
 I spoke by phone with an HPD detective on a date I cannot now identify. I recall the call as after the September 12, 2022 PaaLaa Road incident. He said, in substance, that I had been paid roughly $200 under the table and would not pay tax on it. The man I reported had never paid me. He still owed me the money. I cannot identify the detective, and I am paraphrasing his words.
 
-I had gone to HPD because this man tried to run me down. The detective turned the conversation to taxes on money I had never received. Where did he get the claim that I had been paid, and what did he do about the vehicle attack? HPD needs to answer both questions.
+I had gone to HPD because this man tried to run me down. The detective turned the conversation to taxes on money I had never received. **Where did he get the claim that I had been paid, and what did he do about the vehicle attack?** HPD needs to answer both questions.
 
 The source of the detective’s claim is unknown. Records could establish whether it came from the work dispute, a misunderstanding, my [earlier tax-office case](/hawaii-courts/the-hypothetical-gun/), or another source. That earlier case ended in a hung jury, no retrial, and expungement; its existence does not establish that the detective accessed or used it.
 
 HRS § 831-3.2(b) requires a person with an expungement certificate to be treated as not having been arrested, subject to the statute's exceptions. Subsection (d)(3) permits disclosure to law enforcement acting within its duties, and subsection (i) preserves chapter 846 information. The law can leave earlier information accessible to police.[^10] Access to an old accusation is not proof of guilt, and that accusation supplies no evidence that I received the $200.
 
-The old tax-office accusation does not establish that I received $200 in this work dispute. I was never paid. If HPD relied on the old case to question my credibility, it needs to identify the facts it relied on, account for the hung jury and absence of a conviction, and explain how that history affected its response to my report.
-
-The records questions are:
-
-1. Who was the detective, when did the conversation occur, and which report or assignment did it concern? Was the tax remark recorded in contact notes or a supplement?
-2. Who told the detective I had been paid, or what document led him to say it? Did he read the messages seeking payment, and did his notes record that the debt remained unpaid?
-3. Did he look up the earlier tax-office case or receive information about it from someone else? What did he read, did it show the hung jury and absence of a conviction, and did he use it to judge my credibility?
-4. Did the tax remark affect the investigation, classification, or closure of my vehicle report? What did supervisors review, and what reasons did they record?
+**I was never paid.** [HPD, identify the source of that accusation](/record/#questions-hpd) and explain whether the detective used the tax case to discount my report.
 
 Report **22-353421** is the place to start because of when I recall the call occurring; I cannot confirm that the call was assigned to that report. The records to examine include linked reports, detective contact and assignment notes, supplements, supervisor reviews, classification changes, any retained phone or database-query logs, and the expungement certificate and court orders. They could show who made the remark, where it came from, and whether the old tax case prejudiced the handling of my complaint.
 
@@ -351,7 +342,7 @@ Report **22-353421** is the place to start because of when I recall the call occ
 
 Days before the hearing, I overheard the defendant say on the phone, “I have another buddy who is federal.”
 
-Who was the person you referred to on that call? Had you discussed me, my police reports or the upcoming hearing with that person? Identify the dates and any messages or call records that document those conversations.
+[His account of that conversation](/record/#questions-witness), any messages and the call records could identify the person he meant and whether they discussed me or the hearing.
 
 ## Post-Trial Context Kept Separate
 
@@ -365,11 +356,11 @@ I had contacted federal authorities about serious criminal matters before these 
 
 ## Accountability Barriers and Open Questions
 
-The hearing record, HPD intake and disposition records, and CJC correspondence raise separate review questions. Each decision needs its own explanation. Reported statements about official contacts do not connect these decisions without evidence of a relationship and its use.
+I identified the man to HPD. The entry I saw left him and the attack out. I tried to describe what Loo did. He stopped me. I reported him to the Commission. It says it closed a complaint for “insufficient evidence.” **[Who went looking for the evidence?](/record/#commission-decision)**
 
 ## The Call for Investigation
 
-This case warrants federal review of the sealed record and witness testimony. An investigation could examine the following legal questions:
+I am calling for federal investigators to obtain the sealed record and interview the witnesses. [My questions for the DOJ Public Integrity Section](/record/#doj-referral) concern what happened after it acknowledged my referral.
 
 - **18 U.S.C. §242 — Deprivation of Rights Under Color of Law:** An investigation of the signal and cutoff would need to establish whether Loo, acting under color of law, willfully deprived me of an identified federal right, including the right to an impartial tribunal and a fair hearing.[^1]
 - **18 U.S.C. §1513(e) — Retaliation for Information Provided to Federal Law Enforcement:** I contacted the FBI and DEA before the hearing. The statute requires a knowingly harmful action taken with intent to retaliate for truthful information supplied to a law-enforcement officer about a possible federal offense. The officer must meet the federal definition in §1515(a)(4). Chronology alone does not establish that connection or intent. [Statutory text](https://www.law.cornell.edu/uscode/text/18/1513#e); [officer definition](https://www.law.cornell.edu/uscode/text/18/1515#a_4).
@@ -401,13 +392,11 @@ I saw Loo move his head. Ask each person in the room where they sat, where they 
 
 Play the complete audio from my question through the witness’s answer and my attempt to say “Let the record show that the judge just—”. Listen for where Loo interrupted and whether I ever got to finish. Compare the text-message exhibit in the file with the clerk’s register, the exhibits received and the court’s findings.
 
-For each complaint, identify the reviewer, the records they examined and the reason they gave for closing it. The Commission’s review file, HPD’s dispatch and intake records and the written decisions can answer those questions.
+The Commission’s review file, HPD’s dispatch and intake records and the written decisions could establish which officials reviewed the evidence and why they closed each complaint.
 
-### Correction Policy
+### Responses {#correction-policy}
 
-This publication maintains a commitment to factual accuracy. Any demonstrated factual errors will be
-promptly corrected with equal prominence. All corrections will be clearly marked and dated. Inquiries
-regarding factual assertions may be directed to me.
+Anyone who was in the courtroom or handled these reports can send an account or supporting records to [tips@gtcode.com](mailto:tips@gtcode.com).
 
 ## Sources and Notes
 
@@ -421,7 +410,7 @@ regarding factual assertions may be directed to me.
 
 [^5]: Hawaiʻi State Legislature, [Hawaiʻi Rules of Evidence, Rule 611: Mode and order of interrogation and presentation](https://data.capitol.hawaii.gov/hrscurrent/Vol13_Ch0601-0676/HRS0626/HRS_0626-0001-0611.htm), enacted 1980; its statutory history also records a general change in 1985. Subsection (a) authorizes reasonable control to ascertain truth, avoid needless consumption of time, and protect witnesses; it supplies the management standard used here. ([archival copy](/sources/loo-hearing-right-to-be-heard/Hawaii_HRE_Rule_611.html))
 
-[^6]: Hawaiʻi State Judiciary, [Order amending and restructuring the Hawaiʻi Revised Code of Judicial Conduct](https://www.courts.state.hi.us/docs/court_rules/pdf/2008/2008_rcjcam2_ada.pdf), December 17, 2008, effective January 1, 2009; compare the [current Judiciary text](https://www.courts.state.hi.us/wp-content/uploads/2025/07/rcjc_ada.htm). Application III covers per diem judges; Rules 2.6(a) and 2.8(b) address the right to be heard and judicial demeanor; Rule 2.2 comment [4] permits reasonable pro se accommodation. The relevant provisions appear in the historical order and remain in the current text. ([archival historical code](/sources/loo-hearing-right-to-be-heard/Hawaii_RCJC_2008_Order.pdf))
+[^6]: Hawaiʻi State Judiciary, [Order amending and restructuring the Hawaiʻi Revised Code of Judicial Conduct](https://www.courts.state.hi.us/docs/court_rules/pdf/2008/2008_rcjcam2_ada.pdf), December 17, 2008, effective January 1, 2009; compare the [current Judiciary text](https://www.courts.state.hi.us/wp-content/uploads/2025/07/rcjc_ada.htm). Application III covers per diem judges. See Rules 1.2, 2.2, 2.3 and Comment 2, and 2.11(a) on impartiality, nonverbal conduct and recusal. Rules 2.6(a) and 2.8(b) address the right to be heard and judicial demeanor; Rule 2.2 comment [4] permits reasonable pro se accommodation. The relevant provisions appear in the historical order and remain in the current text. ([archival historical code](/sources/loo-hearing-right-to-be-heard/Hawaii_RCJC_2008_Order.pdf))
 
 [^7]: Hawaiʻi State Judiciary, [Principles of Professionalism for Hawaiʻi Judges](https://www.courts.state.hi.us/wp-content/uploads/2024/12/pphj_ada.htm), amended May 2, 2017, effective July 1, 2017. Principle 6 addresses presentation of a cause and a complete, accurate record without unreasonable or unnecessary interruption. The preamble specifies that the Principles do not create additional disciplinary standards. ([archival copy](/sources/loo-hearing-right-to-be-heard/Hawaii_Principles_Professionalism_2017.html))
 
@@ -432,3 +421,19 @@ regarding factual assertions may be directed to me.
 [^10]: Hawaiʻi State Legislature, [HRS Chapter 831, 2017 edition: § 831-3.2](https://data.capitol.hawaii.gov/sessions/session2017/HRS-Chapter-PDF%27s/HRS_0831.pdf), pp. 6–7. Subsection (b) supplies the protection after issuance of the certificate; (d)(3) provides the law-enforcement exception; (g) defines “arrest record” as photographic and fingerprint cards; (i) preserves chapter 846 information. Expungement and police access are therefore distinct questions. ([archival copy](/sources/hpd-intake-and-record-framing/Hawaii_HRS_831_2017.pdf)) [2018 Act 97](https://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH2018/SLH2018_Act97.pdf), approved June 29, 2018, effective July 1, 2018, §§ 2–3, amends § 831-3.2(a) and § 846-9; the latter permits dissemination of nonconviction data to criminal-justice agencies for criminal-justice purposes. These pre-2022 texts identify possible access routes, not an actual query or use in this case. ([archival copy](/sources/hpd-intake-and-record-framing/Hawaii_Act97_2018.pdf))
 
 [^11]: Charles Gardner Geyh, [The Dimensions of Judicial Impartiality](https://scholarship.law.ufl.edu/flr/vol65/iss2/4/), 65 *Florida Law Review* 493–551, abstract and Part II. The journal article distinguishes procedural, ethical, and political dimensions; the latter concerns public confidence. ([archival copy — journal article](/sources/academic-foundations/Geyh_Dimensions_Journal.pdf))
+
+[^12]: Hawaiʻi State Legislature, [Hawaiʻi Rules of Evidence, Rule 614: Calling and interrogation of witness by court](https://data.capitol.hawaii.gov/hrscurrent/Vol13_Ch0601-0676/HRS0626/HRS_0626-0001-0614.htm), subsection (b), enacted 1980, and commentary quoting *Territory v. Kekipi*, 24 H. 500, 504 (1918), on a judge’s role in clarifying testimony. ([archival copy](/sources/loo-hearing-right-to-be-heard/Hawaii_HRE_Rule_614.html))
+
+[^13]: Hawaiʻi State Judiciary, [Rules of the Supreme Court of Hawaiʻi](https://www.courts.state.hi.us/wp-content/uploads/2025/10/rsch.htm), Rules 8.2(b), 8.2(c)(3) and 8.6(h)(2). See also the [Commission’s explanation of its jurisdiction](https://courts.ehawaii.gov/courts/judicial_conduct/commission_on_judicial_conduct). ([archival copy](/sources/reporting-duty-rule-83/Hawaii_RSCH_2025.html))
+
+[^14]: Hawaiʻi Commission on Judicial Conduct, [33rd Annual Report, 2022–2023](https://www.courts.state.hi.us/wp-content/uploads/2025/07/AR-22-23.pdf#page=2), PDF pp. 2 and 5, fiscal-year totals and Commission operations. ([archival copy](/sources/commission-reporting/COJC_Annual_Report_2022_2023.pdf#page=2))
+
+[^15]: Hawaiʻi State Judiciary, Wilson M.N. Loo, [2014 financial disclosure](https://www.courts.state.hi.us/docs/news_and_reports_docs/judicial_disclosures/calendar_year_2014/Loo_Wilson_2014.pdf#page=5), filed April 23, 2015, PDF p. 5, and [2021 financial disclosure](https://www.courts.state.hi.us/wp-content/uploads/2022/08/LooWilson2021FDS.pdf), filed April 28, 2022, PDF pp. 1 and 6, SCFD-11-0000237. Both filings mark the Commission entry “(W).” [Civil Beat’s 2015 transcription](https://www.civilbeat.org/disclosures/wilson-loo/) omits that designation on the Commission line. The [2019 disclosure transcription](https://www.civilbeat.org/disclosures/wilson-loo-2-2-2-2/) specifies “(SPOUSE).” ([archival copy — 2014 filing](/sources/commission-reporting/Loo_Wilson_2014.pdf#page=5)) ([archival copy — 2021 filing](/sources/commission-reporting/LooWilson2021FDS.pdf))
+
+[^16]: Hawaiʻi Commission on Judicial Conduct, [32nd Annual Report, 2021–2022](https://www.courts.state.hi.us/wp-content/uploads/2023/12/COJC_AnnualRpt-21-22.pdf#page=7) and [33rd Annual Report, 2022–2023](https://www.courts.state.hi.us/wp-content/uploads/2025/07/AR-22-23.pdf#page=7), PDF p. 7 of each, “Commission Members,” including terms of service. ([archival copy — 2021–2022](/sources/commission-reporting/COJC_AnnualRpt-21-22.pdf#page=7)) ([archival copy — 2022–2023](/sources/commission-reporting/COJC_Annual_Report_2022_2023.pdf#page=7))
+
+[^17]: Hawaiʻi Legislative Reference Bureau, *Directory of State, County and Federal Officials*, [February 9, 2022 edition](https://lrb.hawaii.gov/wp-content/uploads/Directory_2022.pdf#page=143), p. 135 (PDF p. 143), and [June 21, 2023 edition](https://lrb.hawaii.gov/wp-content/uploads/Directory_2023.pdf#page=148), p. 140 (PDF p. 148), “Commission on Judicial Conduct.” The dates beside Janice L. Loo are “04-16-22” and “04-16-25,” respectively. ([archival copy — 2022](/sources/commission-reporting/Directory_2022.pdf#page=143)) ([archival copy — 2023](/sources/commission-reporting/Directory_2023.pdf#page=148))
+
+[^18]: Hawaiʻi State Judiciary, Wilson M.N. Loo, [2023 financial disclosure](https://www.courts.state.hi.us/wp-content/uploads/2024/06/LooWilson2023FDS.pdf#page=1), PDF p. 1, and [supplement to Item 7](https://www.courts.state.hi.us/wp-content/uploads/2024/06/LooWilson2023FDSattch.pdf#page=2), PDF p. 2, filed April 23, 2024, SCFD-11-0000237, dockets 33 and 35. The filing names Janice Luke Loo as his spouse. The supplement marks the Commission position “(W)” and lists “Commissioner – 3 year term.” ([archival copy — filing](/sources/commission-reporting/LooWilson2023FDS.pdf#page=1)) ([archival copy — supplement](/sources/commission-reporting/LooWilson2023FDSattch.pdf#page=2))
+
+[^19]: Hawaiʻi State Judiciary, Wilson M.N. Loo, [2024 financial disclosure statement, short form](https://www.courts.state.hi.us/wp-content/uploads/2025/04/LooWilson2024FDS.pdf#page=1), filed April 10, 2025, SCFD-11-0000237, docket 37, PDF p. 1, “Term of Office.” ([archival copy](/sources/commission-reporting/LooWilson2024FDS.pdf#page=1))

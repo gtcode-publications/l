@@ -6,7 +6,7 @@ title: "The Nod: A Firsthand Courtroom Account"
 subtitle: "Judge Wilson Loo’s head signal and what the sealed audio can establish"
 description: "I saw Judge Wilson Loo shake his head “no” toward a sworn witness. Loo shouted me down when I tried to put the signal on the record."
 date: 2026-02-12
-lastmod: "2026-12-13"
+lastmod: "2026-12-14"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
@@ -14,7 +14,7 @@ portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 seo_title: "The Nod: A Firsthand Courtroom Account"
 published_display: "February 12, 2026"
-modified_display: "December 13, 2026"
+modified_display: "December 14, 2026"
 case_details:
   - label: "Hearing date"
     value: "December 2, 2022"
@@ -52,7 +52,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2026-02-12T00:00:00Z"
-article_modified_time: "2026-12-13T00:00:00-10:00"
+article_modified_time: "2026-12-14T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Wilson Loo"
@@ -101,7 +101,7 @@ structured_data_graph:
       description: "I saw Judge Wilson Loo shake his head “no” toward a sworn witness. Loo shouted me down when I tried to put the signal on the record."
       image: "https://gtcode.com/img/ou-the-nod-og-1200x630.jpg"
       datePublished: "2026-02-12T00:00:00Z"
-      dateModified: "2026-12-13T00:00:00-10:00"
+      dateModified: "2026-12-14T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -123,51 +123,59 @@ structured_data_graph:
 
 ## The Courtroom Sequence {#the-courtroom-sequence}
 
-The December 2, 2022 injunction hearing before Judge Wilson M.N. Loo in Honolulu was recorded by audio only. I appeared pro se; Bosko Petricevic represented the redacted witness. The signal described below is my firsthand visual observation; the sealed audio can test the spoken sequence.
+On December 2, 2022, in Honolulu, I asked a sworn witness whether he had furnished me LSD. Inside Stonefish Grill, he had handed me the LSD himself. I asked slowly and deliberately, using the full term lysergic acid diethylamide.
 
-I witnessed the transfer inside Stonefish Grill. In court, I asked the sworn witness whether he had furnished me LSD. I asked slowly and deliberately, using the full term lysergic acid diethylamide.
+As I asked, I saw [Judge Wilson M.N. Loo](https://www.courts.state.hi.us/wp-content/uploads/2020/06/Loo-W-2019-FDS.pdf) turn from me toward the witness. He scrunched his nose, pursed his lips and moved his head broadly from side to side. The expression struck me as casual and familiar. Bosko Petricevic, the witness’s lawyer, sat facing the bench. I saw both him and the witness looking toward Loo.
 
-As I asked, I saw [Judge Loo](https://www.courts.state.hi.us/wp-content/uploads/2020/06/Loo-W-2019-FDS.pdf) turn from me toward the witness. He scrunched his nose, pursed his lips and moved his head broadly from side to side. The expression struck me as casual and familiar. Petricevic was seated facing the bench. I saw both him and the witness looking toward Loo.
+The witness answered “no.” **That was a lie.** He denied under oath what I had watched him do.
 
-The witness answered “no.” Under oath, he denied furnishing me the LSD.
+I immediately began, “Let the record show that the judge just—”
 
-I immediately tried to put the signal on the record: “Let the record show that the judge just—”. [Loo](https://disclosures.civilbeat.org/disclosures/wilson-loo-2-2/) cut me off, shouting, “Nah ah ah enough out of you!!”
+[Loo](https://disclosures.civilbeat.org/disclosures/wilson-loo-2-2/) cut me off, shouting, “Nah ah ah enough out of you!!”
+
+I represented myself at the injunction hearing. The court recorded audio only. The judge whose conduct I was trying to describe was the one who stopped me.
 
 I understood Loo to be giving the witness the answer. **I accuse Judge Loo of interfering with sworn testimony and stopping me from putting his conduct on the record as it happened.**
 
-I accuse the witness of perjury because I saw him make the transfer he denied under oath.
+I accuse the witness of perjury.
 
-I saw you both looking toward Judge Loo. My questions for the witness and Mr. Petricevic are the same. What did you see him do? What did you understand that movement to mean?
+I saw [the witness](/record/#questions-witness) and [Petricevic](/record/#questions-petricevic) looking toward Loo. I want each of you to answer separately. **What did you see him do? What did you understand that movement to mean?**
 
 Mr. Petricevic, what did you do when Loo stopped me from describing it?
 
 The witness had already submitted the text-message exhibit. I wrote the message, “I took the acid.” I submitted emails. Read the complete exchange in the sealed file alongside my question, his sworn denial and the interruption that followed.
 
+## Why I spoke up
+
+Loo let the witness finish his denial. [He stopped me](/record/#questions-loo) the instant I tried to describe his part in it. I spoke up because once that moment passed, the recording would preserve the answer and leave out the judge’s signal.
+
+[Principle 6](https://www.courts.state.hi.us/wp-content/uploads/2024/12/pphj_ada.htm) says a judge should let a self-represented party make a complete and accurate record “free from unreasonable or unnecessary judicial interruption.” The Principles create no additional grounds for discipline. [Rules 2.2 and 2.6(a) of the Hawaiʻi Revised Code of Judicial Conduct](https://www.courts.state.hi.us/wp-content/uploads/2025/07/rcjc_ada.htm) independently require a judge to act fairly and impartially and give each party the right to be heard according to law. **How did Loo honor those duties when he let the witness finish the denial and stopped me from describing the signal?**
+
+The [Judicial Conduct Code, Rule 2.3, Comment 2](https://www.courts.state.hi.us/docs/court_rules/pdf/2008/2008_rcjcam2_ada.pdf#page=14) specifically recognizes that facial expressions and body language can convey apparent bias. In my case, look at whom Loo faced, the question I was asking and when he moved his head.
+
 {{< evidence-callout tone="sealed" label="Sealed records" >}}
-The text-message exhibit and sworn denial remain in the sealed court record. Audio-only recording left the visual signal outside that recording, and the cutoff stopped my immediate description. Sealing restricted access to the aftermath. The [Loo overview](/hawaii-courts/wilson-loo-judicial-signaling/) holds the police responses, Commission dispositions, and Ethics Commission inquiry.
+The recording and text-message exhibit remain sealed. The microphone could never pick up Loo’s headshake. It could pick up the judge shouting down the person trying to describe it. [The Zero Commission](/hawaii-courts/zero-commission-judicial-conduct/#who-listened) explains why I want to know [who listened](/record/#commission-decision).
 {{< /evidence-callout >}}
 
-Read [my full account of Loo’s signal, interruption, and sealing](/record/#entry-14).
+See [Entry 14 of The Record](/record/#entry-14) for my accusation against Loo and the outcome of the hearing.
 
 ## The Separate Hearing Issue
 
 Loo also cut off my explanation of [the stalking, assault and vehicle attacks](/hawaii-courts/the-man-who-tried-to-run-me-down/); the [overview](/hawaii-courts/wilson-loo-judicial-signaling/#the-case-loo-cut-off) sets out that account and the court's duty to receive relevant evidence.
 
-## Competing Factual Accounts and Limits {#ordinary-defenses-and-limits}
+## Ask the two men facing the bench {#ordinary-defenses-and-limits}
 
-The sealed audio can establish when I began describing the signal, Loo’s response, and what was happening at that moment. Ask Loo why he stopped me before I could describe what he had done. Ask the people in the room where they were looking, what they saw, and how they understood the movement.
-
-I can tell you where the two men were looking. Each can answer for himself about what he saw.
+Question the witness and Petricevic separately. Where was Loo looking? Which way did he move his head? Had the witness answered yet? Put the same questions to me. Compare our answers with the view from each seat.
 
 ## Records Needed {#limits-of-the-public-record}
 
 <span id="what-would-falsify-this"></span>
 
-The sealed audio and court file can test the question, answer, attempted record statement, cutoff, sealing sequence, and text-message exhibit. Eyewitness accounts and courtroom layout can test the signal and opportunity to see it. Compare every account, including mine, with the timing of the exchange and the view from each seat. The [Loo overview](/hawaii-courts/wilson-loo-judicial-signaling/) holds the full hearing and reporting history; [The Two Questions](/hawaii-courts/two-questions-wilson-loo/) sets out the investigative steps.
+Play the audio from my question through the answer and my interrupted statement. Keep listening through final remarks and the sealing request. Compare the exhibit with the clerk’s register. [The Two Questions](/hawaii-courts/two-questions-wilson-loo/) sets out the interviews and records needed.
 
 ## Further Analysis
 
-The [Loo overview](/hawaii-courts/wilson-loo-judicial-signaling/) examines the hearing rights at stake. [The Reporting Duty](/hawaii-courts/reporting-duty-hrpc-8-3b/#federal-outer-ring-section-242-witness-exposure-and-investigability) develops the conditional federal criminal analysis, including Section 242 and *United States v. Lanier*, separately from this account of the event.
+The [Loo overview](/hawaii-courts/wilson-loo-judicial-signaling/) examines the hearing rights at stake. [The Lawyer in the Room](/hawaii-courts/lawyer-in-the-room-bosko-petricevic/#the-right-to-make-the-record) discusses *Butler* and the importance of describing a judge’s gestures aloud. [The Reporting Duty](/hawaii-courts/reporting-duty-hrpc-8-3b/#federal-outer-ring-section-242-witness-exposure-and-investigability) examines my federal civil-rights accusation under Section 242 and the fair-warning requirement in *United States v. Lanier*.
 
 ---
 
