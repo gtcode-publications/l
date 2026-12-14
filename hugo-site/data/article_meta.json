@@ -314,6 +314,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-30T04:19:15.820630+00:00"
   },
+  "news/ai-research/agents-that-wake-up-how-cuga-listens-acts-and-reports-back": {
+    "slug": "news/ai-research/agents-that-wake-up-how-cuga-listens-acts-and-reports-back",
+    "meta_description": "It is easy to get a CUGA agent off the ground, now you want it to wake up periodically work without a prompt and send the result to the chat app...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Agents That Wake Up: How CUGA Listens, Acts and Reports Back\",\n  \"description\": \"It is easy to get a CUGA agent off the ground, now you want it to wake up periodically work without a prompt and send the result to the chat app...\",\n  \"datePublished\": \"2026-12-14T03:12:19.488523+00:00\",\n  \"dateModified\": \"2026-12-14T03:12:19.488523+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up\"\n  },\n  \"url\": \"https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:12:44.046672+00:00"
+  },
   "news/ai-research/agi-is-not-multimodal": {
     "slug": "news/ai-research/agi-is-not-multimodal",
     "meta_description": "> \"In projecting language back as the model for thought, we lose sight of the tacit embodied understanding that undergirds our intelligence.",
@@ -1090,6 +1097,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Driving American battery innovation forward\",\n  \"description\": \"Advancements in battery innovation are transforming both mobility and energy systems alike, according to Kurt Kelty, vice president of battery,...\",\n  \"datePublished\": \"2025-12-01T21:28:34.526921+00:00\",\n  \"dateModified\": \"2025-12-01T21:28:34.526921+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://news.mit.edu/2025/driving-american-battery-innovation-forward-1201\"\n  },\n  \"url\": \"https://news.mit.edu/2025/driving-american-battery-innovation-forward-1201\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:18:28.024220+00:00"
+  },
+  "news/ai-research/easing-power-grid-congestion": {
+    "slug": "news/ai-research/easing-power-grid-congestion",
+    "meta_description": "Introducing two new methods that help relieve power grid congestion in milliseconds Today, we introduce two new machine learning models, CANOS-PST...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Easing power grid congestion\",\n  \"description\": \"Introducing two new methods that help relieve power grid congestion in milliseconds Today, we introduce two new machine learning models, CANOS-PST...\",\n  \"datePublished\": \"2026-12-14T03:12:20.917869+00:00\",\n  \"dateModified\": \"2026-12-14T03:12:20.917869+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion\"\n  },\n  \"url\": \"https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:12:44.787035+00:00"
   },
   "news/ai-research/ecom-rlve-adaptive-verifiable-environments-for-e-commerce-conversational-agents": {
     "slug": "news/ai-research/ecom-rlve-adaptive-verifiable-environments-for-e-commerce-conversational-agents",
@@ -2343,6 +2357,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method\",\n  \"description\": \"Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. WorldLeague says powerful...\",\n  \"datePublished\": \"2026-12-11T05:13:45.315579+00:00\",\n  \"dateModified\": \"2026-12-11T05:13:45.315579+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://importai.substack.com/p/import-ai-483-googles-self-healing\"\n  },\n  \"url\": \"https://importai.substack.com/p/import-ai-483-googles-self-healing\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-11T05:14:14.412080+00:00"
+  },
+  "news/ai-research/import-ai-484-semi-autonomous-ai-research-google-s-cell-llm-and-a-love-letter-for-an-ai": {
+    "slug": "news/ai-research/import-ai-484-semi-autonomous-ai-research-google-s-cell-llm-and-a-love-letter-for-an-ai",
+    "meta_description": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI\",\n  \"description\": \"Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual...\",\n  \"datePublished\": \"2026-12-14T03:12:19.793727+00:00\",\n  \"dateModified\": \"2026-12-14T03:12:19.793727+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://importai.substack.com/p/import-ai-484-semi-autonomous-ai\"\n  },\n  \"url\": \"https://importai.substack.com/p/import-ai-484-semi-autonomous-ai\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:12:45.591929+00:00"
   },
   "news/ai-research/importai-449-llms-training-other-llms-72b-distributed-training-run-computer-vision-is-harder-than-generative-text": {
     "slug": "news/ai-research/importai-449-llms-training-other-llms-72b-distributed-training-run-computer-vision-is-harder-than-generative-text",
@@ -4066,6 +4087,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-01T21:40:36.775187+00:00"
   },
+  "news/ai-research/swarms-solos-messageboards-and-artifactory-when-does-it-help-to-let-a-swarm-talk": {
+    "slug": "news/ai-research/swarms-solos-messageboards-and-artifactory-when-does-it-help-to-let-a-swarm-talk",
+    "meta_description": "Part 2 of a blog series on how to build Agent Swarms from scratch. Read part 1 . In this series, we want to train agents to collaborate in...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?\",\n  \"description\": \"Part 2 of a blog series on how to build Agent Swarms from scratch. Read part 1 . In this series, we want to train agents to collaborate in...\",\n  \"datePublished\": \"2026-12-14T03:12:22.755030+00:00\",\n  \"dateModified\": \"2026-12-14T03:12:22.755030+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/training-swarms-part-2\"\n  },\n  \"url\": \"https://huggingface.co/blog/training-swarms-part-2\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:12:44.432399+00:00"
+  },
   "news/ai-research/system-helps-humans-predict-when-self-driving-cars-will-make-mistakes": {
     "slug": "news/ai-research/system-helps-humans-predict-when-self-driving-cars-will-make-mistakes",
     "meta_description": "Self-driving cars are often controlled by deep learning models that sometimes fail in unexpected situations. For instance, the car might...",
@@ -4647,6 +4675,13 @@
     "agent_callout": "",
     "generated_at": "2026-09-28T16:29:32.327925+00:00"
   },
+  "news/ai-research/what-you-can-build-in-24-hours-with-small-language-models-on-a-lenovo-thinkstation-pgx-nvidia-gb10": {
+    "slug": "news/ai-research/what-you-can-build-in-24-hours-with-small-language-models-on-a-lenovo-thinkstation-pgx-nvidia-gb10",
+    "meta_description": "Dharma-AI was one of the startups Lenovo and NVIDIA selected for their hackathon. There, we trained two models, quantized two, served four at once...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)\",\n  \"description\": \"Dharma-AI was one of the startups Lenovo and NVIDIA selected for their hackathon. There, we trained two models, quantized two, served four at once...\",\n  \"datePublished\": \"2026-12-14T03:12:18.843322+00:00\",\n  \"dateModified\": \"2026-12-14T03:12:18.843322+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx\"\n  },\n  \"url\": \"https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:12:45.157665+00:00"
+  },
   "news/ai-research/whats-the-right-path-for-ai": {
     "slug": "news/ai-research/whats-the-right-path-for-ai",
     "meta_description": "Who benefits from artificial intelligence? This basic question, which has been especially salient during the AI surge of the last few years, was...",
@@ -5143,6 +5178,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"A Taxonomy of Cognitive Security\",\n  \"description\": \"Last week, I listened to a fascinating talk by K. Melton on cognitive security, cognitive hacking, and reality pentesting.\",\n  \"datePublished\": \"2026-04-02T08:15:14.955326+00:00\",\n  \"dateModified\": \"2026-04-02T08:15:14.955326+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/04/a-taxonomy-of-cognitive-security.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/04/a-taxonomy-of-cognitive-security.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-04-02T08:16:17.696091+00:00"
+  },
+  "news/ai-security/a-three-point-plan-for-ai-regulation": {
+    "slug": "news/ai-security/a-three-point-plan-for-ai-regulation",
+    "meta_description": "This essay was written with Nathan E. Sanders, and originally appeared in The Guardian . This month’s elections demonstrated the American public’s...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"A Three-Point Plan for AI Regulation\",\n  \"description\": \"This essay was written with Nathan E. Sanders, and originally appeared in The Guardian . This month’s elections demonstrated the American public’s...\",\n  \"datePublished\": \"2026-12-14T03:12:04.117175+00:00\",\n  \"dateModified\": \"2026-12-14T03:12:04.117175+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:12:42.255496+00:00"
   },
   "news/ai-security/a-wav-with-a-payload-tue-apr-21st": {
     "slug": "news/ai-security/a-wav-with-a-payload-tue-apr-21st",
@@ -6074,6 +6116,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Arranca Cuulinaria: Festival del Buen Comer 2025 en el Reliz\",\n  \"description\": \"Chihuahua.- Este sábado 8 y domingo 9 de noviembre, se llevará a cabo Cuilinaria 2025, Festival Gastronómico por excelencia organizado por la...\",\n  \"datePublished\": \"2025-11-12T22:51:24.902094+00:00\",\n  \"dateModified\": \"2025-11-12T22:51:24.902094+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://laopcion.com.mx/local/arranca-cuulinaria-festival-del-buen-comer-2025-en-el-reliz-20251108-504263.html\"\n  },\n  \"url\": \"https://laopcion.com.mx/local/arranca-cuulinaria-festival-del-buen-comer-2025-en-el-reliz-20251108-504263.html\"\n}",
     "agent_callout": "",
     "generated_at": "2025-11-13T00:28:10.400596+00:00"
+  },
+  "news/ai-security/artex-ai-hacking-tool-used-by-cybercriminals-can-be-hacked-by-its-own-targets": {
+    "slug": "news/ai-security/artex-ai-hacking-tool-used-by-cybercriminals-can-be-hacked-by-its-own-targets",
+    "meta_description": "ARTEX , the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets\",\n  \"description\": \"ARTEX , the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can...\",\n  \"datePublished\": \"2026-12-14T03:12:02.725971+00:00\",\n  \"dateModified\": \"2026-12-14T03:12:02.725971+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:12:43.611794+00:00"
   },
   "news/ai-security/artex-ai-pentesting-tool-used-in-data-theft-attacks-on-south-korean-financial-firms": {
     "slug": "news/ai-security/artex-ai-pentesting-tool-used-in-data-theft-attacks-on-south-korean-financial-firms",
@@ -14188,6 +14237,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-14T18:16:17.783662+00:00"
   },
+  "news/ai-security/new-protopterus-windows-spyware-found-targeting-families-of-azerbaijani-political-prisoners": {
+    "slug": "news/ai-security/new-protopterus-windows-spyware-found-targeting-families-of-azerbaijani-political-prisoners",
+    "meta_description": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners\",\n  \"description\": \"Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family...\",\n  \"datePublished\": \"2026-12-14T03:12:03.362903+00:00\",\n  \"dateModified\": \"2026-12-14T03:12:03.362903+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:12:42.725470+00:00"
+  },
   "news/ai-security/new-python-backdoor-uses-tunneling-service-to-steal-browser-and-cloud-credentials": {
     "slug": "news/ai-security/new-python-backdoor-uses-tunneling-service-to-steal-browser-and-cloud-credentials",
     "meta_description": "Ravie Lakshmanan Apr 30, 2026 Cloud Security / Threat Intelligence Cybersecurity researchers have disclosed details of a stealthy Python-based...",
@@ -18332,6 +18388,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-16T18:22:20.435529+00:00"
   },
+  "news/ai-security/usb2shell-linux-kernel-flaw-lets-malicious-usb-devices-gain-root-access-without-login": {
+    "slug": "news/ai-security/usb2shell-linux-kernel-flaw-lets-malicious-usb-devices-gain-root-access-without-login",
+    "meta_description": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login\",\n  \"description\": \"A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or...\",\n  \"datePublished\": \"2026-12-14T03:12:03.735917+00:00\",\n  \"dateModified\": \"2026-12-14T03:12:03.735917+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:12:41.803261+00:00"
+  },
   "news/ai-security/use-gwp-asan-to-detect-exploits-in-production-environments": {
     "slug": "news/ai-security/use-gwp-asan-to-detect-exploits-in-production-environments",
     "meta_description": "Memory safety bugs like use-after-free and buffer overflows remain among the most exploited vulnerability classes in production software.",
@@ -19291,6 +19354,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-07T21:16:12.808901+00:00"
   },
+  "news/ai-security/will-ai-break-cryptography-this-week": {
+    "slug": "news/ai-security/will-ai-break-cryptography-this-week",
+    "meta_description": "Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Will AI Break Cryptography This Week?\",\n  \"description\": \"Rumors are swirling about some cryptanalytic breakthrough from one of the AI frontier models. Meanwhile, the newly formed Cryptography Incident...\",\n  \"datePublished\": \"2026-12-14T03:12:04.486003+00:00\",\n  \"dateModified\": \"2026-12-14T03:12:04.486003+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:12:43.238687+00:00"
+  },
   "news/ai-security/windows-exploitation-techniques-dangling-com-object-registrations": {
     "slug": "news/ai-security/windows-exploitation-techniques-dangling-com-object-registrations",
     "meta_description": "This short blog post is about abusing a privilege escalation bug that Microsoft recently fixed in Windows, CVE-2026-66804 , that I and 14 others...",
@@ -19815,6 +19885,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI Used to Promote Non-Existent Evacuation Flights From the Middle East\",\n  \"description\": \"The Netherlands’ largest newspaper, De Telegraaf, recently published an interview with a woman claiming to organise her own evacuation flights...\",\n  \"datePublished\": \"2026-03-13T00:15:57.549018+00:00\",\n  \"dateModified\": \"2026-03-13T00:15:57.549018+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.bellingcat.com/news/2026/03/12/ai-used-to-promote-non-existent-evacuation-flights-from-the-middle-east\"\n  },\n  \"url\": \"https://www.bellingcat.com/news/2026/03/12/ai-used-to-promote-non-existent-evacuation-flights-from-the-middle-east\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-13T00:16:12.244850+00:00"
+  },
+  "news/comp-journalism/ai-will-make-the-best-journalists-even-more-essential": {
+    "slug": "news/comp-journalism/ai-will-make-the-best-journalists-even-more-essential",
+    "meta_description": "In 2025, I took a year off from journalism to get a master’s in organizational social psychology. How do we process professional change?",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI will make the best journalists even more essential\",\n  \"description\": \"In 2025, I took a year off from journalism to get a master’s in organizational social psychology. How do we process professional change?\",\n  \"datePublished\": \"2026-12-14T03:12:35.707066+00:00\",\n  \"dateModified\": \"2026-12-14T03:12:35.707066+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/ai-will-make-the-best-journalists-even-more-essential\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:12:46.323108+00:00"
   },
   "news/comp-journalism/alan-rusbridger-joins-the-new-world-as-editor-at-large": {
     "slug": "news/comp-journalism/alan-rusbridger-joins-the-new-world-as-editor-at-large",
@@ -22196,6 +22273,13 @@
     "agent_callout": "",
     "generated_at": "2026-02-21T06:13:25.162484+00:00"
   },
+  "news/comp-journalism/journalism-remains-bad-at-self-promotion": {
+    "slug": "news/comp-journalism/journalism-remains-bad-at-self-promotion",
+    "meta_description": "In the late aughts, as the world’s economy was cratering, journalism and the news media weren’t spared, naturally. However, the reporting on our...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Journalism remains bad at self-promotion\",\n  \"description\": \"In the late aughts, as the world’s economy was cratering, journalism and the news media weren’t spared, naturally. However, the reporting on our...\",\n  \"datePublished\": \"2026-12-14T03:12:34.837471+00:00\",\n  \"dateModified\": \"2026-12-14T03:12:34.837471+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/journalism-remains-bad-at-self-promotion\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:12:46.694699+00:00"
+  },
   "news/comp-journalism/journalism-still-obtainable-career-for-young-as-88-with-nctj-qualification-get-jobs": {
     "slug": "news/comp-journalism/journalism-still-obtainable-career-for-young-as-88-with-nctj-qualification-get-jobs",
     "meta_description": "Evie Flynn (top), a reporter for Southwark News and Calum Leslie (bottom), a reporter for BBC Radio. Picture: Karla Lizethe Hunter Spend any time...",
@@ -24120,6 +24204,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Sky News moves into paid online content with planned launch of defence app\",\n  \"description\": \"Brochures about Sky News defence app at London Defence Conference in April 2026. Picture: Sky News Sky News is launching a paywalled app...\",\n  \"datePublished\": \"2026-04-20T14:16:03.306768+00:00\",\n  \"dateModified\": \"2026-04-20T14:16:03.306768+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/paywalls/sky-news-to-launch-subscription-based-defence-app\"\n  },\n  \"url\": \"https://pressgazette.co.uk/paywalls/sky-news-to-launch-subscription-based-defence-app\"\n}",
     "agent_callout": "",
     "generated_at": "2026-04-20T14:16:16.327074+00:00"
+  },
+  "news/comp-journalism/small-newsrooms-will-redefine-what-ai-literacy-means-for-them": {
+    "slug": "news/comp-journalism/small-newsrooms-will-redefine-what-ai-literacy-means-for-them",
+    "meta_description": "As we are getting inundated with synthetic content every day, journalists don’t have a choice but to upskill and learn how to identify and analyze...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Small newsrooms will redefine what AI literacy means for them\",\n  \"description\": \"As we are getting inundated with synthetic content every day, journalists don’t have a choice but to upskill and learn how to identify and analyze...\",\n  \"datePublished\": \"2026-12-14T03:12:35.221708+00:00\",\n  \"dateModified\": \"2026-12-14T03:12:35.221708+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/small-newsrooms-will-redefine-what-ai-literacy-means-for-them\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:12:45.950855+00:00"
   },
   "news/comp-journalism/snoopy-adolf-and-password-the-hungarian-government-passwords-exposed-online": {
     "slug": "news/comp-journalism/snoopy-adolf-and-password-the-hungarian-government-passwords-exposed-online",

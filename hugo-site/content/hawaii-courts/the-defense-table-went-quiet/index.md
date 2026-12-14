@@ -7,7 +7,7 @@ seo_title: "The Defense Table Went Quiet: Plea Pressure at Trial"
 subtitle: "Counsel’s preparation, the information I needed after chambers, and the plea he kept pressing despite my refusal."
 description: "My lawyer never got the booth photo I asked for. After the mock-pistol closing, he kept pressing me to take a plea while the jury deliberated."
 date: 2026-10-03
-lastmod: "2026-12-10"
+lastmod: "2026-12-13"
 case_details:
   - label: "Trial"
     value: "July 2017"
@@ -20,7 +20,7 @@ portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "October 3, 2026"
-modified_display: "December 10, 2026"
+modified_display: "December 13, 2026"
 # SEO & Indexing
 canonical: "https://gtcode.com/hawaii-courts/the-defense-table-went-quiet/"
 robots: "index, follow, max-image-preview:large"
@@ -61,7 +61,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2026-10-03T00:00:00-10:00"
-article_modified_time: "2026-12-10T00:00:00-10:00"
+article_modified_time: "2026-12-13T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Hawaii Courts"
@@ -103,7 +103,7 @@ structured_data_graph:
       description: "My lawyer never got the booth photo I asked for. After the mock-pistol closing, he kept pressing me to take a plea while the jury deliberated."
       image: "https://gtcode.com/img/ou-defense-table-og-1200x630.jpg"
       datePublished: "2026-10-03T00:00:00-10:00"
-      dateModified: "2026-12-10T00:00:00-10:00"
+      dateModified: "2026-12-13T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -180,7 +180,7 @@ If another trial meant substantial unpaid work, a remedy that benefited me could
 
 ### Opening
 
-By trial preparation, my working relationship with counsel had deteriorated. He continued pressing for a plea despite my repeated refusals and advised against including the Hartmann death threat in my testimony. During preparation, he told me he was counting on me looking guilty.
+Our relationship broke down before trial. When I raised the prospect of holding my lawyer accountable, he threatened to sue me. He continued to represent me and press for a plea despite my repeated refusals. He advised me to leave the Hartmann death threat out of my testimony. During preparation, he told me he was counting on me looking guilty.
 
 Counsel opened with words to the effect of:
 
@@ -190,9 +190,9 @@ The transcript controls the exact language and context. Counsel introduced the p
 
 ### The complaining tax official
 
-The complaining tax official supplied the state's account of the unrecorded booth encounter at the center of the prosecution. No neutral witness was inside the booth. Kwak's charging accusation about what I said was false. The encounter involved a demand for about seven times what I owed, escalating pressure inside a tiny enclosed booth, and my frantic attempt to surrender property and expose what was happening.
+No neutral witness was inside the tax-office booth. The encounter was unrecorded. Kwak shouted at me and demanded about seven times what I owed. As the pressure escalated inside that tiny, enclosed booth, I frantically tried to surrender my property and expose what was happening.
 
-Retained Trial Counsel's cross-examination was cursory and did little or nothing to test the central dispute.
+My lawyer’s cross-examination was cursory. He did not ask Kwak about the shouting or the amount he demanded. He never challenged Kwak on the false accusation he made against me before the grand jury.
 
 At trial, Young Kwak testified, in substance, that he merely told me which form to fill out. **That did not happen.** I immediately told Retained Trial Counsel that Kwak had lied and that no such exchange had occurred. Counsel replied, in substance, that the point was not material and was not perjury. The transcript can establish Kwak's exact words.
 
@@ -200,11 +200,11 @@ At trial, Young Kwak testified, in substance, that he merely told me which form 
 
 Kwak's earlier account was presented to the grand jury that indicted me. By trial, the State's presentation had changed. I had already denied the accusation to counsel. The State did not put it before the trial jury or play the recordings of my distress. Kwak instead described a routine exchange about a form. [The Hypothetical Gun](/hawaii-courts/the-hypothetical-gun/#what-did-not-reach-the-trial-jury) compares the accounts in detail. I have not confirmed whether the separate distress recordings were played to the grand jury.
 
-Keeping that material from the trial jury could have had a tactical benefit. That decision did not resolve how counsel should challenge the false form account I had just identified.
+Keeping the accusation from the trial jury could have helped me. It did nothing to test Kwak’s claim that he had simply told me which form to fill out. My lawyer left that account substantially unchallenged.
 
-To me, counsel let the earlier account disappear without seriously testing the routine exchange Kwak described in its place. Comparing Kwak's prior statements and checking when the form detail first appeared could have tested his credibility. Counsel could also have examined the payment demand and sequence, then sought a ruling outside the jury's presence before deciding how to use an inconsistency or recording. The court might have limited or excluded it; selective use or redaction was not guaranteed.
+He could have questioned Kwak about the payment demand and what happened next without bringing up the accusation. He could also have compared Kwak’s earlier statements to find out when the form detail first appeared and sought a ruling outside the jury’s presence on using an inconsistency or a recording to test Kwak’s credibility. The court might have limited or excluded that evidence, even in redacted form.
 
-Before trial, I had asked counsel to obtain a photograph of the actual booth for use as an exhibit. He did not obtain or use it. The booth was tiny, enclosed, and claustrophobic. The State's diagram made it look substantially larger and more comfortable. The jury saw that diagram without the photograph I had asked counsel to obtain.
+Before trial, I asked my lawyer to obtain a photograph of the booth for the jury. He did not obtain one. The State’s diagram made the cramped, enclosed booth look substantially larger and more comfortable than it was. My lawyer did not ask Kwak whether the diagram accurately depicted the booth.
 
 In *State v. Tetu*, decided in December 2016 before my trial, the Hawaiʻi Supreme Court recognized reasonable defense investigation as part of effective assistance. The case concerned access to a crime scene and discussed photographs and measurements.[^11] It supports examining how counsel investigated the booth’s dimensions and the State’s diagram. It does not establish that he had to obtain the particular photograph I requested.
 
@@ -217,9 +217,9 @@ I want the file and trial record to answer these questions.
 3. Was the statement tested through impeachment or credibility cross-examination?
 4. What legal analysis supported counsel's response that the point was immaterial and not perjury?
 5. Did counsel inspect the booth or assign anyone to photograph or measure it?
-6. Why was my requested photograph not obtained?
-7. Did counsel challenge the diagram's foundation, accuracy, scale, or capacity to mislead?
-8. What tactical reason, if any, did counsel document for not obtaining the requested photograph, and what other steps did he take to challenge the State's diagram or explain its limits?
+6. Why didn’t counsel obtain the photograph I requested?
+7. Why didn’t counsel ask Kwak whether the diagram accurately depicted the booth? What other challenges, if any, did he make to its foundation, accuracy or scale?
+8. What, if anything, did counsel show the jury to establish the actual dimensions and layout of the booth?
 
 Rules 1.1 and 1.3 require reasonably necessary preparation and reasonable diligence.[^13] Those duties apply to counsel's investigation of the witness and the booth.
 
@@ -345,13 +345,13 @@ Rule 1.2(a) put that decision in my hands.[^1]
 
 Counsel kept pressing.
 
-The confrontation moved to a courthouse bench while the jury deliberated. I was praying. Counsel scolded me, saying in substance that he did not **“believe in that religion stuff”**, while continuing to push the plea.
+While the jury deliberated, I sat on a courthouse bench praying. My lawyer kept pressing me to take the plea and scolded me for praying. He said, in substance, that he didn’t believe in “that religion stuff.”
 
 I had already refused the plea. Counsel kept trying to reverse my decision while twelve jurors were deciding the case. ABA Defense Function Standard 4-5.1(f) cautions against undue influence on a client's plea decision.[^21] What counsel said, the advice he gave, and the circumstances of that pressure matter when assessing whether he crossed that line.
 
-The prosecutor could offer reduced charges and counsel could recommend acceptance. A plea could also avoid the cost and uncertainty of another trial. But it required my consent.
+The decision whether to plead was mine. Responsibility for preparing and presenting my defense remained with my lawyer. In assessing his advice to take the plea, I also weigh how he prepared for trial, how he cross-examined Kwak and how he responded to Kanemoto’s closing.
 
-Counsel’s continued pressure showed how strongly he wanted me to accept. His file could help establish whether he was acting solely to protect me, whether his own interest in ending the case affected his advice, or both. The judge’s reasons for any decisions in chambers require a separate account.
+His file could help establish whether he was acting solely to protect me, whether his own interest in ending the case affected his advice, or both. The judge’s reasons for any decisions in chambers require a separate account.
 
 Counsel's notes and any courthouse witnesses could establish what he recorded, what I said, and how he continued the discussion after I refused.
 
@@ -480,7 +480,7 @@ The transcript, retainer, and counsel’s file can show what he reviewed, invest
 | **Prosecution diagram and defense challenge** | Exhibit list; diagram; foundation testimony; trial transcript | Evidence or demonstrative status, accuracy claims, scale, dimensions, objections, and tactical explanation |
 | **Actual booth versus trial depiction** | Photographs; measurements; floor plans; agency facility records | Booth dimensions, exit, participant positions, and differences from the State's depiction |
 | **Complaining-witness cross** | Trial transcript | What counsel asked, how extensive the examination was, and which disputed elements of the state's account were actually tested |
-| **Exclusion and alternative impeachment** | Discovery records; counsel file; admissibility motions and rulings; client communications | What counsel reviewed, why he kept charging material out, and what other means he investigated and pursued to challenge Kwak |
+| **Exclusion and alternative impeachment** | Discovery records, counsel’s file, communications with the prosecution, motions and rulings | Whether counsel conveyed my denial, how the accusation and recordings came to be omitted at trial, and what other ways he explored to challenge Kwak |
 | **Defense closing** | Closing transcript; preparation notes and client consultation, if recorded | Evidence used, choice of political theme, alternatives considered, and connection to the defense developed at trial; no assumed causal credit for the hung jury |
 | **Advice about my testimony** | Trial transcript; counsel notes; client communications; admissibility research | My trial testimony, counsel’s advice about the Hartmann episode, the risks and benefits he explained, his admissibility assessment, and my decision not to include it |
 | **Spoken closing and immediate interruption** | Closing transcript; minute entries; courtroom record | Exact language, objection, interruption or recess, chambers reference, whether the judge gave an instruction and its wording and timing if so, any mistrial request |
