@@ -1,0 +1,14 @@
+{{- $active := partial "exception/resolve-active-page.html" . -}}
+{{ $active.Title }}
+{{ $titleLen := len $active.Title }}{{ strings.Repeat "=" $titleLen }}
+
+Last Updated: {{ $active.Date.Format "2006-01-02" }}
+{{- with $active.Params.version }}
+Version: {{ . }}
+{{- end }}
+
+{{ $active.Content | plainify }}
+
+---
+Policy URL: {{ .Permalink }}
+Contact: {{ .Site.Params.author }}

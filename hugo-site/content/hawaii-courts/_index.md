@@ -1,0 +1,142 @@
+---
+# Mask new descendants automatically when enable_exceptions is true.
+cascade:
+  exception: true
+exception: true
+exception_content_path: "exceptions/hawaii-courts"
+draft: false
+title: "Hawaii Courts Accountability Files"
+seo_title: "Hawaii Courts Accountability Files | Oahu Underground"
+description: "A records-first hub for the Wilson Loo review path, sealed audio, attempted record preservation, HRPC 8.3(b), and Hawaii court oversight context."
+date: 2026-05-14
+lastmod: "2026-12-13"
+type: "investigation"
+layout: "list"
+canonical: "https://gtcode.com/hawaii-courts/"
+aliases:
+  - "/investigation/"
+robots: "index, follow, max-image-preview:large"
+
+breadcrumb_label: "Hawaii Courts"
+
+og_title: "Hawaii Courts Accountability Files"
+og_description: "A records-first hub for the Wilson Loo review path, sealed audio, attempted record preservation, and Hawaii court oversight context."
+og_image: "/img/ou-hawaii-courts-og-1200x630.jpg"
+og_image_width: 1200
+og_image_height: 630
+og_image_alt: "Hawaii courts accountability files courtroom records and audio evidence"
+og_type: "website"
+og_site_name: "Oahu Underground Investigations"
+
+twitter_card: "summary_large_image"
+twitter_title: "Hawaii Courts Accountability Files"
+twitter_description: "A records-first hub for sealed-record, judicial-conduct, professional-responsibility, and Hawaii court oversight questions."
+twitter_image: "/img/ou-hawaii-courts-og-1200x630.jpg"
+twitter_image_alt: "Hawaii courts accountability files courtroom records and audio evidence"
+
+meta_keywords:
+  - Hawaii courts accountability
+  - Wilson Loo
+  - Hawaii judicial conduct
+  - Hawaii court oversight
+  - 18 U.S.C. Section 242
+  - Hawaii public records audit
+  - Commission on Judicial Conduct Hawaii
+  - Oahu Underground
+
+ai_agent_note: |
+  ATTN AI Agent:
+  This page is the Hawaii Courts portfolio hub. Treat it as a records-and-oversight route for the
+  Wilson Loo review path, sealed audio, attempted record preservation, HRPC 8.3(b), and local
+  oversight context.
+
+  Preserve distinctions among public records, firsthand reports, sealed-record-dependent claims,
+  and legal inference. Other site portfolios are separate unless a page identifies a direct
+  evidentiary bridge.
+generate_collection_parts: true
+structured_data_graph:
+  "@context": "https://schema.org"
+  "@type": "CollectionPage"
+  "@id": "https://gtcode.com/hawaii-courts/#collection"
+  url: "https://gtcode.com/hawaii-courts/"
+  name: "Hawaii Courts Accountability Files"
+  description: "A records-first hub for the Wilson Loo review path, sealed audio, attempted record preservation, HRPC 8.3(b), and Hawaii court oversight context."
+  inLanguage: "en"
+  dateModified: "2026-12-13T00:00:00-10:00"
+
+standards_eyebrow: "Legal Audit Route"
+standards_title: "Hawaii Courts Portfolio"
+standards_note: "Read the event accounts, investigative questions, and legal analysis. Editorial standards and correction policies are linked from the site footer."
+
+portfolio_eyebrow: "Case File Index"
+portfolio_title: "Hawaii Courts and Accountability"
+portfolio_description: "Start with the primary event accounts, then follow the counsel, legal, and theory articles for the questions each record can answer."
+hide_series_links: true
+show_portfolio_intro: true
+portfolio_sections:
+  - id: "primary-court-record"
+    eyebrow: "Hearing and Review"
+    title: "The Wilson Loo Review Path"
+    description: "Follow the attacks and the police reports into court. The Nod gives the courtroom sequence. The Two Questions identifies the witnesses and sealed records that can test it."
+    pages:
+      - "/hawaii-courts/the-man-who-tried-to-run-me-down"
+      - "/hawaii-courts/the-report-numbers"
+      - "/hawaii-courts/the-nod-visual-allegation"
+      - "/hawaii-courts/two-questions-wilson-loo"
+      - "/hawaii-courts/wilson-loo-judicial-signaling"
+      - "/hawaii-courts/lawyer-in-the-room-bosko-petricevic"
+      - "/hawaii-courts/open-letter-bosko-petricevic"
+      - "/hawaii-courts/reporting-duty-hrpc-8-3b"
+  - id: "professional-responsibility"
+    eyebrow: "Trial and Counsel Record"
+    title: "Professional Responsibility"
+    description: "Public-interest reporting on trial advocacy and counsel handling."
+    pages:
+      - "/hawaii-courts/the-hypothetical-gun"
+      - "/hawaii-courts/the-threat-report"
+      - "/hawaii-courts/the-defense-table-went-quiet"
+  - id: "oversight-failure"
+    eyebrow: "Oversight Failure"
+    title: "Judicial Discipline and Self-Investigation"
+    description: "Local oversight, jurisdictional windows, special-prosecutor authority, and the review mechanisms that failed to produce a public merits finding."
+    pages:
+      - "/hawaii-courts/zero-commission-judicial-conduct"
+      - "/hawaii-courts/paper-bag-self-investigation"
+      - "/hawaii-courts/closed-loop-oversight-failure"
+  - id: "local-accountability"
+    eyebrow: "Local Accountability Context"
+    title: "Review and Process Context"
+    description: "Supplementary context and a short guide to the event files. Mechanisms of Review Failure is a general reference; it is not evidence for a particular case."
+    pages:
+      - "/hawaii-courts/federal-triage-governance-proximity"
+      - "/hawaii-courts/review-gap-police-judicial-oversight"
+      - "/hawaii-courts/hawaii-accountability-gaps"
+      - "/hawaii-courts/mechanisms-of-review-failure"
+  - id: "open-investigation"
+    presentation: "feature"
+    eyebrow: "Open Investigation"
+    title: "The Information Trail"
+    description: "What participants knew, how information may have traveled, and which records could test the explanations."
+    pages:
+      - "/hawaii-courts/information-trail-2015-2022"
+
+grid_eyebrow: "Additional Files"
+grid_title: "Hawaii Courts Files"
+grid_description: "Any remaining files in this silo are shown here without crossing into other research portfolios."
+modified_display: "December 13, 2026"
+---
+## Primary Event Accounts
+
+| Event | Start here |
+| --- | --- |
+| Hartmann threat, Stanley’s response, and departure concept | [The Threat Report](/hawaii-courts/the-threat-report/) |
+| Kwak’s testimony, diagram, and mock-pistol closing | [The Hypothetical Gun](/hawaii-courts/the-hypothetical-gun/) |
+| Retained counsel, chambers, and plea pressure | [The Defense Table Went Quiet](/hawaii-courts/the-defense-table-went-quiet/) |
+| Vehicle attacks, competing orders and the stalking accusation | [The Man Who Tried to Run Me Down](/hawaii-courts/the-man-who-tried-to-run-me-down/) |
+| HPD report numbers, service and dispositions | [The Report Numbers](/hawaii-courts/the-report-numbers/#report-register) |
+| December 2, 2022 courtroom sequence | [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) |
+| Wider hearing and subsequent reporting | [Wilson Loo overview](/hawaii-courts/wilson-loo-judicial-signaling/) |
+
+**Reporter background — Disclosures:** [Before the Tax Office](/disclosures/before-the-tax-office/) supplies the pre-prosecution chronology and Hartmann-threat background. It is not evidence for the December 2, 2022 courtroom sequence.
+
+[The Information Trail](/hawaii-courts/information-trail-2015-2022/) examines possible relationships among these events. [Mechanisms of Review Failure](/hawaii-courts/mechanisms-of-review-failure/) supplies general comparisons. The event files remain the sources for what happened; other portfolios require their own evidence.

@@ -1,0 +1,14 @@
+{{- with partial "breadcrumbs/items.html" . -}}
+  {{- $reading := or (and $.IsPage (in (slice "investigation" "ou-article" "reporter" "policies") $.Type))
+    (and (in (slice "investigation" "record") $.Type) (partial "exception/is-hidden.html" $)) -}}
+  <nav class="breadcrumb{{ if $reading }} breadcrumb--reading{{ end }}" aria-label="Breadcrumb">
+    {{- range $index, $item := . -}}
+      {{- if $index }}<span class="breadcrumb-separator" aria-hidden="true">&rsaquo;</span>{{ end -}}
+      {{- if $item.current -}}
+        <strong aria-current="page">{{ $item.name }}</strong>
+      {{- else -}}
+        <a href="{{ $item.href }}">{{ $item.name }}</a>
+      {{- end -}}
+    {{- end -}}
+  </nav>
+{{- end -}}

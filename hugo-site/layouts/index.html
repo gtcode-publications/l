@@ -1,0 +1,279 @@
+{{- if site.Params.alternative_homepage -}}
+{{- $alternativeHome := site.GetPage "/homepage-alternative" -}}
+<!doctype html>
+<html lang="{{ site.Language.Locale | default "en" }}">
+  <head>
+    <meta charset="utf-8" />
+    <title>{{ with $alternativeHome }}{{ .Title }}{{ else }}Hello{{ end }}</title>
+  </head>
+  <body>
+    {{- with $alternativeHome }}
+      {{ .Content }}
+    {{- end }}
+  </body>
+</html>
+{{- else -}}
+{{/* Standalone homepage - no baseof.html, no main.css */}}
+{{- $page := . -}}
+{{- $journalismTheme := partial "theme/is-journalism.html" $page -}}
+{{- $homepageOnly := partial "exception/homepage-only.html" . -}}
+{{- $record := site.GetPage "/record" -}}
+{{- $active := partial "exception/resolve-active-page.html" $page -}}
+{{- $isActiveException := and (not $homepageOnly) (ne $active.RelPermalink $page.RelPermalink) -}}
+{{- if $homepageOnly -}}{{- $active = $record -}}{{- end -}}
+{{- $showHub := not (or $homepageOnly $isActiveException) -}}
+{{- $siteLang := .Site.Language.Locale | default "en" -}}
+{{- $contentLang := $active.Params.language | default "" -}}
+{{- $langFromHugo := $active.Lang | default "" -}}
+{{- $pageLang := cond (ne $contentLang "") $contentLang (cond (ne $langFromHugo "") $langFromHugo $siteLang) -}}
+{{- $brandName := strings.TrimSpace (cond (partial "exception/enabled.html" .) ($active.Params.brand_name | default "GTCode") ($active.Params.brand_name | default "Oahu Underground")) -}}
+{{- $titleMax := int (.Site.Params.seo_title_max_chars | default 68) -}}
+{{- $descMax := int (.Site.Params.seo_description_max_chars | default 158) -}}
+{{- $pageTitle := $active.Params.seo_title | default $active.Title | default (printf "%s | Investigative Reporting" $brandName) -}}
+{{- if $homepageOnly -}}{{- $pageTitle = $active.Params.account_seo_title -}}{{- end -}}
+{{- $socialTitleSource := $active.Params.social_title | default ($active.Params.og_title | default ($active.Params.twitter_title | default $pageTitle)) -}}
+{{- if $homepageOnly -}}{{- $socialTitleSource = $pageTitle -}}{{- end -}}
+{{- $tipsEmail := .Site.Params.tips_email | default "tips@gtcode.com" -}}
+{{- $carto := .Site.GetPage "/disclosures/cartography-for-guppies" -}}
+
+<!DOCTYPE html>
+<html lang="{{ $pageLang }}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {{- $pageTitle = partial "seo/plaintext.html" (dict "value" $pageTitle "max" $titleMax) -}}
+    <title>{{ $pageTitle }}</title>
+
+    <!-- Meta tags -->
+    {{ partial "fetch-article-meta.html" (dict "context" $page) }}
+    {{ $articleMeta := $page.Scratch.Get "_article_meta" }}
+    {{ if not $articleMeta }}
+      {{ $articleMetaMap := default (dict) (index hugo.Data "article_meta") }}
+      {{ $articleMeta = index $articleMetaMap (trim $page.RelPermalink "/") }}
+    {{ end }}
+    {{ if $isActiveException }}{{ $articleMeta = dict }}{{ end }}
+    {{ $pageDescription := .Site.Params.description }}
+    {{ if $active.Description }}{{ $pageDescription = $active.Description }}{{ end }}
+    {{ with $active.Params.meta_description }}{{ $pageDescription = . }}{{ end }}
+    {{ with $articleMeta.meta_description }}{{ $pageDescription = . }}{{ end }}
+    {{ $socialDescriptionSource := $active.Params.social_description | default ($active.Params.og_description | default ($active.Params.twitter_description | default $pageDescription)) }}
+    {{ $pageDescription = partial "seo/plaintext.html" (dict "value" $pageDescription "max" $descMax) }}
+    {{ $socialDescription := partial "seo/plaintext.html" (dict "value" $socialDescriptionSource "max" $descMax) }}
+    <meta name="description" content="{{ $pageDescription }}" />
+    <meta name="author" content="{{ .Site.Params.author }}" />
+    {{ with $active.Params.meta_keywords }}
+    <meta name="keywords" content="{{ delimit . ", " }}" />
+    {{ end }}
+    {{ $robots := $page.Params.robots | default "max-image-preview:large" }}
+    <meta name="robots" content="{{ $robots }}" />
+
+    {{ $canonical := $page.Permalink }}
+    {{ with $page.Params.canonical }}{{ $canonical = . }}{{ end }}
+    {{ $canonical = replace $canonical "http://" "https://" }}
+    {{ $page.Scratch.Set "_seo_canonical" $canonical }}
+    <link rel="canonical" href="{{ $canonical }}" />
+    <link rel="alternate" hreflang="{{ $pageLang }}" href="{{ $canonical }}" />
+    <link rel="alternate" hreflang="x-default" href="{{ $canonical }}" />
+
+    {{ with .Site.Home.OutputFormats.Get "RSS" }}
+    <link rel="alternate" type="application/rss+xml" title="{{ $brandName }}" href="{{ .RelPermalink }}" />
+    {{ end }}
+
+    {{ $ogImage := "/img/gtcode-core.svg" }}
+    {{ with $active.Params.og_image }}{{ $ogImage = . }}{{ end }}
+    {{ with $articleMeta.og_image }}{{ $ogImage = . }}{{ end }}
+    {{ if $homepageOnly }}{{ $ogImage = "/img/homepage-tax-office.jpg" }}{{ end }}
+    {{ if hasPrefix $ogImage "/" }}{{ $ogImage = printf "%s%s" (strings.TrimRight "/" .Site.BaseURL) $ogImage }}{{ end }}
+    {{ $ogImage = replace $ogImage "http://" "https://" }}
+    {{ $ogImageWidth := printf "%v" ($active.Params.og_image_width | default (.Site.Params.og_image_width | default 1200)) }}
+    {{ $ogImageHeight := printf "%v" ($active.Params.og_image_height | default (.Site.Params.og_image_height | default 630)) }}
+    {{ $socialTitle := partial "seo/plaintext.html" (dict "value" $socialTitleSource "max" $titleMax) }}
+    {{ $ogImageAlt := partial "seo/plaintext.html" (dict "value" ($active.Params.og_image_alt | default (.Site.Params.og_image_alt | default $socialTitle)) "max" 120) }}
+    {{ if $homepageOnly }}
+      {{ $ogImageWidth = "1774" }}
+      {{ $ogImageHeight = "1338" }}
+      {{ $ogImageAlt = "Tax-office cartoon: seven times the tax owed, false testimony, and a misleading booth diagram." }}
+    {{ end }}
+    {{ $twitterSite := strings.TrimSpace (.Site.Params.twitter_site | default "") }}
+    {{ $twitterCreator := strings.TrimSpace ($active.Params.twitter_creator | default (.Site.Params.twitter_creator | default "")) }}
+
+    <meta property="og:title" content="{{ $socialTitle }}" />
+    <meta property="og:locale" content="{{ $pageLang }}" />
+    <meta property="og:description" content="{{ $socialDescription }}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="{{ $canonical }}" />
+    <meta property="og:image" content="{{ $ogImage }}" />
+    <meta property="og:image:width" content="{{ $ogImageWidth }}" />
+    <meta property="og:image:height" content="{{ $ogImageHeight }}" />
+    <meta property="og:image:alt" content="{{ $ogImageAlt }}" />
+    <meta property="og:site_name" content="{{ $brandName }}" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{ $socialTitle }}" />
+    <meta name="twitter:description" content="{{ $socialDescription }}" />
+    <meta name="twitter:image" content="{{ $ogImage }}" />
+    <meta name="twitter:image:alt" content="{{ $ogImageAlt }}" />
+    {{ with $twitterSite }}<meta name="twitter:site" content="{{ . }}" />{{ end }}
+    {{ with $twitterCreator }}<meta name="twitter:creator" content="{{ . }}" />{{ end }}
+
+    <!-- CSS Reset (inlined to eliminate render-blocking request) -->
+    {{ $resetCSS := resources.Get "css/reset.css" | minify }}
+    <style>{{ $resetCSS.Content | safeCSS }}</style>
+
+    <!-- Font faces (inlined to eliminate render-blocking request) -->
+    {{ $fontsCSS := resources.Get "fonts/fonts.css" | minify }}
+    <style>{{ $fontsCSS.Content | safeCSS }}</style>
+    <link rel="preload" as="font" href="/fonts/inter-400.woff2" type="font/woff2" crossorigin="anonymous" />
+    <link rel="preload" as="image" href="{{ partialCached "brand/asset-url.html" "/img/gtcode-badge.svg" "/img/gtcode-badge.svg" }}" type="image/svg+xml" />
+    {{ partialCached "theme/stylesheet.html" $journalismTheme $journalismTheme }}
+
+    {{ partial "jsonld.html" . }}
+
+    {{ if $showHub }}
+    <!-- Homepage investigative schema -->
+    {{ $siteRoot := replace .Site.BaseURL "http://" "https://" }}
+    {{ $siteRoot = strings.TrimRight "/" $siteRoot }}
+    {{ $editorialPolicyURL := printf "%s/policies/editorial-standards/" $siteRoot }}
+    {{ $correctionsPolicyURL := printf "%s/policies/corrections-policy/" $siteRoot }}
+    {{ $ethicsPolicyURL := printf "%s/policies/ethics-policy/" $siteRoot }}
+    {{ $newsroom := dict
+      "@type" "NewsMediaOrganization"
+      "@id" (printf "%s#newsroom" $siteRoot)
+      "name" $brandName
+      "alternateName" (.Site.Params.seo_site_name | default "Oahu Underground by GTCode")
+      "url" (printf "%s/" $siteRoot)
+      "areaServed" (dict "@type" "AdministrativeArea" "name" "Hawaii")
+      "foundingDate" ($active.Params.newsroom_founding_date | default "2025-01-01")
+      "contactPoint" (slice (dict "@type" "ContactPoint" "contactType" "news tips" "email" $tipsEmail))
+      "publishingPrinciples" $editorialPolicyURL
+      "correctionsPolicy" $correctionsPolicyURL
+      "ethicsPolicy" $ethicsPolicyURL
+      "logo" (dict "@type" "ImageObject" "url" $ogImage)
+    }}
+    {{ with $active.Params.newsroom_sameas }}
+      {{ $newsroom = merge $newsroom (dict "sameAs" .) }}
+    {{ end }}
+
+    {{ $items := slice }}
+    {{ range $page.Params.hub.groups }}
+      {{ range .files }}
+        {{ $file := . }}
+        {{ with site.GetPage .path }}
+          {{ $items = $items | append (dict "@type" "ListItem" "position" (add 1 (len $items)) "item" (dict "@type" "Article" "name" $file.title "url" .Permalink)) }}
+        {{ end }}
+      {{ end }}
+    {{ end }}
+    {{ $featured := dict "@type" "ItemList" "@id" (printf "%s#investigations" $canonical) "name" "Featured investigations" "itemListElement" $items }}
+    {{ $homepageSchema := dict "@context" "https://schema.org" "@graph" (slice $newsroom $featured) }}
+    <script type="application/ld+json">{{ $homepageSchema | jsonify | safeJS }}</script>
+    {{ end }}
+
+    <!-- Favicon -->
+    {{ partial "brand/icons.html" (cond $journalismTheme "#111c20" "#f8faf9") }}
+  </head>
+  <body>
+    {{ partial "site-header.html" (dict "page" $page "journalism" $journalismTheme "brandName" $brandName) }}
+
+    <main class="site-main" id="main-content">
+      {{ partial "ai-agent-comment.html" . }}
+      {{ if $isActiveException }}
+      <section class="ou-section">
+        <div class="ou-section-inner">
+          <article class="ou-article">
+            <header class="ou-article-header">
+              <h2 class="ou-article-title">{{ $active.Title }}</h2>
+              {{ with $active.Description }}
+              <p class="ou-article-subtitle">{{ . }}</p>
+              {{ end }}
+            </header>
+            <div class="ou-article-content">
+              {{ $active.Content }}
+            </div>
+          </article>
+        </div>
+      </section>
+      {{ else }}
+      {{ if $homepageOnly }}
+        {{ partial "record/account.html" (dict "record" $record "homepageOnly" true) }}
+      {{ else }}
+        {{ partial "homepage-hub.html" (dict "page" $page "record" $record) }}
+      {{ end }}
+
+      <!-- Reporter + Methodology -->
+      <section class="ou-section ou-section--alt" id="about-reporter">
+        <div class="ou-section-wide">
+          <div class="ou-about-grid">
+            <div>
+              <p class="ou-section-label">About the Reporter</p>
+              <h2 class="ou-section-heading" id="ekewaka-lono">Ekewaka Lono</h2>
+              <div class="ou-section-body">
+                <p>Ekewaka Lono is an independent investigative reporter based in Hawaii, focused on judicial accountability, institutional capture, and public-interest documentation within <a href="https://www.courts.state.hi.us/" rel="noopener" target="_blank">Hawaii&rsquo;s court system</a>.</p>
+                {{ if $homepageOnly }}
+                <p>This page gives my firsthand account, identifies each person’s role, and includes the dates, police-report numbers, and correspondence relevant to the incidents described.</p>
+                {{ else }}
+                <p>Methodology is evidence-first: public records, primary-source documents, and clearly labeled firsthand testimony. Each claim is linked to source material where possible.</p>
+                <p><a href="/about/" rel="author">Read the reporter profile</a></p>
+                {{ end }}
+              </div>
+            </div>
+            <div class="ou-about-card">
+              {{ if $homepageOnly }}
+              <p class="ou-about-label">About this account</p>
+              <ul class="ou-about-list">
+                <li>Named people and individual roles</li>
+                <li>Dates, places, and incident details</li>
+                <li>Police-report numbers and correspondence</li>
+                <li>Responses and factual corrections welcome</li>
+              </ul>
+              {{ else }}
+              <p class="ou-about-label">Reporting Method</p>
+              <ul class="ou-about-list">
+                <li>Map verifiable <a href="https://oip.hawaii.gov/" rel="noopener" target="_blank">public records</a> before narrative claims</li>
+                <li>Label firsthand testimony explicitly</li>
+                <li>Publish dates, revisions, and source context</li>
+                <li>Keep tip channels confidential and secure</li>
+              </ul>
+              {{ end }}
+              {{ if not $homepageOnly }}
+              {{ if $carto }}
+              <a class="ou-card-link" href="{{ $carto.RelPermalink }}">Read full methodology &rarr;</a>
+              {{ else }}
+              <a class="ou-card-link" href="/disclosures/">Read disclosures &rarr;</a>
+              {{ end }}
+              {{ end }}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="ou-section ou-contact" id="tips">
+        <div class="ou-section-inner">
+          <p class="ou-section-label">Get in Touch</p>
+          <h2 class="ou-section-heading">Have information?</h2>
+          <div class="ou-section-body">
+            <p>If you have documents, first-hand knowledge, or information relevant to institutional misconduct in Hawaii, we want to hear from you. All inquiries are treated as confidential.</p>
+          </div>
+          <a class="ou-contact-email" href="mailto:{{ $tipsEmail }}">tips@GTCode.com</a>
+          <p class="ou-contact-note">Send only a brief, non-sensitive introduction. Encrypted channels are arranged for follow-up.</p>
+        </div>
+      </section>
+
+      {{ end }}
+    </main>
+
+    {{ partial "site-footer.html" (dict "page" $page "journalism" $journalismTheme "brandName" $brandName) }}
+
+    {{ $navJS := resources.Get "js/nav.js" | minify | fingerprint }}
+    <script src="{{ $navJS.RelPermalink }}" integrity="{{ $navJS.Data.Integrity }}" defer></script>
+    {{ if $showHub }}
+    {{ $recordLinksJS := resources.Get "js/legacy-record-links.js" | minify | fingerprint }}
+    <script src="{{ $recordLinksJS.RelPermalink }}" integrity="{{ $recordLinksJS.Data.Integrity }}" defer></script>
+    {{ end }}
+    {{ $koreanAccountJS := resources.Get "js/korean-account.js" | minify | fingerprint }}
+    <script src="{{ $koreanAccountJS.RelPermalink }}" integrity="{{ $koreanAccountJS.Data.Integrity }}" defer></script>
+    {{ $ouTablesJS := resources.Get "js/ou-tables.js" | minify | fingerprint }}
+    <script src="{{ $ouTablesJS.RelPermalink }}" integrity="{{ $ouTablesJS.Data.Integrity }}" defer></script>
+  </body>
+</html>
+{{- end -}}
