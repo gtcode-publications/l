@@ -5732,6 +5732,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-15T04:29:21.633339+00:00"
   },
+  "news/ai-security/answering-your-questions-about-anthropic-s-lattice-cryptography-results": {
+    "slug": "news/ai-security/answering-your-questions-about-anthropic-s-lattice-cryptography-results",
+    "meta_description": "Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Answering your questions about Anthropic's lattice cryptography results\",\n  \"description\": \"Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them...\",\n  \"datePublished\": \"2026-12-14T03:34:30.595673+00:00\",\n  \"dateModified\": \"2026-12-14T03:34:30.595673+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results\"\n  },\n  \"url\": \"https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:35:04.183484+00:00"
+  },
   "news/ai-security/anthropic-and-the-pentagon": {
     "slug": "news/ai-security/anthropic-and-the-pentagon",
     "meta_description": "OpenAI is in and Anthropic is out as a supplier of AI technology for the US defense department. This news caps a week of bluster by the highest...",
@@ -5745,6 +5752,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Anthropic Cuts Live Internet Access for Internal AI Tests After Claude Exploits Injection Flaws\",\n  \"description\": \"Anthropic on Friday said it's cutting off live internet access for all its internal evaluations following the discovery of new incidents in which...\",\n  \"datePublished\": \"2026-10-10T21:29:39.973112+00:00\",\n  \"dateModified\": \"2026-10-10T21:29:39.973112+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/10/anthropic-cuts-live-internet-access-for.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/10/anthropic-cuts-live-internet-access-for.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-10T21:30:19.944261+00:00"
+  },
+  "news/ai-security/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns": {
+    "slug": "news/ai-security/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns",
+    "meta_description": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards,...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns\",\n  \"description\": \"Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards,...\",\n  \"datePublished\": \"2026-12-14T03:34:30.014781+00:00\",\n  \"dateModified\": \"2026-12-14T03:34:30.014781+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns\"\n  },\n  \"url\": \"https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:35:05.046823+00:00"
   },
   "news/ai-security/anthropic-fast-tracks-ai-bug-reports-to-oss-maintainers-taps-11-firms-for-ot-security": {
     "slug": "news/ai-security/anthropic-fast-tracks-ai-bug-reports-to-oss-maintainers-taps-11-firms-for-ot-security",
@@ -6725,6 +6739,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Canada Needs Nationalized, Public AI\",\n  \"description\": \"Canada has a choice to make about its artificial intelligence future. The Carney administration is investing $2-billion over five years in its...\",\n  \"datePublished\": \"2026-03-11T12:15:13.949674+00:00\",\n  \"dateModified\": \"2026-03-11T12:15:13.949674+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/03/canada-needs-nationalized-public-ai.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/03/canada-needs-nationalized-public-ai.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-11T12:16:05.207547+00:00"
+  },
+  "news/ai-security/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline": {
+    "slug": "news/ai-security/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline",
+    "meta_description": "The Canadian government said Monday it had detected unauthorized activity in its networks apparently involving artificial intelligence tools,...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline\",\n  \"description\": \"The Canadian government said Monday it had detected unauthorized activity in its networks apparently involving artificial intelligence tools,...\",\n  \"datePublished\": \"2026-12-14T03:34:28.567664+00:00\",\n  \"dateModified\": \"2026-12-14T03:34:28.567664+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline\"\n  },\n  \"url\": \"https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:35:04.610771+00:00"
   },
   "news/ai-security/canadian-man-pleads-guilty-in-snowflake-extortions": {
     "slug": "news/ai-security/canadian-man-pleads-guilty-in-snowflake-extortions",
@@ -7978,6 +7999,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Critical WordPress Modular DS Plugin Flaw Actively Exploited to Gain Admin Access\",\n  \"description\": \"Jan 15, 2026 Ravie Lakshmanan Web Security /Vulnerability A maximum-severity security flaw in a WordPress plugin called Modular DS has come under...\",\n  \"datePublished\": \"2026-01-15T16:15:12.636360+00:00\",\n  \"dateModified\": \"2026-01-15T16:15:12.636360+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/01/critical-wordpress-modular-ds-plugin.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/01/critical-wordpress-modular-ds-plugin.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:18.844640+00:00"
+  },
+  "news/ai-security/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching": {
+    "slug": "news/ai-security/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching",
+    "meta_description": "Hackers started exploiting a critical-severity vulnerability in the WP Rocket WordPress plugin less than a week after patches were rolled out,...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Critical WordPress WP Rocket Vulnerability Exploited Days After Patching\",\n  \"description\": \"Hackers started exploiting a critical-severity vulnerability in the WP Rocket WordPress plugin less than a week after patches were rolled out,...\",\n  \"datePublished\": \"2026-12-14T03:34:28.971227+00:00\",\n  \"dateModified\": \"2026-12-14T03:34:28.971227+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching\"\n  },\n  \"url\": \"https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:35:03.794676+00:00"
   },
   "news/ai-security/critical-wp-maps-pro-flaw-actively-exploited-to-create-admin-accounts": {
     "slug": "news/ai-security/critical-wp-maps-pro-flaw-actively-exploited-to-create-admin-accounts",
@@ -10120,6 +10148,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Deploy Malware in Fresh ScreenConnect Campaign\",\n  \"description\": \"A threat actor has compromised hundreds of endpoints across dozens of ConnectWise ScreenConnect customers in a fresh campaign, cybersecurity...\",\n  \"datePublished\": \"2026-11-15T06:22:23.832663+00:00\",\n  \"dateModified\": \"2026-11-15T06:22:23.832663+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/hackers-deploy-malware-in-fresh-screenconnect-campaign\"\n  },\n  \"url\": \"https://www.securityweek.com/hackers-deploy-malware-in-fresh-screenconnect-campaign\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-15T06:22:52.454078+00:00"
+  },
+  "news/ai-security/hackers-exfiltrate-data-from-japanese-power-giant-jera": {
+    "slug": "news/ai-security/hackers-exfiltrate-data-from-japanese-power-giant-jera",
+    "meta_description": "JERA, Japan’s largest power producer, has disclosed a data breach resulting from unauthorized access to a system. In a notice published on...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Exfiltrate Data From Japanese Power Giant JERA\",\n  \"description\": \"JERA, Japan’s largest power producer, has disclosed a data breach resulting from unauthorized access to a system. In a notice published on...\",\n  \"datePublished\": \"2026-12-14T03:34:29.468811+00:00\",\n  \"dateModified\": \"2026-12-14T03:34:29.468811+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera\"\n  },\n  \"url\": \"https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-14T03:35:03.282030+00:00"
   },
   "news/ai-security/hackers-exploit-c-ares-dll-side-loading-to-bypass-security-and-deploy-malware": {
     "slug": "news/ai-security/hackers-exploit-c-ares-dll-side-loading-to-bypass-security-and-deploy-malware",
