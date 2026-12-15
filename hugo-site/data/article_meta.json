@@ -5242,6 +5242,13 @@
     "agent_callout": "",
     "generated_at": "2026-09-26T16:54:38.343475+00:00"
   },
+  "news/ai-security/a-patching-playbook-built-from-500-merged-fixes": {
+    "slug": "news/ai-security/a-patching-playbook-built-from-500-merged-fixes",
+    "meta_description": "Agents can rapidly exploit unpatched vulnerabilities to compromise the systems you depend on. Today we’re sharing a patching playbook that helps...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"A patching playbook built from 500+ merged fixes\",\n  \"description\": \"Agents can rapidly exploit unpatched vulnerabilities to compromise the systems you depend on. Today we’re sharing a patching playbook that helps...\",\n  \"datePublished\": \"2026-12-15T23:36:40.359361+00:00\",\n  \"dateModified\": \"2026-12-15T23:36:40.359361+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes\"\n  },\n  \"url\": \"https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:37:18.942471+00:00"
+  },
   "news/ai-security/a-phishing-campaign-with-qr-codes-rendered-using-an-html-table": {
     "slug": "news/ai-security/a-phishing-campaign-with-qr-codes-rendered-using-an-html-table",
     "meta_description": "Malicious use of QR codes has long been ubiquitous, both in the real world as well as in electronic communication. This is hardly surprising given...",
@@ -11794,6 +11801,13 @@
     "agent_callout": "",
     "generated_at": "2026-09-10T00:43:53.098682+00:00"
   },
+  "news/ai-security/isc-stormcast-for-thursday-december-10th-2026-https-isc-sans-edu-podcastdetail-10212-thu-dec-10th": {
+    "slug": "news/ai-security/isc-stormcast-for-thursday-december-10th-2026-https-isc-sans-edu-podcastdetail-10212-thu-dec-10th",
+    "meta_description": "ISC Stormcast For Thursday, December 10th, 2026 &lt;https://isc.sans.edu/podcastdetail/10212&gt;",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)\",\n  \"description\": \"ISC Stormcast For Thursday, December 10th, 2026 &lt;https://isc.sans.edu/podcastdetail/10212&gt;\",\n  \"datePublished\": \"2026-12-15T23:36:42.378084+00:00\",\n  \"dateModified\": \"2026-12-15T23:36:42.378084+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33598\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33598\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:37:19.410418+00:00"
+  },
   "news/ai-security/isc-stormcast-for-thursday-december-11th-2025-https-isc-sans-edu-podcastdetail-9734": {
     "slug": "news/ai-security/isc-stormcast-for-thursday-december-11th-2025-https-isc-sans-edu-podcastdetail-9734",
     "meta_description": "ISC Stormcast For Thursday, December 11th, 2025",
@@ -14222,6 +14236,20 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Nearly 800 Malicious npm Packages Deliver Cross-Platform RAT and Infostealer\",\n  \"description\": \"A cluster of nearly 800 malicious packages has been published to the npm registry as part of a new campaign designed to deliver cross-platform...\",\n  \"datePublished\": \"2026-08-09T09:50:06.396264+00:00\",\n  \"dateModified\": \"2026-08-09T09:50:06.396264+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/08/nearly-800-malicious-npm-packages.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/08/nearly-800-malicious-npm-packages.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-08-09T09:51:17.046312+00:00"
+  },
+  "news/ai-security/nemesiis-patch-your-microsoft-iis-servers-immediately-wed-dec-9th": {
+    "slug": "news/ai-security/nemesiis-patch-your-microsoft-iis-servers-immediately-wed-dec-9th",
+    "meta_description": "EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW . While we have been flooded with...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)\",\n  \"description\": \"EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW . While we have been flooded with...\",\n  \"datePublished\": \"2026-12-15T23:36:43.333001+00:00\",\n  \"dateModified\": \"2026-12-15T23:36:43.333001+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33592\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33592\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:37:20.261879+00:00"
+  },
+  "news/ai-security/nemesiis-update-what-are-our-honeypots-seeing-so-far-cve-2026-142748-thu-dec-10th": {
+    "slug": "news/ai-security/nemesiis-update-what-are-our-honeypots-seeing-so-far-cve-2026-142748-thu-dec-10th",
+    "meta_description": "&gt; UPDATE: Microsoft just released a new, out-of-band patch for IIS. This patch \\sounds\\ more like an update to IIS2BLEED than a variation of...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)\",\n  \"description\": \"&gt; UPDATE: Microsoft just released a new, out-of-band patch for IIS. This patch \\\\sounds\\\\ more like an update to IIS2BLEED than a variation of...\",\n  \"datePublished\": \"2026-12-15T23:36:41.421499+00:00\",\n  \"dateModified\": \"2026-12-15T23:36:41.421499+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33600\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33600\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:37:20.723202+00:00"
   },
   "news/ai-security/nestle-confirms-hackers-accessed-employee-and-consumer-data": {
     "slug": "news/ai-security/nestle-confirms-hackers-accessed-employee-and-consumer-data",
@@ -18611,6 +18639,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Unpatched Critical LMCache Flaw Lets Unauthenticated Attackers Run Code Remotely\",\n  \"description\": \"Swati Khandelwal Oct 07, 2026 Vulnerability / Artificial Intelligence A critical vulnerability in LMCache , open-source software that speeds up...\",\n  \"datePublished\": \"2026-10-08T03:53:08.569336+00:00\",\n  \"dateModified\": \"2026-10-08T03:53:08.569336+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/10/unpatched-critical-lmcache-flaw-lets.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/10/unpatched-critical-lmcache-flaw-lets.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-08T03:54:01.161214+00:00"
+  },
+  "news/ai-security/unpatched-critical-vulnerabilities-in-orjson": {
+    "slug": "news/ai-security/unpatched-critical-vulnerabilities-in-orjson",
+    "meta_description": "Unpatched vulnerabilities in `orjson` , a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Unpatched critical vulnerabilities in orjson\",\n  \"description\": \"Unpatched vulnerabilities in `orjson` , a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data...\",\n  \"datePublished\": \"2026-12-15T23:36:38.852520+00:00\",\n  \"dateModified\": \"2026-12-15T23:36:38.852520+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson\"\n  },\n  \"url\": \"https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:37:19.829448+00:00"
   },
   "news/ai-security/unpatched-gogs-zero-day-exploited-across-700-instances-amid-active-attacks": {
     "slug": "news/ai-security/unpatched-gogs-zero-day-exploited-across-700-instances-amid-active-attacks",
@@ -23092,6 +23127,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-10T14:16:08.377708+00:00"
   },
+  "news/comp-journalism/marie-colvin-award-winner-runako-celina-strikes-victory-for-creator-style-journalism": {
+    "slug": "news/comp-journalism/marie-colvin-award-winner-runako-celina-strikes-victory-for-creator-style-journalism",
+    "meta_description": "Runako Celina collects the Marie Colvin Award at the British Journalism Awards 2026 from host Rory Bremner and judge Sean Ryan.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Marie Colvin Award winner Runako Celina strikes victory for creator-style journalism\",\n  \"description\": \"Runako Celina collects the Marie Colvin Award at the British Journalism Awards 2026 from host Rory Bremner and judge Sean Ryan.\",\n  \"datePublished\": \"2026-12-15T23:37:12.555941+00:00\",\n  \"dateModified\": \"2026-12-15T23:37:12.555941+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/press-gazette-events/marie-colvin-award-winner-runako-celina-strikes-victory-for-creator-style-journalism\"\n  },\n  \"url\": \"https://pressgazette.co.uk/press-gazette-events/marie-colvin-award-winner-runako-celina-strikes-victory-for-creator-style-journalism\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:37:21.799614+00:00"
+  },
   "news/comp-journalism/marie-colvin-would-have-been-honoured-to-meet-award-winner-malak-tantesh": {
     "slug": "news/comp-journalism/marie-colvin-would-have-been-honoured-to-meet-award-winner-malak-tantesh",
     "meta_description": "Malak A Tantesh picks up the Marie Colvin Award from Sean Ryan and Jeremy Vine at the British Journalism Awards 2025. Picture: Press Gazette/Adam...",
@@ -24918,6 +24960,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Telegraph declines to tell regulator how fake banker story got published\",\n  \"description\": \"Telegraph school fees article The Telegraph has refused to tell press regulator IPSO how an article about a made-up banker supposedly impacted by...\",\n  \"datePublished\": \"2026-03-05T22:04:33.674302+00:00\",\n  \"dateModified\": \"2026-03-05T22:04:33.674302+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/the-wire/newspaper-corrections-media-mistakes-errors-legal/telegraph-declines-to-tell-regulator-how-fake-banker-story-got-published\"\n  },\n  \"url\": \"https://pressgazette.co.uk/the-wire/newspaper-corrections-media-mistakes-errors-legal/telegraph-declines-to-tell-regulator-how-fake-banker-story-got-published\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-09T05:28:44.315091+00:00"
+  },
+  "news/comp-journalism/telegraph-sports-reporter-on-ten-year-fight-for-action-over-footballs-dementia-scandal": {
+    "slug": "news/comp-journalism/telegraph-sports-reporter-on-ten-year-fight-for-action-over-footballs-dementia-scandal",
+    "meta_description": "Jeremy Wilson of The Telegraph collects the Sports Journalism prize at the British Journalism Awards 2026 from host Rory Bremner and judge Michael...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Telegraph sports reporter on ten-year fight for action over ‘Football’s Dementia Scandal’\",\n  \"description\": \"Jeremy Wilson of The Telegraph collects the Sports Journalism prize at the British Journalism Awards 2026 from host Rory Bremner and judge Michael...\",\n  \"datePublished\": \"2026-12-15T23:37:11.574750+00:00\",\n  \"dateModified\": \"2026-12-15T23:37:11.574750+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/press-gazette-events/telegraph-sports-reporter-on-ten-year-fight-for-action-over-footballs-dementia-scandal\"\n  },\n  \"url\": \"https://pressgazette.co.uk/press-gazette-events/telegraph-sports-reporter-on-ten-year-fight-for-action-over-footballs-dementia-scandal\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:37:21.182044+00:00"
   },
   "news/comp-journalism/telegraph-sun-and-mirror-hoaxed-by-ai-picture-of-thai-police-in-drag": {
     "slug": "news/comp-journalism/telegraph-sun-and-mirror-hoaxed-by-ai-picture-of-thai-police-in-drag",
