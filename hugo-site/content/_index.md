@@ -5,7 +5,7 @@ title: "Hawaiʻi Accountability Archive | Oahu Underground"
 linkTitle: "Hawaiʻi Accountability Archive"
 seo_title: "Hawaiʻi Accountability Archive | Oahu Underground"
 description: "My firsthand accounts, public records, and legal analysis of death threats, blocked police reports, a mock-pistol closing, and a sealed Hawaiʻi hearing."
-lastmod: "2026-12-13"
+lastmod: "2026-12-14"
 og_title: "Hawaiʻi Accountability Archive | Oahu Underground"
 og_image: "/img/ou-home-og-1200x630.jpg"
 og_image_width: 1200
@@ -41,7 +41,7 @@ structured_data_graph:
         url: https://gtcode.com/img/ou-home-og-1200x630.jpg
         width: 1200
         height: 630
-      dateModified: "2026-12-13T00:00:00-10:00"
+      dateModified: "2026-12-14T00:00:00-10:00"
       inLanguage: en-US
       isPartOf:
         '@id': https://gtcode.com/#website
@@ -115,6 +115,9 @@ hub:
         - path: "/hawaii-courts/review-gap-police-judicial-oversight"
           title: "The Review Gap"
           hook: "HPD blocked reports and marked the September 12 entry “MISC PUB.” A prosecutor closed my assault referral without contacting me. The Commission on Judicial Conduct closed my complaint without telling me what evidence it examined."
+        - path: "/hawaii-courts/rights-are-not-a-character-reference"
+          title: "Rights Are Not a Character Reference"
+          hook: "A New Jersey investigator invoked my past. Years later, I asked Hawaiʻi police and courts for protection. What did officials think my past authorized them to do?"
   outcomes:
     - date: "November 2015–July 2017"
       body: "2017 trial"

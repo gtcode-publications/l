@@ -2257,6 +2257,27 @@ body.nav-open .site-nav-overlay {
   word-break: break-word;
 }
 
+.ou-article-content .ou-redaction {
+  display: inline-block;
+  vertical-align: .1em;
+  padding: .12em .45em;
+  border: 1px solid #48515b;
+  border-radius: 2px;
+  background: #080b0e;
+  color: #c8cfd6;
+  font: 600 .68em/1.2 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  letter-spacing: .06em;
+  white-space: nowrap;
+}
+
+@media print {
+  .ou-article-content .ou-redaction {
+    background: transparent;
+    color: #000;
+    border-color: currentColor;
+  }
+}
+
 .ou-article-content h2 {
   font-family: var(--ou-font-display);
   font-size: clamp(1.25rem, 2.5vw, 1.75rem);

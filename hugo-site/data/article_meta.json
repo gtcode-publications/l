@@ -7853,6 +7853,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-19T01:24:15.713442+00:00"
   },
+  "news/ai-security/critical-asp-net-nemesiis-flaw-under-mass-exploitation-impacting-over-2200-hosts": {
+    "slug": "news/ai-security/critical-asp-net-nemesiis-flaw-under-mass-exploitation-impacting-over-2200-hosts",
+    "meta_description": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts\",\n  \"description\": \"A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread...\",\n  \"datePublished\": \"2026-12-15T00:01:29.933974+00:00\",\n  \"dateModified\": \"2026-12-15T00:01:29.933974+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T00:02:05.670260+00:00"
+  },
   "news/ai-security/critical-atlassian-flaw-lets-unauthenticated-attackers-read-known-files-across-8-products": {
     "slug": "news/ai-security/critical-atlassian-flaw-lets-unauthenticated-attackers-read-known-files-across-8-products",
     "meta_description": "A critical flaw in 8 Atlassian Data Center products, which customers host themselves, allows an attacker with no login access to read specific...",
@@ -15588,6 +15595,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:10.159004+00:00"
   },
+  "news/ai-security/python-library-with-238-million-monthly-downloads-has-unpatched-code-execution-flaws": {
+    "slug": "news/ai-security/python-library-with-238-million-monthly-downloads-has-unpatched-code-execution-flaws",
+    "meta_description": "Unpatched flaws in orjson , a widely used JSON library for Python, can let attackers run their own code and change what applications read from the...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws\",\n  \"description\": \"Unpatched flaws in orjson , a widely used JSON library for Python, can let attackers run their own code and change what applications read from the...\",\n  \"datePublished\": \"2026-12-15T00:01:29.168825+00:00\",\n  \"dateModified\": \"2026-12-15T00:01:29.168825+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T00:02:06.150451+00:00"
+  },
   "news/ai-security/python-supply-chain-compromise": {
     "slug": "news/ai-security/python-supply-chain-compromise",
     "meta_description": "This is news : > A malicious supply chain compromise has been identified in the Python Package Index package litellm version 1.82.8.",
@@ -17310,6 +17324,13 @@
     "agent_callout": "",
     "generated_at": "2026-05-06T14:16:06.255453+00:00"
   },
+  "news/ai-security/the-hacker-s-toolkit-is-already-on-your-endpoints-this-webinar-shows-how-to-spot-it": {
+    "slug": "news/ai-security/the-hacker-s-toolkit-is-already-on-your-endpoints-this-webinar-shows-how-to-spot-it",
+    "meta_description": "The Hacker News Dec 10, 2026 Endpoint Security / Threat Detection Your security team sees PowerShell running on an endpoint.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It\",\n  \"description\": \"The Hacker News Dec 10, 2026 Endpoint Security / Threat Detection Your security team sees PowerShell running on an endpoint.\",\n  \"datePublished\": \"2026-12-15T00:01:30.443294+00:00\",\n  \"dateModified\": \"2026-12-15T00:01:30.443294+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T00:02:05.265430+00:00"
+  },
   "news/ai-security/the-hardest-fork": {
     "slug": "news/ai-security/the-hardest-fork",
     "meta_description": "Mythos is real. I know a big chunk of the industry thinks it's a marketing stunt, and I get why. I get it. But I've seen the findings, and they're...",
@@ -17758,6 +17779,13 @@
     "agent_callout": "",
     "generated_at": "2026-06-11T19:52:51.247259+00:00"
   },
+  "news/ai-security/threatsday-nvidia-zero-click-rce-linux-backdoor-returns-antivirus-killing-driver-18-more-stories": {
+    "slug": "news/ai-security/threatsday-nvidia-zero-click-rce-linux-backdoor-returns-antivirus-killing-driver-18-more-stories",
+    "meta_description": "Ravie Lakshmanan Dec 10, 2026 Hacking News / Cybersecurity How much of a cyber attack can happen without anything looking out of place?",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories\",\n  \"description\": \"Ravie Lakshmanan Dec 10, 2026 Hacking News / Cybersecurity How much of a cyber attack can happen without anything looking out of place?\",\n  \"datePublished\": \"2026-12-15T00:01:28.792503+00:00\",\n  \"dateModified\": \"2026-12-15T00:01:28.792503+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T00:02:04.833801+00:00"
+  },
   "news/ai-security/threatsday-ransomware-affiliate-betrayal-whatsapp-rat-exposed-hacker-tools-and-12-more-stories": {
     "slug": "news/ai-security/threatsday-ransomware-affiliate-betrayal-whatsapp-rat-exposed-hacker-tools-and-12-more-stories",
     "meta_description": "Ravie Lakshmanan Oct 08, 2026 Hacking News / Cybersecurity News The crooks have trust problems of their own. One ransomware affiliate decided to...",
@@ -18135,6 +18163,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Two Ivanti EPMM Zero-Day RCE Flaws Actively Exploited, Security Updates Released\",\n  \"description\": \"Ravie Lakshmanan Jan 30, 2026 Vulnerability / Enterprise Security Ivanti has rolled out security updates to address two security flaws impacting...\",\n  \"datePublished\": \"2026-01-30T08:15:12.919428+00:00\",\n  \"dateModified\": \"2026-01-30T08:15:12.919428+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/01/two-ivanti-epmm-zero-day-rce-flaws.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/01/two-ivanti-epmm-zero-day-rce-flaws.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:29.162235+00:00"
+  },
+  "news/ai-security/two-new-linux-tcp-ip-bugs-give-a-low-privilege-account-root-without-a-user-namespace": {
+    "slug": "news/ai-security/two-new-linux-tcp-ip-bugs-give-a-low-privilege-account-root-without-a-user-namespace",
+    "meta_description": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace\",\n  \"description\": \"Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim...\",\n  \"datePublished\": \"2026-12-15T00:01:29.537583+00:00\",\n  \"dateModified\": \"2026-12-15T00:01:29.537583+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T00:02:04.397063+00:00"
   },
   "news/ai-security/typo3-cms-vulnerability-exploited-in-attacks": {
     "slug": "news/ai-security/typo3-cms-vulnerability-exploited-in-attacks",
@@ -22406,6 +22441,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-09T03:35:11.317407+00:00"
   },
+  "news/comp-journalism/journalism-is-forced-to-reckon-with-its-institutional-ego": {
+    "slug": "news/comp-journalism/journalism-is-forced-to-reckon-with-its-institutional-ego",
+    "meta_description": "In 2027, the audience will stop subsidizing our ego. Outlets that cling to prestige and assume readers owe them attention because of their...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Journalism is forced to reckon with its institutional ego\",\n  \"description\": \"In 2027, the audience will stop subsidizing our ego. Outlets that cling to prestige and assume readers owe them attention because of their...\",\n  \"datePublished\": \"2026-12-15T00:01:57.314200+00:00\",\n  \"dateModified\": \"2026-12-15T00:01:57.314200+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/journalism-is-forced-to-reckon-with-its-institutional-ego\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/journalism-is-forced-to-reckon-with-its-institutional-ego\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T00:02:07.152186+00:00"
+  },
   "news/comp-journalism/journalism-job-cuts-in-2026-tracked": {
     "slug": "news/comp-journalism/journalism-job-cuts-in-2026-tracked",
     "meta_description": "Washington Post building (picture: Shutterstock/Phil Pasquini), Atlanta Journal-Constitution website, Politico website (picture: Politico) and...",
@@ -22749,6 +22791,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-09T00:56:35.709794+00:00"
   },
+  "news/comp-journalism/mainstream-culture-journalism-embraces-the-microdrama": {
+    "slug": "news/comp-journalism/mainstream-culture-journalism-embraces-the-microdrama",
+    "meta_description": "Somewhere tonight, someone will climb into bed and reach for their phone to watch the latest developments in the life of a woman who has...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Mainstream culture journalism embraces the microdrama\",\n  \"description\": \"Somewhere tonight, someone will climb into bed and reach for their phone to watch the latest developments in the life of a woman who has...\",\n  \"datePublished\": \"2026-12-15T00:01:56.868760+00:00\",\n  \"dateModified\": \"2026-12-15T00:01:56.868760+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/mainstream-culture-journalism-embraces-the-microdrama\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/mainstream-culture-journalism-embraces-the-microdrama\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T00:02:07.498650+00:00"
+  },
   "news/comp-journalism/major-publishers-back-universal-ai-licensing-technology": {
     "slug": "news/comp-journalism/major-publishers-back-universal-ai-licensing-technology",
     "meta_description": "Chinese robot pictured at Web Summit in Lisbon. Picture: Press Gazette/Dominic Ponsford A broad coalition of news publishers have backed shared...",
@@ -22832,6 +22881,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Martin Lewis says Meta scam ads stealing his name are ‘worse than ever’\",\n  \"description\": \"Martin Lewis at the BAFTA Television Special Award Media Breakfast on Wednesday 29 April 2026 in London. Picture: BAFTA/Scott Garfitt Financial...\",\n  \"datePublished\": \"2026-04-30T08:16:05.646274+00:00\",\n  \"dateModified\": \"2026-04-30T08:16:05.646274+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news/martin-lewis-says-meta-scam-ads-stealing-his-name-are-worse-than-ever\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news/martin-lewis-says-meta-scam-ads-stealing-his-name-are-worse-than-ever\"\n}",
     "agent_callout": "",
     "generated_at": "2026-04-30T08:16:19.143246+00:00"
+  },
+  "news/comp-journalism/measure-demand-not-supply": {
+    "slug": "news/comp-journalism/measure-demand-not-supply",
+    "meta_description": "Typically available analytics suffer from selection bias: they can only show the reaction to what’s been offered. Journalists also need to know...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Measure demand, not supply\",\n  \"description\": \"Typically available analytics suffer from selection bias: they can only show the reaction to what’s been offered. Journalists also need to know...\",\n  \"datePublished\": \"2026-12-15T00:01:57.782966+00:00\",\n  \"dateModified\": \"2026-12-15T00:01:57.782966+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/measure-demand-not-supply\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/measure-demand-not-supply\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T00:02:08.276258+00:00"
   },
   "news/comp-journalism/media-companies-move-past-storytelling-to-the-next-level-closeness": {
     "slug": "news/comp-journalism/media-companies-move-past-storytelling-to-the-next-level-closeness",
@@ -24842,6 +24898,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:22.210958+00:00"
   },
+  "news/comp-journalism/the-return-of-the-direct-relationship": {
+    "slug": "news/comp-journalism/the-return-of-the-direct-relationship",
+    "meta_description": "For the last 25 years, digital media has invested heavily in differentiated journalism while relying on intermediaries for its two most important...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The return of the direct relationship\",\n  \"description\": \"For the last 25 years, digital media has invested heavily in differentiated journalism while relying on intermediaries for its two most important...\",\n  \"datePublished\": \"2026-12-15T00:01:57.607860+00:00\",\n  \"dateModified\": \"2026-12-15T00:01:57.607860+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-return-of-the-direct-relationship\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-return-of-the-direct-relationship\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T00:02:06.555536+00:00"
+  },
   "news/comp-journalism/the-ringer-bets-on-substacks-network-over-its-own-website": {
     "slug": "news/comp-journalism/the-ringer-bets-on-substacks-network-over-its-own-website",
     "meta_description": "“Very interesting that The Ringer’s writers write on Substack and not…The Ringer.” “What’s the point of the website then?” “Hold up.",
@@ -24911,6 +24974,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The year journalism builds its own tech stack\",\n  \"description\": \"This is the year journalism takes back control over the infrastructure it relies on and the year journalism gains a whole new audience.\",\n  \"datePublished\": \"2026-12-14T22:17:57.696460+00:00\",\n  \"dateModified\": \"2026-12-14T22:17:57.696460+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-year-journalism-builds-its-own-tech-stack\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-year-journalism-builds-its-own-tech-stack\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-14T22:18:09.734409+00:00"
+  },
+  "news/comp-journalism/the-year-we-move-from-insight-to-intelligence": {
+    "slug": "news/comp-journalism/the-year-we-move-from-insight-to-intelligence",
+    "meta_description": "The last fifteen years have seen an admirable progression in newsrooms from paying lip service to ‘data’ to forming, growing, and embedding...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The year we move from insight to intelligence\",\n  \"description\": \"The last fifteen years have seen an admirable progression in newsrooms from paying lip service to ‘data’ to forming, growing, and embedding...\",\n  \"datePublished\": \"2026-12-15T00:01:58.141987+00:00\",\n  \"dateModified\": \"2026-12-15T00:01:58.141987+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-year-we-move-from-insight-to-intelligence\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-year-we-move-from-insight-to-intelligence\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T00:02:07.835098+00:00"
   },
   "news/comp-journalism/these-16-new-journalism-jobs-could-help-publishers-future-proof-their-newsrooms": {
     "slug": "news/comp-journalism/these-16-new-journalism-jobs-could-help-publishers-future-proof-their-newsrooms",

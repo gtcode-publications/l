@@ -9,7 +9,7 @@ title: "Hawaii Courts Accountability Files"
 seo_title: "Hawaii Courts Accountability Files | Oahu Underground"
 description: "A records-first hub for the Wilson Loo review path, sealed audio, attempted record preservation, HRPC 8.3(b), and Hawaii court oversight context."
 date: 2026-05-14
-lastmod: "2026-12-13"
+lastmod: "2026-12-14"
 type: "investigation"
 layout: "list"
 canonical: "https://gtcode.com/hawaii-courts/"
@@ -62,7 +62,7 @@ structured_data_graph:
   name: "Hawaii Courts Accountability Files"
   description: "A records-first hub for the Wilson Loo review path, sealed audio, attempted record preservation, HRPC 8.3(b), and Hawaii court oversight context."
   inLanguage: "en"
-  dateModified: "2026-12-13T00:00:00-10:00"
+  dateModified: "2026-12-14T00:00:00-10:00"
 
 standards_eyebrow: "Legal Audit Route"
 standards_title: "Hawaii Courts Portfolio"
@@ -108,6 +108,7 @@ portfolio_sections:
     title: "Review and Process Context"
     description: "Supplementary context and a short guide to the event files. Mechanisms of Review Failure is a general reference; it is not evidence for a particular case."
     pages:
+      - "/hawaii-courts/rights-are-not-a-character-reference"
       - "/hawaii-courts/federal-triage-governance-proximity"
       - "/hawaii-courts/review-gap-police-judicial-oversight"
       - "/hawaii-courts/hawaii-accountability-gaps"
@@ -123,7 +124,7 @@ portfolio_sections:
 grid_eyebrow: "Additional Files"
 grid_title: "Hawaii Courts Files"
 grid_description: "Any remaining files in this silo are shown here without crossing into other research portfolios."
-modified_display: "December 13, 2026"
+modified_display: "December 14, 2026"
 ---
 ## Primary Event Accounts
 
@@ -139,4 +140,4 @@ modified_display: "December 13, 2026"
 
 **Reporter background — Disclosures:** [Before the Tax Office](/disclosures/before-the-tax-office/) supplies the pre-prosecution chronology and Hartmann-threat background. It is not evidence for the December 2, 2022 courtroom sequence.
 
-[The Information Trail](/hawaii-courts/information-trail-2015-2022/) examines possible relationships among these events. [Mechanisms of Review Failure](/hawaii-courts/mechanisms-of-review-failure/) supplies general comparisons. The event files remain the sources for what happened; other portfolios require their own evidence.
+[Rights Are Not a Character Reference](/hawaii-courts/rights-are-not-a-character-reference/) asks what officials believed my past authorized them to do. [The Information Trail](/hawaii-courts/information-trail-2015-2022/) examines possible relationships among these events. [Mechanisms of Review Failure](/hawaii-courts/mechanisms-of-review-failure/) supplies general comparisons. The event files remain the sources for what happened; other portfolios require their own evidence.
