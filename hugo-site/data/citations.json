@@ -1040,7 +1040,7 @@
     "author_family": "Lono",
     "author_given": "Ekewaka",
     "date": "2026-11-21",
-    "lastmod": "2026-12-14",
+    "lastmod": "2026-12-15",
     "abstract": "Ekewaka Lono names the people involved in reported death threats, attacks, courtroom interference, blocked police reports, and failed oversight in Hawaiʻi.",
     "canonical": "https://gtcode.com/record/",
     "section": "investigation",
@@ -1067,7 +1067,7 @@
     "repo_url": "https://github.com/GTCode-Press/publications/tree/main/record",
     "license_url": "https://gtcode.com/policies/content-use/",
     "bibtex_key": "lono2026record",
-    "bibtex": "@article{lono2026record,\n  author  = {Lono, Ekewaka},\n  title   = {The Record: Threats, Attacks, and Official Misconduct in Hawaiʻi},\n  journal = {GTCode.com Investigations},\n  year    = {2026},\n  month   = nov,\n  url     = {https://gtcode.com/record/},\n  note    = {Last modified 2026-12-14; Archived at \\url{https://github.com/GTCode-Press/publications/tree/main/record}}\n}",
+    "bibtex": "@article{lono2026record,\n  author  = {Lono, Ekewaka},\n  title   = {The Record: Threats, Attacks, and Official Misconduct in Hawaiʻi},\n  journal = {GTCode.com Investigations},\n  year    = {2026},\n  month   = nov,\n  url     = {https://gtcode.com/record/},\n  note    = {Last modified 2026-12-15; Archived at \\url{https://github.com/GTCode-Press/publications/tree/main/record}}\n}",
     "apa": "Lono, E. (2026, November 21). The Record: Threats, Attacks, and Official Misconduct in Hawaiʻi. *GTCode.com Investigations*. https://gtcode.com/record/ (Archived at https://github.com/GTCode-Press/publications/tree/main/record)",
     "chicago": "Ekewaka Lono. \"The Record: Threats, Attacks, and Official Misconduct in Hawaiʻi.\" *GTCode.com Investigations*, November 21, 2026. https://gtcode.com/record/. Archived at https://github.com/GTCode-Press/publications/tree/main/record."
   },

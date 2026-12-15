@@ -7,8 +7,8 @@ linkTitle: "The Record"
 seo_title: "The Record: Threats, Attacks, and Official Misconduct"
 description: "Ekewaka Lono names the people involved in reported death threats, attacks, courtroom interference, blocked police reports, and failed oversight in Hawaiʻi."
 date: "2026-11-21"
-lastmod: "2026-12-14"
-account_lastmod: "2026-12-14"
+lastmod: "2026-12-15"
+account_lastmod: "2026-12-15"
 meta_description: "Ekewaka Lono names the people involved in reported death threats, attacks, courtroom interference, blocked police reports, and failed oversight in Hawaiʻi."
 og_image: "/img/ou-record-og-1200x630.jpg"
 og_image_width: 1200
@@ -72,7 +72,7 @@ structured_data_graph:
       description: >-
         Ekewaka Lono names the people involved in reported death threats, attacks, courtroom interference, blocked police reports, and failed oversight in Hawaiʻi.
       datePublished: "2026-11-21T00:00:00-10:00"
-      dateModified: "2026-12-14T00:00:00-10:00"
+      dateModified: "2026-12-15T00:00:00-10:00"
       inLanguage: en-US
       isPartOf:
         '@id': https://gtcode.com/#website
@@ -92,10 +92,10 @@ structured_data_graph:
           email: tips@gtcode.com
 
 published_display: "November 21, 2026"
-modified_display: "December 14, 2026"
+modified_display: "December 15, 2026"
 
 article_published_time: "2026-11-21T00:00:00-10:00"
-article_modified_time: "2026-12-14T00:00:00-10:00"
+article_modified_time: "2026-12-15T00:00:00-10:00"
 account_seo_title: "Threats, Attacks, and Official Misconduct"
 account_title: "Death Threats, Assault, an Attempt to Run Me Down, Perjury, and Deprivation of Rights Under Color of Law (18 U.S.C. § 242)"
 account_description: "A firsthand account of death threats, assault, the September 12, 2022 attempt to run me down on PaaLaa Road, knowing perjury in court, Judge Wilson M.N. Loo's visual signal and suppression of the audio-only record, my 18 U.S.C. § 242 accusation, and blocked police reports."
@@ -143,7 +143,7 @@ The 2015–2017 case began with the November 2015 tax-office encounter and was p
 
 5. <span id="account-2" class="home-account-anchor"></span><span id="entry-5" class="home-account-anchor"></span>**[A man introduced to me as a New Jersey State Police investigator](https://www.njsp.gov/) — The “colonoscopy” warning.** In an encounter I place in November 2015, after the tax-office dispute, a man introduced to me as a New Jersey State Police organized-crime-task-force investigator demonstrated knowledge of people I had known growing up and invoked what he described as their organized-crime associations. He told me he would give me a “colonoscopy.” James Yuen stood beside him.
 
-   He [invoked](https://en.wikipedia.org/wiki/Goethals_Bridge) my personal history while delivering that warning during questioning about the tax-office matter.
+   He invoked my personal history while delivering that warning during questioning about the tax-office matter.
 
 6. <span id="account-9" class="home-account-anchor"></span><span id="entry-6" class="home-account-anchor"></span>**[James Yuen](https://openpayrolls.com/employee/james-yuen-9557) — Beside the investigator during the threat, then preparing the case with Kanemoto.** Yuen stood beside the man who invoked my childhood associates and delivered the “colonoscopy” warning. Yuen handled the tax investigation. I later personally observed him working directly with prosecutor Vincent Kanemoto in trial preparation; that preparation also involved Kwak.
 

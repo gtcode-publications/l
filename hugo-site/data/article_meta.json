@@ -804,6 +804,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-01T21:40:35.250356+00:00"
   },
+  "news/ai-research/building-robust-and-domain-adapted-tabular-foundation-models": {
+    "slug": "news/ai-research/building-robust-and-domain-adapted-tabular-foundation-models",
+    "meta_description": "Identifying and addressing systematic model weaknesses through adaptive synthetic data generation [](https://cdn-uploads.huggingface.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Building Robust and Domain-Adapted Tabular Foundation Models\",\n  \"description\": \"Identifying and addressing systematic model weaknesses through adaptive synthetic data generation [](https://cdn-uploads.huggingface.\",\n  \"datePublished\": \"2026-12-15T23:31:31.353939+00:00\",\n  \"dateModified\": \"2026-12-15T23:31:31.353939+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/ibm-research/rad-tfm\"\n  },\n  \"url\": \"https://huggingface.co/blog/ibm-research/rad-tfm\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:31:56.047279+00:00"
+  },
   "news/ai-research/can-ai-help-predict-which-heart-failure-patients-will-worsen-within-a-year": {
     "slug": "news/ai-research/can-ai-help-predict-which-heart-failure-patients-will-worsen-within-a-year",
     "meta_description": "Characterized by weakened or damaged heart musculature, heart failure results in the gradual buildup of fluid in a patient’s lungs, legs, feet,...",
@@ -2498,6 +2505,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:18:15.063197+00:00"
   },
+  "news/ai-research/introducing-diffusers-js-local-image-video-and-music-generation-in-your-browser": {
+    "slug": "news/ai-research/introducing-diffusers-js-local-image-video-and-music-generation-in-your-browser",
+    "meta_description": "Today we're releasing Diffusers.js , a JavaScript library that runs state-of-the-art diffusion models locally, in your browser.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Introducing Diffusers.js: local image, video and music generation in your browser\",\n  \"description\": \"Today we're releasing Diffusers.js , a JavaScript library that runs state-of-the-art diffusion models locally, in your browser.\",\n  \"datePublished\": \"2026-12-15T23:31:32.119775+00:00\",\n  \"dateModified\": \"2026-12-15T23:31:32.119775+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/diffusersjs\"\n  },\n  \"url\": \"https://huggingface.co/blog/diffusersjs\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:31:56.536355+00:00"
+  },
   "news/ai-research/introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-simulated-environments": {
     "slug": "news/ai-research/introducing-dr-tulu-2-an-open-deep-research-agent-trained-in-diverse-simulated-environments",
     "meta_description": "📄 Tech Report | 🤗 Models | 🤗 Data | 💻 Code [](https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.",
@@ -3638,6 +3652,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets\",\n  \"description\": \"Today we introduce hf-s3ream, a tool that copies data from an AWS S3 bucket into a Hugging Face Storage Bucket . You can start it from a terminal...\",\n  \"datePublished\": \"2026-12-14T03:17:38.659991+00:00\",\n  \"dateModified\": \"2026-12-14T03:17:38.659991+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/hf-s3ream\"\n  },\n  \"url\": \"https://huggingface.co/blog/hf-s3ream\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-14T03:17:57.555195+00:00"
+  },
+  "news/ai-research/phonon-gets-smaller-open-sourcing-three-text-to-speech-models-from-12-mb-to-22-mb": {
+    "slug": "news/ai-research/phonon-gets-smaller-open-sourcing-three-text-to-speech-models-from-12-mb-to-22-mb",
+    "meta_description": "On October 20, we released Gradium Phonon, open-source text-to-speech that runs with no server and no network. Many of you told us 31M parameters...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB\",\n  \"description\": \"On October 20, we released Gradium Phonon, open-source text-to-speech that runs with no server and no network. Many of you told us 31M parameters...\",\n  \"datePublished\": \"2026-12-15T23:31:32.900151+00:00\",\n  \"dateModified\": \"2026-12-15T23:31:32.900151+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/phonon-small\"\n  },\n  \"url\": \"https://huggingface.co/blog/phonon-small\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:31:57.091252+00:00"
   },
   "news/ai-research/phonon-tts-now-speaks-15-languages": {
     "slug": "news/ai-research/phonon-tts-now-speaks-15-languages",
@@ -4920,6 +4941,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-14T10:16:13.025399+00:00"
   },
+  "news/ai-security/10th-known-ics-malware-turntag-hit-hundreds-of-plcs": {
+    "slug": "news/ai-security/10th-known-ics-malware-turntag-hit-hundreds-of-plcs",
+    "meta_description": "Industrial cybersecurity firm Dragos has uncovered Turntag, a new industrial control systems (ICS) malware that an attacker used to target...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs\",\n  \"description\": \"Industrial cybersecurity firm Dragos has uncovered Turntag, a new industrial control systems (ICS) malware that an attacker used to target...\",\n  \"datePublished\": \"2026-12-15T23:31:14.505632+00:00\",\n  \"dateModified\": \"2026-12-15T23:31:14.505632+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs\"\n  },\n  \"url\": \"https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:31:55.645668+00:00"
+  },
   "news/ai-security/13-74m-hack-shuts-down-sanctioned-grinex-exchange-after-intelligence-claims": {
     "slug": "news/ai-security/13-74m-hack-shuts-down-sanctioned-grinex-exchange-after-intelligence-claims",
     "meta_description": "Ravie Lakshmanan Apr 18, 2026 Money Laundering / Regulatory Compliance Grinex, a Kyrgyzstan-incorporated cryptocurrency exchange sanctioned by the...",
@@ -4975,6 +5003,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"2026: The Year of AI-Assisted Attacks\",\n  \"description\": \"On December 4, 2025, a 17-year-old was arrested in Osaka under Japan’s Unauthorized Access Prohibition Act. The young man had run malicious code...\",\n  \"datePublished\": \"2026-05-04T12:15:13.811159+00:00\",\n  \"dateModified\": \"2026-05-04T12:15:13.811159+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/05/2026-year-of-ai-assisted-attacks.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/05/2026-year-of-ai-assisted-attacks.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-05-04T12:16:08.499294+00:00"
+  },
+  "news/ai-security/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control": {
+    "slug": "news/ai-security/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control",
+    "meta_description": "For much of 2026, the enterprise AI narrative centered on productivity gains, operational efficiencies, and the promise of autonomous...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control\",\n  \"description\": \"For much of 2026, the enterprise AI narrative centered on productivity gains, operational efficiencies, and the promise of autonomous...\",\n  \"datePublished\": \"2026-12-15T23:31:15.050056+00:00\",\n  \"dateModified\": \"2026-12-15T23:31:15.050056+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control\"\n  },\n  \"url\": \"https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:31:53.640813+00:00"
   },
   "news/ai-security/22-bridge-break-flaws-expose-20000-lantronix-and-silex-serial-to-ip-converters": {
     "slug": "news/ai-security/22-bridge-break-flaws-expose-20000-lantronix-and-silex-serial-to-ip-converters",
@@ -8819,6 +8854,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-29T12:16:09.051529+00:00"
   },
+  "news/ai-security/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities": {
+    "slug": "news/ai-security/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities",
+    "meta_description": "On Wednesday, F5 announced fixes for 15 vulnerabilities across its products, including two exploited bugs in BIG-IP Access Policy Manager (APM)...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities\",\n  \"description\": \"On Wednesday, F5 announced fixes for 15 vulnerabilities across its products, including two exploited bugs in BIG-IP Access Policy Manager (APM)...\",\n  \"datePublished\": \"2026-12-15T23:31:15.372189+00:00\",\n  \"dateModified\": \"2026-12-15T23:31:15.372189+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities\"\n  },\n  \"url\": \"https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:31:54.637536+00:00"
+  },
   "news/ai-security/f5-warns-6-critical-big-ip-flaws-can-crash-traffic-in-specific-setups-may-allow-rce": {
     "slug": "news/ai-security/f5-warns-6-critical-big-ip-flaws-can-crash-traffic-in-specific-setups-may-allow-rce",
     "meta_description": "Swati Khandelwal Nov 18, 2026 Network Security / Vulnerability Six critical vulnerabilities in F5 BIG-IP allow an attacker to crash the Traffic...",
@@ -9301,6 +9343,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Fortinet Warns of Active Exploitation of FortiOS SSL VPN 2FA Bypass Vulnerability\",\n  \"description\": \"Dec 25, 2025 Ravie Lakshmanan Vulnerability / Enterprise Security Fortinet on Wednesday said it observed \\\"recent abuse\\\" of a five-year-old...\",\n  \"datePublished\": \"2025-12-25T12:03:14.088645+00:00\",\n  \"dateModified\": \"2025-12-25T12:03:14.088645+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2025/12/fortinet-warns-of-active-exploitation.html\"\n  },\n  \"url\": \"https://thehackernews.com/2025/12/fortinet-warns-of-active-exploitation.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:49.600327+00:00"
+  },
+  "news/ai-security/fortinet-warns-of-exploited-fortimanager-vulnerability": {
+    "slug": "news/ai-security/fortinet-warns-of-exploited-fortimanager-vulnerability",
+    "meta_description": "Fortinet on Wednesday announced patches for 17 vulnerabilities across its products, including a critical flaw that has been exploited in attacks.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Fortinet Warns of Exploited FortiManager Vulnerability\",\n  \"description\": \"Fortinet on Wednesday announced patches for 17 vulnerabilities across its products, including a critical flaw that has been exploited in attacks.\",\n  \"datePublished\": \"2026-12-15T23:31:14.761444+00:00\",\n  \"dateModified\": \"2026-12-15T23:31:14.761444+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability\"\n  },\n  \"url\": \"https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:31:54.099204+00:00"
   },
   "news/ai-security/fortinet-warns-of-new-fortiweb-cve-2025-58034-vulnerability-exploited-in-the-wild": {
     "slug": "news/ai-security/fortinet-warns-of-new-fortiweb-cve-2025-58034-vulnerability-exploited-in-the-wild",
@@ -17324,6 +17373,13 @@
     "agent_callout": "",
     "generated_at": "2026-09-30T02:39:05.879622+00:00"
   },
+  "news/ai-security/testing-ubiquitous-binary-formats-part-1-zlib-s": {
+    "slug": "news/ai-security/testing-ubiquitous-binary-formats-part-1-zlib-s",
+    "meta_description": "Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Testing ubiquitous binary formats, Part 1: zlib(s)\",\n  \"description\": \"Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are...\",\n  \"datePublished\": \"2026-12-15T23:31:16.211509+00:00\",\n  \"dateModified\": \"2026-12-15T23:31:16.211509+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://projectzero.google/2026/12/ubiquitous-binary-zlib.html\"\n  },\n  \"url\": \"https://projectzero.google/2026/12/ubiquitous-binary-zlib.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:31:55.139118+00:00"
+  },
   "news/ai-security/the-ai-agent-nobody-owns-watch-expert-webinar-on-your-newest-insider-threat": {
     "slug": "news/ai-security/the-ai-agent-nobody-owns-watch-expert-webinar-on-your-newest-insider-threat",
     "meta_description": "The Hacker News Oct 22, 2026 Enterprise Security / Artificial Intelligence Right now, there is probably an AI agent running on a laptop somewhere...",
@@ -20019,6 +20075,13 @@
     "agent_callout": "",
     "generated_at": "2026-05-11T02:29:55.417214+00:00"
   },
+  "news/comp-journalism/a-make-or-break-year-for-european-public-service-media": {
+    "slug": "news/comp-journalism/a-make-or-break-year-for-european-public-service-media",
+    "meta_description": "France, Germany, and the United Kingdom, home to three of the largest and most important public service media systems, illustrate the existential...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"A make-or-break year for European public service media\",\n  \"description\": \"France, Germany, and the United Kingdom, home to three of the largest and most important public service media systems, illustrate the existential...\",\n  \"datePublished\": \"2026-12-15T23:31:46.869188+00:00\",\n  \"dateModified\": \"2026-12-15T23:31:46.869188+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/a-make-or-break-year-for-european-public-service-media\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/a-make-or-break-year-for-european-public-service-media\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:31:57.509351+00:00"
+  },
   "news/comp-journalism/a-new-book-looks-at-how-ai-is-rewiring-the-newsroom-for-better-and-worse": {
     "slug": "news/comp-journalism/a-new-book-looks-at-how-ai-is-rewiring-the-newsroom-for-better-and-worse",
     "meta_description": "In Journalism in the Age of AI , Rodrigo Zamith, Tomás Dodds, and I make the case that artificial intelligence is reshaping how we create, how we...",
@@ -20186,6 +20249,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI licensing coalition SPUR in huge expansion\",\n  \"description\": \"SPUR logo AI news licensing standards coalition SPUR has added almost 20 publisher members in a major international expansion of its work.\",\n  \"datePublished\": \"2026-06-09T03:16:08.661472+00:00\",\n  \"dateModified\": \"2026-06-09T03:16:08.661472+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news/ai-licensing-coalition-spur-in-huge-expansion\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news/ai-licensing-coalition-spur-in-huge-expansion\"\n}",
     "agent_callout": "",
     "generated_at": "2026-06-09T03:16:26.408017+00:00"
+  },
+  "news/comp-journalism/ai-money-will-put-newsroom-independence-to-the-test": {
+    "slug": "news/comp-journalism/ai-money-will-put-newsroom-independence-to-the-test",
+    "meta_description": "In 2027, newsrooms will be challenged to disclose the exact nature of their relationships with the AI industry as more money flows in through...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI money will put newsroom independence to the test\",\n  \"description\": \"In 2027, newsrooms will be challenged to disclose the exact nature of their relationships with the AI industry as more money flows in through...\",\n  \"datePublished\": \"2026-12-15T23:31:45.322449+00:00\",\n  \"dateModified\": \"2026-12-15T23:31:45.322449+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/ai-money-will-put-newsroom-independence-to-the-test\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/ai-money-will-put-newsroom-independence-to-the-test\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:31:58.880211+00:00"
   },
   "news/comp-journalism/ai-tools-for-journalists-and-how-to-avoid-brain-death": {
     "slug": "news/comp-journalism/ai-tools-for-journalists-and-how-to-avoid-brain-death",
@@ -23701,6 +23771,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-13T23:05:54.364124+00:00"
   },
+  "news/comp-journalism/newsrooms-lean-into-choice-in-the-face-of-ai": {
+    "slug": "news/comp-journalism/newsrooms-lean-into-choice-in-the-face-of-ai",
+    "meta_description": "In the AI era, news organizations must organize themselves around three categories of work: information gathering, information architecture, and...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Newsrooms lean into choice in the face of AI\",\n  \"description\": \"In the AI era, news organizations must organize themselves around three categories of work: information gathering, information architecture, and...\",\n  \"datePublished\": \"2026-12-15T23:31:45.728079+00:00\",\n  \"dateModified\": \"2026-12-15T23:31:45.728079+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/newsrooms-lean-into-choice-in-the-face-of-ai\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/newsrooms-lean-into-choice-in-the-face-of-ai\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:31:58.385199+00:00"
+  },
   "news/comp-journalism/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior": {
     "slug": "news/comp-journalism/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior",
     "meta_description": "Humans have had a perpetual fascination with predicting the future. From Minority Report in 2002 to Black Mirror in 2025, we’ve continued to...",
@@ -23938,6 +24015,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"How Democracy for Sale is making investigative journalism pay on Substack\",\n  \"description\": \"Peter Geoghegan (centre left) and Lucas Amin (centre right) pick up the Specialist Journalism prize for Democracy for Sale at the British...\",\n  \"datePublished\": \"2026-02-04T10:15:42.885590+00:00\",\n  \"dateModified\": \"2026-02-04T10:15:42.885590+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/newsletters/peter-geoghegan-democracy-for-sale-investigative-journalism-substack-newsletters-slapps\"\n  },\n  \"url\": \"https://pressgazette.co.uk/newsletters/peter-geoghegan-democracy-for-sale-investigative-journalism-substack-newsletters-slapps\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:00.640526+00:00"
+  },
+  "news/comp-journalism/philanthropy-will-start-treating-news-orgs-more-like-the-ballet": {
+    "slug": "news/comp-journalism/philanthropy-will-start-treating-news-orgs-more-like-the-ballet",
+    "meta_description": "Timothée Chalamet caused much consternation when he said, “I don’t want to be working in ballet, or opera, or things where it’s like, ‘Hey, keep...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Philanthropy will start treating news orgs more like the ballet\",\n  \"description\": \"Timothée Chalamet caused much consternation when he said, “I don’t want to be working in ballet, or opera, or things where it’s like, ‘Hey, keep...\",\n  \"datePublished\": \"2026-12-15T23:31:46.188405+00:00\",\n  \"dateModified\": \"2026-12-15T23:31:46.188405+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/philanthropy-will-start-treating-news-orgs-more-like-the-ballet\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/philanthropy-will-start-treating-news-orgs-more-like-the-ballet\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:31:59.262960+00:00"
   },
   "news/comp-journalism/photographer-awarded-compensation-from-news-website-whose-owners-cannot-be-found": {
     "slug": "news/comp-journalism/photographer-awarded-compensation-from-news-website-whose-owners-cannot-be-found",
@@ -24904,6 +24988,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The creator of Wordle is back with a new game about cryptic crosswords\",\n  \"description\": \"The quickest way to feel dumb, in my experience, is to attempt a cryptic crossword . As Simon Parkin explains in the New Yorker : > American, or...\",\n  \"datePublished\": \"2026-05-13T04:15:02.903865+00:00\",\n  \"dateModified\": \"2026-05-13T04:15:02.903865+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/03/the-creator-of-wordle-is-back-with-a-new-game-about-cryptic-crosswords\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/03/the-creator-of-wordle-is-back-with-a-new-game-about-cryptic-crosswords\"\n}",
     "agent_callout": "",
     "generated_at": "2026-05-13T04:15:19.786026+00:00"
+  },
+  "news/comp-journalism/the-danger-of-anthropomorphizing-ai": {
+    "slug": "news/comp-journalism/the-danger-of-anthropomorphizing-ai",
+    "meta_description": "2027 should be the year journalism stops anthropomorphizing “AI.” It won’t be, but it really should. We had our fun pretending Large Language...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The danger of anthropomorphizing “AI”\",\n  \"description\": \"2027 should be the year journalism stops anthropomorphizing “AI.” It won’t be, but it really should. We had our fun pretending Large Language...\",\n  \"datePublished\": \"2026-12-15T23:31:46.511862+00:00\",\n  \"dateModified\": \"2026-12-15T23:31:46.511862+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-danger-of-anthropomorphizing-ai\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-danger-of-anthropomorphizing-ai\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:31:57.962502+00:00"
   },
   "news/comp-journalism/the-december-daily-test-yourself-with-our-geolocation-challenge": {
     "slug": "news/comp-journalism/the-december-daily-test-yourself-with-our-geolocation-challenge",
