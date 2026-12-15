@@ -91,8 +91,10 @@ structured_data_graph:
           contactType: tips
           email: tips@gtcode.com
 
+published_display: "November 21, 2026"
 modified_display: "December 14, 2026"
 
+article_published_time: "2026-11-21T00:00:00-10:00"
 article_modified_time: "2026-12-14T00:00:00-10:00"
 account_seo_title: "Threats, Attacks, and Official Misconduct"
 account_title: "Death Threats, Assault, an Attempt to Run Me Down, Perjury, and Deprivation of Rights Under Color of Law (18 U.S.C. § 242)"

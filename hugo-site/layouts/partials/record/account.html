@@ -19,8 +19,8 @@
         <p class="ou-section-label">Oahu Underground · Independent investigative reporting from Hawaiʻi by {{ partial "author/byline.html" . }}</p>
         <h1 id="home-account-title">{{ .LinkTitle }}</h1>
         <p class="home-account-meta">
-          Published <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time> ·
-          Updated <time datetime="{{ $updated.Format "2006-01-02" }}">{{ $updated.Format "January 2, 2006" }}</time>
+          <span><strong>Created</strong> <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time></span>
+          <span><strong>Last modified</strong> <time datetime="{{ $updated.Format "2006-01-02" }}">{{ $updated.Format "January 2, 2006" }}</time></span>
         </p>
         <p class="record-subtitle">{{ .Params.account_title }}</p>
         <p class="home-account-intro">{{ .Params.account_description }}</p>

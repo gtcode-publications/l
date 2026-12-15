@@ -2299,6 +2299,16 @@ body::before,
   color: var(--theme-muted);
 }
 
+.record-hero-copy .home-account-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  padding-block: 0.6rem;
+  border-block: 1px solid var(--theme-border);
+  color: var(--theme-ink);
+  font-size: 1rem;
+}
+
 .record-hero-copy .home-account-meta time {
   white-space: nowrap;
 }

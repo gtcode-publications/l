@@ -559,6 +559,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:18:18.452673+00:00"
   },
+  "news/ai-research/ash-drives-a-real-robot-arm-from-an-8-gb-jetson-with-skills-learned-in-simulation": {
+    "slug": "news/ai-research/ash-drives-a-real-robot-arm-from-an-8-gb-jetson-with-skills-learned-in-simulation",
+    "meta_description": "In our first post we said Ash is built for the edge. Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation\",\n  \"description\": \"In our first post we said Ash is built for the edge. Here it is, driving a real arm from a Jetson Orin Nano Super (8 GB), on tasks it learned in...\",\n  \"datePublished\": \"2026-12-15T23:25:31.428580+00:00\",\n  \"dateModified\": \"2026-12-15T23:25:31.428580+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm\"\n  },\n  \"url\": \"https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:25:56.820447+00:00"
+  },
   "news/ai-research/assetopsbench-bridging-the-gap-between-ai-agent-benchmarks-and-industrial-reality": {
     "slug": "news/ai-research/assetopsbench-bridging-the-gap-between-ai-agent-benchmarks-and-industrial-reality",
     "meta_description": "AssetOpsBench is a comprehensive benchmark and evaluation system with six qualitative dimensions that bridges the gap for agentic AI in...",
@@ -1441,6 +1448,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-08T05:50:27.184487+00:00"
   },
+  "news/ai-research/gemini-decision-2-a-frontier-decision-model": {
+    "slug": "news/ai-research/gemini-decision-2-a-frontier-decision-model",
+    "meta_description": "Gemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 points, with native text, image, audio, video, and PDF support.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Gemini Decision 2: A frontier decision model\",\n  \"description\": \"Gemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 points, with native text, image, audio, video, and PDF support.\",\n  \"datePublished\": \"2026-12-15T23:25:30.180371+00:00\",\n  \"dateModified\": \"2026-12-15T23:25:30.180371+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model\"\n  },\n  \"url\": \"https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:25:55.394763+00:00"
+  },
   "news/ai-research/gemini-for-science-ai-experiments-and-tools-for-a-new-era-of-discovery": {
     "slug": "news/ai-research/gemini-for-science-ai-experiments-and-tools-for-a-new-era-of-discovery",
     "meta_description": "For centuries, the scientific method has been the greatest engine of human progress. At Google, our mission is deeply rooted in building tools to...",
@@ -1832,6 +1846,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"How artificial neural networks build their own learning machinery\",\n  \"description\": \"As artificial intelligence becomes more and more powerful, its ability to handle human-like tasks is undeniable. Artificial neural networks can...\",\n  \"datePublished\": \"2026-10-14T05:07:23.224857+00:00\",\n  \"dateModified\": \"2026-10-14T05:07:23.224857+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://news.mit.edu/2026/how-artificial-neural-networks-build-their-own-learning-machinery-1013\"\n  },\n  \"url\": \"https://news.mit.edu/2026/how-artificial-neural-networks-build-their-own-learning-machinery-1013\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-14T05:08:04.160173+00:00"
+  },
+  "news/ai-research/how-gemini-4-is-helping-scientists-accelerate-their-research": {
+    "slug": "news/ai-research/how-gemini-4-is-helping-scientists-accelerate-their-research",
+    "meta_description": "From a formally verified quantum proof and faster open-source simulators to complex protein structures and wet-lab enzyme design, see how Gemini 4...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"How Gemini 4 is helping scientists accelerate their research\",\n  \"description\": \"From a formally verified quantum proof and faster open-source simulators to complex protein structures and wet-lab enzyme design, see how Gemini 4...\",\n  \"datePublished\": \"2026-12-15T23:25:28.952297+00:00\",\n  \"dateModified\": \"2026-12-15T23:25:28.952297+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research\"\n  },\n  \"url\": \"https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:25:57.290288+00:00"
   },
   "news/ai-research/how-generational-differences-affect-consumer-attitudes-towards-ads": {
     "slug": "news/ai-research/how-generational-differences-affect-consumer-attitudes-towards-ads",
@@ -2834,6 +2855,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-02T05:35:55.937192+00:00"
   },
+  "news/ai-research/lyria-4-evolving-music-generation-into-co-production": {
+    "slug": "news/ai-research/lyria-4-evolving-music-generation-into-co-production",
+    "meta_description": "Deep musical understanding, exceptional editing, and studio-grade sound — built to collaborate with musicians from first spark to finished track.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Lyria 4: Evolving music generation into co-production\",\n  \"description\": \"Deep musical understanding, exceptional editing, and studio-grade sound — built to collaborate with musicians from first spark to finished track.\",\n  \"datePublished\": \"2026-12-15T23:25:27.576102+00:00\",\n  \"dateModified\": \"2026-12-15T23:25:27.576102+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production\"\n  },\n  \"url\": \"https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:25:55.840580+00:00"
+  },
   "news/ai-research/machinacheck-building-a-multi-agent-cnc-manufacturability-system-on-amd-mi300x": {
     "slug": "news/ai-research/machinacheck-building-a-multi-agent-cnc-manufacturability-system-on-amd-mi300x",
     "meta_description": "Built at the AMD Developer Hackathon on lablab.ai — May 2026 --- Walk into any small CNC machine shop and ask the manager how they decide whether...",
@@ -3407,6 +3435,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"NVIDIA Isaac GR00T N1.7: Open Reasoning VLA Model for Humanoid Robots\",\n  \"description\": \"We are releasing NVIDIA Isaac GR00T N1.7 (Early Access) — an open-source, commercially licensed Vision-Language-Action model for humanoid robots,...\",\n  \"datePublished\": \"2026-04-17T16:15:37.966100+00:00\",\n  \"dateModified\": \"2026-04-17T16:15:37.966100+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/nvidia/gr00t-n1-7\"\n  },\n  \"url\": \"https://huggingface.co/blog/nvidia/gr00t-n1-7\"\n}",
     "agent_callout": "",
     "generated_at": "2026-04-17T16:16:10.930435+00:00"
+  },
+  "news/ai-research/nvidia-kumo-labs-tabular-language-prediction-model-brings-tabular-in-context-learning-to-llms": {
+    "slug": "news/ai-research/nvidia-kumo-labs-tabular-language-prediction-model-brings-tabular-in-context-learning-to-llms",
+    "meta_description": "NVIDIA Kumo-Labs Tabular Language Prediction (TLP) is a multimodal large language model that uses NVIDIA Kumo Tabular, a tabular foundation model...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs\",\n  \"description\": \"NVIDIA Kumo-Labs Tabular Language Prediction (TLP) is a multimodal large language model that uses NVIDIA Kumo Tabular, a tabular foundation model...\",\n  \"datePublished\": \"2026-12-15T23:25:30.811043+00:00\",\n  \"dateModified\": \"2026-12-15T23:25:30.811043+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model\"\n  },\n  \"url\": \"https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:25:56.380064+00:00"
   },
   "news/ai-research/nvidia-kumo-relational-outperforms-supervised-machine-learning-on-relational-data-no-training-required": {
     "slug": "news/ai-research/nvidia-kumo-relational-outperforms-supervised-machine-learning-on-relational-data-no-training-required",
@@ -5409,6 +5444,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI-Assisted Threat Actor Compromises 600+ FortiGate Devices in 55 Countries\",\n  \"description\": \"A Russian-speaking, financially motivated threat actor has been observed taking advantage of commercial generative artificial intelligence (AI)...\",\n  \"datePublished\": \"2026-02-22T06:15:15.060486+00:00\",\n  \"dateModified\": \"2026-02-22T06:15:15.060486+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/02/ai-assisted-threat-actor-compromises.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/02/ai-assisted-threat-actor-compromises.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:39.468734+00:00"
+  },
+  "news/ai-security/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says": {
+    "slug": "news/ai-security/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says",
+    "meta_description": "Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says\",\n  \"description\": \"Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals...\",\n  \"datePublished\": \"2026-12-15T23:25:11.547165+00:00\",\n  \"dateModified\": \"2026-12-15T23:25:11.547165+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says\"\n  },\n  \"url\": \"https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:25:53.574772+00:00"
   },
   "news/ai-security/ai-broke-vulnerability-management-that-s-why-cisos-are-moving-budget-to-bas": {
     "slug": "news/ai-security/ai-broke-vulnerability-management-that-s-why-cisos-are-moving-budget-to-bas",
@@ -8755,6 +8797,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Exploit Attempts for GPUStack Authentication Bypass (CVE-2026-102895), (Thu, Nov 12th)\",\n  \"description\": \"CVE-2026-102895 is a trivial authentication-bypass vulnerability. GPUStack is also an attractive target. It is open-source software that manages...\",\n  \"datePublished\": \"2026-11-15T06:49:04.575634+00:00\",\n  \"dateModified\": \"2026-11-15T06:49:04.575634+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33514\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33514\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-15T06:49:37.285065+00:00"
+  },
+  "news/ai-security/exploitation-of-nemesiis-net-framework-flaw-surges": {
+    "slug": "news/ai-security/exploitation-of-nemesiis-net-framework-flaw-surges",
+    "meta_description": "More than 2,200 IIS servers across over 2,000 organizations have been affected by the surging mass exploitation of a new .",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Exploitation of NemesIIS .NET Framework Flaw Surges\",\n  \"description\": \"More than 2,200 IIS servers across over 2,000 organizations have been affected by the surging mass exploitation of a new .\",\n  \"datePublished\": \"2026-12-15T23:25:10.434669+00:00\",\n  \"dateModified\": \"2026-12-15T23:25:10.434669+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges\"\n  },\n  \"url\": \"https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:25:54.448739+00:00"
   },
   "news/ai-security/exposure-assessment-platforms-signal-a-shift-in-focus": {
     "slug": "news/ai-security/exposure-assessment-platforms-signal-a-shift-in-focus",
@@ -12732,6 +12781,13 @@
     "agent_callout": "",
     "generated_at": "2026-05-23T03:54:48.663965+00:00"
   },
+  "news/ai-security/lawmakers-probe-data-security-at-id-verification-firms": {
+    "slug": "news/ai-security/lawmakers-probe-data-security-at-id-verification-firms",
+    "meta_description": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Lawmakers Probe Data Security at ID Verification Firms\",\n  \"description\": \"Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the...\",\n  \"datePublished\": \"2026-12-15T23:25:10.087345+00:00\",\n  \"dateModified\": \"2026-12-15T23:25:10.087345+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms\"\n  },\n  \"url\": \"https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:25:54.046281+00:00"
+  },
   "news/ai-security/lazarus-campaign-plants-malicious-packages-in-npm-and-pypi-ecosystems": {
     "slug": "news/ai-security/lazarus-campaign-plants-malicious-packages-in-npm-and-pypi-ecosystems",
     "meta_description": "Cybersecurity researchers have discovered a fresh set of malicious packages across npm and the Python Package Index (PyPI) repository linked to a...",
@@ -12836,6 +12892,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Linux Backdoors Impersonate Email Security Tools to Evade Detection in Korea and Taiwan\",\n  \"description\": \"Linux backdoors targeting telecom and network appliances in South Korea and Taiwan have been disguising their traffic as email services and...\",\n  \"datePublished\": \"2026-10-07T21:15:15.113685+00:00\",\n  \"dateModified\": \"2026-10-07T21:15:15.113685+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/10/linux-backdoors-impersonate-email.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/10/linux-backdoors-impersonate-email.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-07T21:16:11.916315+00:00"
+  },
+  "news/ai-security/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev": {
+    "slug": "news/ai-security/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev",
+    "meta_description": "The US cybersecurity agency CISA has warned that threat actors have been targeting a Linux kernel vulnerability that could lead to code execution.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV\",\n  \"description\": \"The US cybersecurity agency CISA has warned that threat actors have been targeting a Linux kernel vulnerability that could lead to code execution.\",\n  \"datePublished\": \"2026-12-15T23:25:10.933477+00:00\",\n  \"dateModified\": \"2026-12-15T23:25:10.933477+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev\"\n  },\n  \"url\": \"https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:25:54.884617+00:00"
   },
   "news/ai-security/linux-kvm-flaw-cve-2026-99312-lets-guest-vms-access-host-memory-on-amd-hosts": {
     "slug": "news/ai-security/linux-kvm-flaw-cve-2026-99312-lets-guest-vms-access-host-memory-on-amd-hosts",
@@ -14110,6 +14173,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Nearly 800 Malicious npm Packages Deliver Cross-Platform RAT and Infostealer\",\n  \"description\": \"A cluster of nearly 800 malicious packages has been published to the npm registry as part of a new campaign designed to deliver cross-platform...\",\n  \"datePublished\": \"2026-08-09T09:50:06.396264+00:00\",\n  \"dateModified\": \"2026-08-09T09:50:06.396264+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/08/nearly-800-malicious-npm-packages.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/08/nearly-800-malicious-npm-packages.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-08-09T09:51:17.046312+00:00"
+  },
+  "news/ai-security/nestle-confirms-hackers-accessed-employee-and-consumer-data": {
+    "slug": "news/ai-security/nestle-confirms-hackers-accessed-employee-and-consumer-data",
+    "meta_description": "Nestle said on Thursday that hackers gained unauthorized access to some of its data, including details on employees and some consumers and...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Nestle Confirms Hackers Accessed Employee and Consumer Data\",\n  \"description\": \"Nestle said on Thursday that hackers gained unauthorized access to some of its data, including details on employees and some consumers and...\",\n  \"datePublished\": \"2026-12-15T23:25:11.215869+00:00\",\n  \"dateModified\": \"2026-12-15T23:25:11.215869+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data\"\n  },\n  \"url\": \"https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:25:53.148910+00:00"
   },
   "news/ai-security/net-soapwn-flaw-opens-door-for-file-writes-and-remote-code-execution-via-rogue-wsdl": {
     "slug": "news/ai-security/net-soapwn-flaw-opens-door-for-file-writes-and-remote-code-execution-via-rogue-wsdl",
@@ -20187,6 +20257,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-07T01:56:41.562560+00:00"
   },
+  "news/comp-journalism/an-independent-creator-will-host-a-primary-presidential-debate": {
+    "slug": "news/comp-journalism/an-independent-creator-will-host-a-primary-presidential-debate",
+    "meta_description": "In 2027, independent creators will shape how voters follow the next presidential race, setting the stage for 2028 to become the content creator...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"An independent creator will host a primary presidential debate\",\n  \"description\": \"In 2027, independent creators will shape how voters follow the next presidential race, setting the stage for 2028 to become the content creator...\",\n  \"datePublished\": \"2026-12-15T23:25:45.110761+00:00\",\n  \"dateModified\": \"2026-12-15T23:25:45.110761+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/an-independent-creator-will-host-a-primary-presidential-debate\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/an-independent-creator-will-host-a-primary-presidential-debate\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:25:58.884025+00:00"
+  },
   "news/comp-journalism/an-introduction-to-live-audio-social-media-and-misinformation": {
     "slug": "news/comp-journalism/an-introduction-to-live-audio-social-media-and-misinformation",
     "meta_description": "What does the rise of live, audio-based social media mean for identifying and moderating misinformation? We’ve taken a look at the platforms and...",
@@ -23876,6 +23953,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-09T03:35:10.655179+00:00"
   },
+  "news/comp-journalism/pity-the-poor-reader": {
+    "slug": "news/comp-journalism/pity-the-poor-reader",
+    "meta_description": "You ask me about the future, and I speak about the past. I speak about the past because that’s where I find the things that matter for the future.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Pity the poor reader\",\n  \"description\": \"You ask me about the future, and I speak about the past. I speak about the past because that’s where I find the things that matter for the future.\",\n  \"datePublished\": \"2026-12-15T23:25:45.644845+00:00\",\n  \"dateModified\": \"2026-12-15T23:25:45.644845+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/pity-the-poor-reader\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/pity-the-poor-reader\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:25:57.761997+00:00"
+  },
   "news/comp-journalism/plunging-google-discover-traffic-hits-reach-digital-revenue": {
     "slug": "news/comp-journalism/plunging-google-discover-traffic-hits-reach-digital-revenue",
     "meta_description": "Three screenshots depicting Reach plc stories on Google Discover on desktop in late 2024 (before AI summaries started to be added).",
@@ -24779,6 +24863,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-04T04:56:07.262086+00:00"
   },
+  "news/comp-journalism/the-attention-economy-will-break": {
+    "slug": "news/comp-journalism/the-attention-economy-will-break",
+    "meta_description": "There are all kinds of warning signs that the platforms, tools, and metrics we use to measure culture don’t really work anymore.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The attention economy will break\",\n  \"description\": \"There are all kinds of warning signs that the platforms, tools, and metrics we use to measure culture don’t really work anymore.\",\n  \"datePublished\": \"2026-12-15T23:25:44.744789+00:00\",\n  \"dateModified\": \"2026-12-15T23:25:44.744789+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-attention-economy-will-break\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-attention-economy-will-break\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:25:58.529567+00:00"
+  },
   "news/comp-journalism/the-big-dig-podcast-goes-nationwide-with-the-highway-teardown-tour": {
     "slug": "news/comp-journalism/the-big-dig-podcast-goes-nationwide-with-the-highway-teardown-tour",
     "meta_description": "Back in 2023, GBH, one of the public radio stations in Boston, put out a podcast called The Big Dig . Hosted by Ian Coss , the podcast was a deep...",
@@ -24926,6 +25017,13 @@
     "agent_callout": "",
     "generated_at": "2026-06-09T02:16:06.216967+00:00"
   },
+  "news/comp-journalism/the-most-valuable-newsroom-ai-skill-in-2027-knowing-when-to-push-back": {
+    "slug": "news/comp-journalism/the-most-valuable-newsroom-ai-skill-in-2027-knowing-when-to-push-back",
+    "meta_description": "In 2026, as I conducted prompt engineering workshops for a variety of groups across five continents, from editors and journalists to bishops and...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The most valuable newsroom AI skill in 2027? Knowing when to push back\",\n  \"description\": \"In 2026, as I conducted prompt engineering workshops for a variety of groups across five continents, from editors and journalists to bishops and...\",\n  \"datePublished\": \"2026-12-15T23:25:46.326590+00:00\",\n  \"dateModified\": \"2026-12-15T23:25:46.326590+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-most-valuable-newsroom-ai-skill-in-2027-knowing-when-to-push-back\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-most-valuable-newsroom-ai-skill-in-2027-knowing-when-to-push-back\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:25:59.243643+00:00"
+  },
   "news/comp-journalism/the-nerve-reaches-5000-paying-subscribers-in-first-year": {
     "slug": "news/comp-journalism/the-nerve-reaches-5000-paying-subscribers-in-first-year",
     "meta_description": "The Nerve team including co-founders and new hires at the International Journalism Festival in Perugia in April 2026. Picture: Supplied The Nerve,...",
@@ -25072,6 +25170,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The year journalism builds its own tech stack\",\n  \"description\": \"This is the year journalism takes back control over the infrastructure it relies on and the year journalism gains a whole new audience.\",\n  \"datePublished\": \"2026-12-14T22:17:57.696460+00:00\",\n  \"dateModified\": \"2026-12-14T22:17:57.696460+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-year-journalism-builds-its-own-tech-stack\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-year-journalism-builds-its-own-tech-stack\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-14T22:18:09.734409+00:00"
+  },
+  "news/comp-journalism/the-year-vulture-capital-gets-bored-with-journalism": {
+    "slug": "news/comp-journalism/the-year-vulture-capital-gets-bored-with-journalism",
+    "meta_description": "Around the country, hedge-fund-owned newsrooms are withering away through insolvency, irrelevance, or both. Often both. That isn’t a critique of...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The year vulture capital gets bored with journalism\",\n  \"description\": \"Around the country, hedge-fund-owned newsrooms are withering away through insolvency, irrelevance, or both. Often both. That isn’t a critique of...\",\n  \"datePublished\": \"2026-12-15T23:25:45.993315+00:00\",\n  \"dateModified\": \"2026-12-15T23:25:45.993315+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-year-vulture-capital-gets-bored-with-journalism\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-year-vulture-capital-gets-bored-with-journalism\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:25:58.159682+00:00"
   },
   "news/comp-journalism/the-year-we-move-from-insight-to-intelligence": {
     "slug": "news/comp-journalism/the-year-we-move-from-insight-to-intelligence",

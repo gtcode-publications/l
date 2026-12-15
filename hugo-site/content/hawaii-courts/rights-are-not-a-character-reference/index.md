@@ -8,7 +8,7 @@ seo_title: 'Rights Are Not a Character Reference: Official Misconduct and Federa
 subtitle: Criminal-association stigma, official misconduct, and the law that binds the officials
 description: I examine reported misconduct by Hawaiʻi police, prosecutors, lawyers and a judge against the law, federal civil-rights statutes and research on criminal stigma.
 date: 2026-12-14
-lastmod: '2026-12-14'
+lastmod: '2026-12-15'
 author: Ekewaka Lono
 type: investigation
 prose_tables: true
@@ -16,7 +16,7 @@ portfolio_key: hawaii-courts
 portfolio_label: Hawaii Courts
 portfolio_index: /hawaii-courts/
 published_display: December 14, 2026
-modified_display: December 14, 2026
+modified_display: December 15, 2026
 canonical: https://gtcode.com/hawaii-courts/rights-are-not-a-character-reference/
 robots: "index, follow, max-image-preview:large"
 meta_description: I examine reported misconduct by Hawaiʻi police, prosecutors, lawyers and a judge against the law, federal civil-rights statutes and research on criminal stigma.
@@ -47,7 +47,7 @@ og_image_alt: Editorial still life of a generic stamped legal dossier beside a l
 og_type: article
 article_author: https://gtcode.com/about/
 article_published_time: '2026-12-14T00:00:00-10:00'
-article_modified_time: '2026-12-14T00:00:00-10:00'
+article_modified_time: '2026-12-15T00:00:00-10:00'
 article_section: Hawaii Courts
 article_tags:
 - Civil Rights
@@ -87,7 +87,7 @@ structured_data_graph:
     description: I examine reported misconduct by Hawaiʻi police, prosecutors, lawyers and a judge against the law, federal civil-rights statutes and research on criminal stigma.
     image: https://gtcode.com/img/ou-rights-character-reference-og-1200x630.jpg
     datePublished: '2026-12-14T00:00:00-10:00'
-    dateModified: '2026-12-14T00:00:00-10:00'
+    dateModified: '2026-12-15T00:00:00-10:00'
     author:
       '@type': Person
       name: Ekewaka Lono
@@ -131,9 +131,9 @@ Honolulu has already supplied a federal criminal case in which police intelligen
 
 ## I. What did the investigator know? {#what-the-investigator-knew}
 
-The investigator was referring to real people. I knew <span class="ou-redaction">[REDACTED]</span> when he <span class="ou-redaction">[REDACTED]</span>. During the winter of 19<span class="ou-redaction">[REDACTED]</span>, I spent much of my time with him and <span class="ou-redaction">[REDACTED]</span> through <span class="ou-redaction">[REDACTED]</span> in <span class="ou-redaction">[REDACTED]</span>, New Jersey. The relationships included ordinary social contact and visits with people I knew through that circle. I also had longstanding friendships in the area in which I grew up. Some of those men subsequently appeared in organized-crime cases.
+The investigator was referring to real people. I knew ███████████████ when he ██████████████████████. During the winter of 19█████, I spent much of my time with him and ████████████ through █████████████████ in ███████████, New Jersey. The relationships included ordinary social contact and visits with people I knew through that circle. I also had longstanding friendships in the area in which I grew up. Some of those men subsequently appeared in organized-crime cases.
 
-The federal court records identify that business. In <span class="ou-redaction">[REDACTED]</span> 19<span class="ou-redaction">[REDACTED]</span>, the FBI conducted a search involving <span class="ou-redaction">[REDACTED]</span>. The resulting litigation involving <span class="ou-redaction">[REDACTED]</span> and <span class="ou-redaction">[REDACTED]</span> produced a much-discussed <span class="ou-redaction">[REDACTED]</span> opinion on <span class="ou-redaction">[REDACTED]</span>. A separate federal racketeering prosecution ended in <span class="ou-redaction">[REDACTED]</span>'s sentence of <span class="ou-redaction">[REDACTED]</span> years.[^2][^3] The <span class="ou-redaction">[REDACTED]</span> investigation involved the FBI and New Jersey State Police. It provides an identifiable set of agencies and files against which my account can be checked.[^4]
+The federal court records identify that business. In ██████████ 19█████, the FBI conducted a search involving █████████████████████. The resulting litigation involving ██████████████████ and ██████████████████████ produced a much-discussed ████████████ opinion on █████████████████. A separate federal racketeering prosecution ended in ███████████████'s sentence of ████ years.[^2][^3] The ███████████████████████ investigation involved the FBI and New Jersey State Police. It provides an identifiable set of agencies and files against which my account can be checked.[^4]
 
 I knew the men; I did not participate in their crimes. Nothing in those cases establishes otherwise. Nor have I found an intelligence entry identifying me as a suspect or an associate. The fact that some of the information the investigator invoked was accurate is precisely why I want to know how he obtained it.
 
@@ -418,11 +418,11 @@ The named officials and institutions are invited to respond through the site's [
 
 [^1]: [18 U.S.C. §§ 241](https://www.law.cornell.edu/uscode/text/18/241) and [242](https://www.law.cornell.edu/uscode/text/18/242); U.S. Department of Justice, Civil Rights Division, [Deprivation of Rights Under Color of Law](https://www.justice.gov/crt/deprivation-rights-under-color-law) and [Statutes Enforced by the Criminal Section](https://www.justice.gov/crt/statutes-enforced-criminal-section). See *Screws v. United States*, 325 U.S. 91, 101-07 (1945), [opinion](https://www.law.cornell.edu/supremecourt/text/325/91) (willfulness); *United States v. Lanier*, 520 U.S. 259, 264-72 (1997), [opinion](https://www.law.cornell.edu/supremecourt/text/520/259) (fair warning). The criminal statutes are enforced by the government and do not create a private criminal prosecution. Section 241 requires proof of a conspiracy; Section 242 does not.
 
-[^2]: <span class="ou-redaction">[REDACTED]</span>
+[^2]: ██████████████████████████████████████████████████████████
 
-[^3]: <span class="ou-redaction">[REDACTED]</span>
+[^3]: ██████████████████████████████████████████████████████
 
-[^4]: <span class="ou-redaction">[REDACTED]</span>
+[^4]: ████████████████████████████████████████████████████
 
 [^5]: U.S. Government Accountability Office, [The Interstate Organized Crime Index](https://www.gao.gov/products/ggd-79-37), GGD-79-37 (1979). Historical oversight of an interstate intelligence system; it does not establish that information about any person in the present investigation was held or exchanged.
 
