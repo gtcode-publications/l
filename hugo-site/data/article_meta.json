@@ -8371,6 +8371,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-02T05:35:55.380890+00:00"
   },
+  "news/ai-security/detecting-police-cars-using-wi-fi-and-bluetooth": {
+    "slug": "news/ai-security/detecting-police-cars-using-wi-fi-and-bluetooth",
+    "meta_description": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: &gt; More details from the dev: &gt; &gt;...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Detecting Police Cars Using Wi-Fi and Bluetooth\",\n  \"description\": \"SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: &gt; More details from the dev: &gt; &gt;...\",\n  \"datePublished\": \"2026-12-15T02:46:37.245868+00:00\",\n  \"dateModified\": \"2026-12-15T02:46:37.245868+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T02:47:14.070910+00:00"
+  },
   "news/ai-security/deterministic-agentic-ai-the-architecture-exposure-validation-requires": {
     "slug": "news/ai-security/deterministic-agentic-ai-the-architecture-exposure-validation-requires",
     "meta_description": "Few technologies have moved from experimentation to boardroom mandate as quickly as AI. Across industries, leadership teams have embraced its...",
@@ -9385,6 +9392,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Friday Squid Blogging: Giant Squid in Newfoundland\",\n  \"description\": \"The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t...\",\n  \"datePublished\": \"2026-12-11T05:13:22.996380+00:00\",\n  \"dateModified\": \"2026-12-11T05:13:22.996380+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-11T05:14:12.154210+00:00"
+  },
+  "news/ai-security/friday-squid-blogging-giant-squid-in-newfoundland-d341a5": {
+    "slug": "news/ai-security/friday-squid-blogging-giant-squid-in-newfoundland-d341a5",
+    "meta_description": "The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Friday Squid Blogging: Giant Squid in Newfoundland\",\n  \"description\": \"The two have an interesting history . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t...\",\n  \"datePublished\": \"2026-12-15T02:46:36.892832+00:00\",\n  \"dateModified\": \"2026-12-15T02:46:36.892832+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T02:47:15.935531+00:00"
   },
   "news/ai-security/friday-squid-blogging-giant-squid-in-the-star-trek-universe": {
     "slug": "news/ai-security/friday-squid-blogging-giant-squid-in-the-star-trek-universe",
@@ -13565,6 +13579,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-15T06:49:38.085356+00:00"
   },
+  "news/ai-security/microsoft-patches-1300-flaws-warns-of-exchange-zero-day": {
+    "slug": "news/ai-security/microsoft-patches-1300-flaws-warns-of-exchange-zero-day",
+    "meta_description": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day\",\n  \"description\": \"Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for...\",\n  \"datePublished\": \"2026-12-15T02:46:39.211097+00:00\",\n  \"dateModified\": \"2026-12-15T02:46:39.211097+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day\"\n  },\n  \"url\": \"https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T02:47:14.544581+00:00"
+  },
   "news/ai-security/microsoft-patches-138-vulnerabilities-including-dns-and-netlogon-rce-flaws": {
     "slug": "news/ai-security/microsoft-patches-138-vulnerabilities-including-dns-and-netlogon-rce-flaws",
     "meta_description": "Microsoft on Tuesday released patches for 138 security vulnerabilities spanning its product portfolio, although none of them have been listed as...",
@@ -14705,6 +14726,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"npm’s Update to Harden Their Supply Chain, and Points to Consider\",\n  \"description\": \"The Hacker News Feb 13, 2026 Supply Chain Security / DevSecOps In December 2025, in response to the Sha1-Hulud incident, npm completed a major...\",\n  \"datePublished\": \"2026-02-21T06:12:18.872870+00:00\",\n  \"dateModified\": \"2026-02-21T06:12:18.872870+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/02/npms-update-to-harden-their-supply.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/02/npms-update-to-harden-their-supply.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-09T04:46:23.948594+00:00"
+  },
+  "news/ai-security/nsa-urging-rapid-transition-to-post-quantum-cryptography": {
+    "slug": "news/ai-security/nsa-urging-rapid-transition-to-post-quantum-cryptography",
+    "meta_description": "The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: &gt;...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"NSA Urging Rapid Transition to Post-Quantum Cryptography\",\n  \"description\": \"The NSA just published a press release —”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: &gt;...\",\n  \"datePublished\": \"2026-12-15T02:46:37.697205+00:00\",\n  \"dateModified\": \"2026-12-15T02:46:37.697205+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T02:47:15.482821+00:00"
   },
   "news/ai-security/nso-group-hacking-whatsapp-despite-court-order": {
     "slug": "news/ai-security/nso-group-hacking-whatsapp-despite-court-order",
@@ -18338,6 +18366,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Ubuntu CVE-2026-3888 Bug Lets Attackers Gain Root via systemd Cleanup Timing Exploit\",\n  \"description\": \"Ravie Lakshmanan Mar 18, 2026 Linux / Endpoint Security A high-severity security flaw affecting default installations of Ubuntu Desktop versions...\",\n  \"datePublished\": \"2026-03-23T05:47:35.717592+00:00\",\n  \"dateModified\": \"2026-03-23T05:47:35.717592+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/03/ubuntu-cve-2026-3888-bug-lets-attackers.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/03/ubuntu-cve-2026-3888-bug-lets-attackers.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-23T05:48:41.479826+00:00"
+  },
+  "news/ai-security/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order": {
+    "slug": "news/ai-security/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order",
+    "meta_description": "We all kind of knew this, but the UK government has been forced to admit it: &gt; Up until today, the UK government’s position has essentially...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"UK Forced to Admit it Served Apple with a Secret Decryption Order\",\n  \"description\": \"We all kind of knew this, but the UK government has been forced to admit it: &gt; Up until today, the UK government’s position has essentially...\",\n  \"datePublished\": \"2026-12-15T02:46:38.074968+00:00\",\n  \"dateModified\": \"2026-12-15T02:46:38.074968+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T02:47:15.052310+00:00"
   },
   "news/ai-security/ukraine-says-russian-intelligence-used-fake-support-texts-to-steal-messaging-credentials": {
     "slug": "news/ai-security/ukraine-says-russian-intelligence-used-fake-support-texts-to-steal-messaging-credentials",

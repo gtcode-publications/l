@@ -60,8 +60,8 @@ structured_data_graph:
           contactType: tips
           email: tips@gtcode.com
 hub:
-  headline: "HPD Officer Brandt Blocked My Report of a Death Threat. Judge Loo Shouted Me Down."
-  lead: "**Federal prosecutors, investigate both men now.** Under the [five-year statute of limitations](https://www.law.cornell.edu/uscode/text/18/3282), the deadline for Loo’s alleged [§ 242 violation](/record/#entry-14) is **December 2, 2027**. Brandt blocked my report after 2022. The deadline for any § 242 charge over that decision comes later."
+  headline: "HPD Officer Brandt Blocked My Murder-Threat Report. Judge Wilson Loo Signaled “No” Immediately Before a Witness Committed Perjury."
+  lead: "**I accuse Loo of violating [18 U.S.C. § 242](/record/#entry-14). Investigate Brandt and every HPD officer involved. The [federal statute of limitations](https://www.law.cornell.edu/uscode/text/18/3282) has not expired.**"
   brandt: "**Officer Brandt, you stopped another officer from taking [my death-threat report](/record/#entry-17).** On whose authority? [HPD, name the supervisor who reviewed that decision](/record/#questions-hpd) and produce the dispatch logs."
   hearing: "**Judge Loo, I saw you [signal “no” to a witness during cross-examination](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence).** You let him finish his false denial. Why did you stop me from putting your signal on the record?"
   demand: "Investigate the suspected [retaliation under § 1513(e)](/hawaii-courts/federal-triage-governance-proximity/#federal-jurisdiction) now. Hawaiʻi authorities, take my affidavit in an active criminal investigation of Brandt or Loo."
