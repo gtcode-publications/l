@@ -1,9 +1,10 @@
 {{- $hub := .Params.hub -}}
-> “{{ $hub.quote }}”
->
-> [{{ $hub.attribution }}]({{ $hub.quote_source | absURL }})
+{{- $rootLink := printf "](%s" ("/" | absURL) -}}
+{{ range slice $hub.lead $hub.brandt $hub.hearing $hub.demand -}}
+{{ replace . "](/" $rootLink }}
 
-{{ $hub.dek }}
+{{ end -}}
+— {{ $hub.byline }}
 
 {{ with site.GetPage "/record" -}}
 [Read The Record]({{ .Permalink }}) · 25 entries covering 2015–2026, with open questions and dated corrections.
@@ -14,6 +15,8 @@
 {{- end }}
 
 ## Featured investigations
+
+{{ $hub.dek }}
 
 {{ with site.GetPage "/record" -}}
 [“{{ $hub.thesis }}”]({{ .Permalink }}#case-outcomes)
@@ -35,7 +38,7 @@
 - {{ .date }} · [{{ .body }}]({{ .href | absURL }}) — {{ .result }}
 {{- end }}
 
-## What the records could test
+## Produce the records. Answer these questions.
 {{ range $hub.records }}
 - [{{ .title }}]({{ .href | absURL }}) — {{ .question }}
 {{- end }}

@@ -11,12 +11,17 @@
       {{ partial "media/responsive-image.html" (dict "page" $page "src" $hub.image "alt" $hub.image_alt "slot" "homepage_editorial_hero" "class" "home-hub-hero-art" "fetchpriority" "high") }}
     {{- end }}
     <div class="ou-feature-panel-copy">
-      <h1 id="archive-title">{{ $page.LinkTitle }}</h1>
-      <blockquote><p>“{{ $hub.quote }}”</p></blockquote>
-      <p class="home-hub-attribution">{{ $hub.attribution }} <a href="{{ $hub.quote_source }}">Read the courtroom account</a>.</p>
-      <p class="home-hub-dek">{{ $hub.dek }}</p>
+      <p class="home-hub-label">{{ $page.LinkTitle }}</p>
+      <h1 id="archive-title">{{ $hub.headline }}</h1>
+      <p class="home-hub-dek">{{ $hub.lead | markdownify }}</p>
     </div>
   </header>
+  <div class="home-hub-statement">
+    {{ range slice $hub.brandt $hub.hearing }}
+      <p class="home-hub-argument">{{ . | markdownify }}</p>
+    {{ end }}
+    <p class="home-hub-demand">{{ $hub.demand | markdownify }} <span>— {{ $hub.byline }}</span></p>
+  </div>
 
   <section class="home-hub-record ou-feature-panel" aria-labelledby="record-callout">
     {{- if fileExists (printf "static%s" $hub.record_image) }}
@@ -27,8 +32,8 @@
       <p>25 entries covering 2015–2026, with open questions and dated corrections.</p>
       <div class="home-hub-record-actions">
         <a class="home-hub-button" href="{{ $record.RelPermalink }}" id="legacy-record-link" data-record-anchors="{{ delimit $anchorIDs " " }}">Read The Record</a>
-        <a href="/hawaii-courts/the-nod-visual-allegation/">Start with The Nod</a>
-        <a href="{{ $record.RelPermalink }}#questions-the-named-people-and-institutions-should-answer">Open questions</a>
+        <a href="/record/#entry-17">Read the Brandt account</a>
+        <a href="{{ $record.RelPermalink }}#questions-the-named-people-and-institutions-should-answer">Who owes an answer?</a>
       </div>
     </div>
   </section>
@@ -39,6 +44,7 @@
 
   <section class="home-hub-section" id="investigations" aria-labelledby="investigations-title">
     <h2 id="investigations-title">Featured investigations</h2>
+    <p class="home-hub-lede">{{ $hub.dek }}</p>
     <p class="home-hub-lede"><a href="{{ $record.RelPermalink }}#case-outcomes">“{{ $hub.thesis }}”</a></p>
     {{- range $hub.groups }}
     {{- $cardSizes := "(max-width: 560px) 100vw, (max-width: 1240px) 50vw, 540px" }}
@@ -73,7 +79,7 @@
   <section class="home-hub-section" aria-labelledby="outcomes-title">
     <h2 id="outcomes-title">Where things stand</h2>
     {{- $columns := slice "Date" "Proceeding or office" "Outcome" }}
-    <div class="ou-article-content ou-section-wide">
+    <div class="ou-article-content ou-section-wide article-content--prose-tables">
       <div class="ou-table-scroll" role="region" tabindex="0" aria-labelledby="outcomes-title">
         <table>
           <thead><tr>{{ range $columns }}<th scope="col">{{ . }}</th>{{ end }}</tr></thead>
@@ -101,7 +107,7 @@
   </section>
 
   <section class="home-hub-section" aria-labelledby="records-test">
-    <h2 id="records-test">What the records could test</h2>
+    <h2 id="records-test">Produce the records. Answer these questions.</h2>
     <ul class="home-hub-questions">
       {{- range $hub.records }}
       <li><a href="{{ .href }}">{{ .title }}</a><p>{{ .question }}</p></li>

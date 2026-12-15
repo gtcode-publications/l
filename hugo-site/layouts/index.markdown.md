@@ -20,7 +20,7 @@
 
 {{ end -}}
 {{ partial "repos-source.html" $active.RawContent }}
-  {{- else -}}# {{ .LinkTitle }}
+  {{- else -}}# {{ .Params.hub.headline }}
 
 {{ partial "homepage-hub-text.md" . }}
   {{- end -}}

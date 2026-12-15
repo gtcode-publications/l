@@ -5585,6 +5585,13 @@
     "agent_callout": "",
     "generated_at": "2026-09-28T16:29:29.053853+00:00"
   },
+  "news/ai-security/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity": {
+    "slug": "news/ai-security/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity",
+    "meta_description": "This essay originally appeared in The Guardian . It’s been a crazy week for cryptography and AI. For those who aren’t following the details,...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity\",\n  \"description\": \"This essay originally appeared in The Guardian . It’s been a crazy week for cryptography and AI. For those who aren’t following the details,...\",\n  \"datePublished\": \"2026-12-15T02:40:44.225774+00:00\",\n  \"dateModified\": \"2026-12-15T02:40:44.225774+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T02:41:21.461805+00:00"
+  },
   "news/ai-security/ais-exploiting-smart-contracts": {
     "slug": "news/ai-security/ais-exploiting-smart-contracts",
     "meta_description": "I have long maintained that smart contracts are a dumb idea: that a human process is actually a security feature. Here’s some interesting research...",
@@ -6886,6 +6893,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Chainlit AI Framework Flaws Enable Data Theft via File Read and SSRF Bugs\",\n  \"description\": \"Ravie Lakshmanan Jan 21, 2026 Vulnerability / Artificial Intelligence Security vulnerabilities were uncovered in the popular open-source...\",\n  \"datePublished\": \"2026-01-21T10:15:12.979417+00:00\",\n  \"dateModified\": \"2026-01-21T10:15:12.979417+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/01/chainlit-ai-framework-flaws-enable-data.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/01/chainlit-ai-framework-flaws-enable-data.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:58.583721+00:00"
+  },
+  "news/ai-security/character-ai-wants-to-sell-its-personal-data": {
+    "slug": "news/ai-security/character-ai-wants-to-sell-its-personal-data",
+    "meta_description": "The company Character.ai, now in bankruptcy proceedings, wants to sell millions of chat transcripts. A coalition of state attorneys general are...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Character.ai Wants to Sell Its Personal Data\",\n  \"description\": \"The company Character.ai, now in bankruptcy proceedings, wants to sell millions of chat transcripts. A coalition of state attorneys general are...\",\n  \"datePublished\": \"2026-12-15T02:40:43.843686+00:00\",\n  \"dateModified\": \"2026-12-15T02:40:43.843686+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T02:41:22.323767+00:00"
   },
   "news/ai-security/chatgphish-vulnerability-turns-chatgpt-web-summaries-into-a-phishing-surface": {
     "slug": "news/ai-security/chatgphish-vulnerability-turns-chatgpt-web-summaries-into-a-phishing-surface",
@@ -10316,6 +10330,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware\",\n  \"description\": \"Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files...\",\n  \"datePublished\": \"2026-12-11T03:54:48.780713+00:00\",\n  \"dateModified\": \"2026-12-11T03:54:48.780713+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-11T03:55:33.666432+00:00"
+  },
+  "news/ai-security/hackers-turn-opencode-ai-coding-agent-into-an-attack-tool-using-fake-captchas": {
+    "slug": "news/ai-security/hackers-turn-opencode-ai-coding-agent-into-an-attack-tool-using-fake-captchas",
+    "meta_description": "Ravie Lakshmanan Dec 10, 2026 Artificial Intelligence / Malware Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs\",\n  \"description\": \"Ravie Lakshmanan Dec 10, 2026 Artificial Intelligence / Malware Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency...\",\n  \"datePublished\": \"2026-12-15T02:40:43.430202+00:00\",\n  \"dateModified\": \"2026-12-15T02:40:43.430202+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T02:41:22.746567+00:00"
   },
   "news/ai-security/hackers-use-compromised-connectwise-credential-to-sign-in-to-173-microsoft-365-tenants": {
     "slug": "news/ai-security/hackers-use-compromised-connectwise-credential-to-sign-in-to-173-microsoft-365-tenants",
@@ -15504,6 +15525,13 @@
     "agent_callout": "",
     "generated_at": "2025-11-13T00:28:17.313061+00:00"
   },
+  "news/ai-security/privacy-violations-in-llms": {
+    "slug": "news/ai-security/privacy-violations-in-llms",
+    "meta_description": "Turns out LLMs regularly violate privacy : &gt; We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Privacy Violations in LLMs\",\n  \"description\": \"Turns out LLMs regularly violate privacy : &gt; We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then...\",\n  \"datePublished\": \"2026-12-15T02:40:45.123434+00:00\",\n  \"dateModified\": \"2026-12-15T02:40:45.123434+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T02:41:21.925279+00:00"
+  },
   "news/ai-security/product-walkthrough-how-mesh-csma-reveals-and-breaks-attack-paths-to-crown-jewels": {
     "slug": "news/ai-security/product-walkthrough-how-mesh-csma-reveals-and-breaks-attack-paths-to-crown-jewels",
     "meta_description": "Security teams today are not short on tools or data. They are overwhelmed by both. Yet within the terabytes of alerts, exposures, and...",
@@ -19221,6 +19249,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-28T12:16:12.281192+00:00"
   },
+  "news/ai-security/what-apple-knows-about-its-users": {
+    "slug": "news/ai-security/what-apple-knows-about-its-users",
+    "meta_description": "Interesting : &gt; What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"What Apple Knows About Its Users\",\n  \"description\": \"Interesting : &gt; What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the...\",\n  \"datePublished\": \"2026-12-15T02:40:44.676474+00:00\",\n  \"dateModified\": \"2026-12-15T02:40:44.676474+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T02:41:21.105235+00:00"
+  },
   "news/ai-security/what-boards-must-demand-in-the-age-of-ai-automated-exploitation": {
     "slug": "news/ai-security/what-boards-must-demand-in-the-age-of-ai-automated-exploitation",
     "meta_description": "“You knew, and you could have acted. Why didn’t you?” This is the question you do not want to be asked. And increasingly, it’s the question...",
@@ -20144,6 +20179,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Five Shots in Five Minutes: Analysing One Federal Agent’s Use of Less-Lethal Launcher in Minneapolis\",\n  \"description\": \"This investigation is part of a collaboration between Bellingcat and Evident Media. You can watch Evident’s video here . The fatal shooting of...\",\n  \"datePublished\": \"2026-03-03T00:18:00.785968+00:00\",\n  \"dateModified\": \"2026-03-03T00:18:00.785968+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.bellingcat.com/news/2026/01/16/border-patrol-minneapolis\"\n  },\n  \"url\": \"https://www.bellingcat.com/news/2026/01/16/border-patrol-minneapolis\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-05T01:07:17.074692+00:00"
+  },
+  "news/comp-journalism/andrew-arrest-photographer-on-power-of-single-image": {
+    "slug": "news/comp-journalism/andrew-arrest-photographer-on-power-of-single-image",
+    "meta_description": "Image verified as human made Phil Noble of Reuters collects the Photojournalism prize at the British Journalism Awards 2026 from host Rory Bremner...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Andrew arrest photographer on ‘power’ of single image\",\n  \"description\": \"Image verified as human made Phil Noble of Reuters collects the Photojournalism prize at the British Journalism Awards 2026 from host Rory Bremner...\",\n  \"datePublished\": \"2026-12-15T02:41:12.893987+00:00\",\n  \"dateModified\": \"2026-12-15T02:41:12.893987+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/publishers/photography/andrew-arrest-photographer-on-power-of-single-image\"\n  },\n  \"url\": \"https://pressgazette.co.uk/publishers/photography/andrew-arrest-photographer-on-power-of-single-image\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T02:41:24.529653+00:00"
   },
   "news/comp-journalism/andrew-pierce-bid-farewell-to-daily-mail-with-paul-dacre-dinner": {
     "slug": "news/comp-journalism/andrew-pierce-bid-farewell-to-daily-mail-with-paul-dacre-dinner",
@@ -21552,6 +21594,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:18.548026+00:00"
   },
+  "news/comp-journalism/german-economics-magazine-surplus-launches-english-language-edition": {
+    "slug": "news/comp-journalism/german-economics-magazine-surplus-launches-english-language-edition",
+    "meta_description": "This image shows signs of AI manipulation and/or human editing Surplus print magazine front cover. Picture: Surplus German economics publisher...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"German economics magazine Surplus launches English-language edition\",\n  \"description\": \"This image shows signs of AI manipulation and/or human editing Surplus print magazine front cover. Picture: Surplus German economics publisher...\",\n  \"datePublished\": \"2026-12-15T02:41:13.674390+00:00\",\n  \"dateModified\": \"2026-12-15T02:41:13.674390+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/publishers/digital-journalism/german-economics-magazine-surplus-launches-english-language-edition\"\n  },\n  \"url\": \"https://pressgazette.co.uk/publishers/digital-journalism/german-economics-magazine-surplus-launches-english-language-edition\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T02:41:24.105729+00:00"
+  },
   "news/comp-journalism/getty-shutterstock-merger-could-hit-editorial-images-competition-in-uk-cma-warns": {
     "slug": "news/comp-journalism/getty-shutterstock-merger-could-hit-editorial-images-competition-in-uk-cma-warns",
     "meta_description": "Email sent to Getty Images contributors in January 2025 about news of planned merger with Shutterstock. Picture: Shutterstock/Hadrian The $3.",
@@ -22490,6 +22539,13 @@
     "agent_callout": "",
     "generated_at": "2026-05-14T02:29:55.401373+00:00"
   },
+  "news/comp-journalism/journalist-of-the-year-anna-isaac-warns-we-are-in-a-new-age-of-lawfare": {
+    "slug": "news/comp-journalism/journalist-of-the-year-anna-isaac-warns-we-are-in-a-new-age-of-lawfare",
+    "meta_description": "Image verified as human made Anna Isaac collects the Journalist of the Year prize at the British Journalism Awards 2026. Picture: ASV Photography...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Journalist of the Year Anna Isaac warns ‘we are in a new age of lawfare’\",\n  \"description\": \"Image verified as human made Anna Isaac collects the Journalist of the Year prize at the British Journalism Awards 2026. Picture: ASV Photography...\",\n  \"datePublished\": \"2026-12-15T02:41:12.060423+00:00\",\n  \"dateModified\": \"2026-12-15T02:41:12.060423+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/press-gazette-events/journalist-of-the-year-anna-isaac-warns-we-are-in-a-new-age-of-lawfare\"\n  },\n  \"url\": \"https://pressgazette.co.uk/press-gazette-events/journalist-of-the-year-anna-isaac-warns-we-are-in-a-new-age-of-lawfare\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T02:41:23.278523+00:00"
+  },
   "news/comp-journalism/judge-rules-against-famous-man-but-itn-guardian-injunction-stands-pending-appeal": {
     "slug": "news/comp-journalism/judge-rules-against-famous-man-but-itn-guardian-injunction-stands-pending-appeal",
     "meta_description": "High Court in London. Picture: Getty Images A famous man has lost his bid for a High Court injunction against two media organisations to prevent...",
@@ -23273,6 +23329,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"News diary 13-19 April: Southport Inquiry findings, European football fixtures and UK housing protest\",\n  \"description\": \"Basel, Switzerland – July 27th, 2025: Chloe Kelly (18 England Womens National Team) attacking during the UEFA Womens Euro match of Spain vs...\",\n  \"datePublished\": \"2026-04-10T18:15:55.220781+00:00\",\n  \"dateModified\": \"2026-04-10T18:15:55.220781+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news/news-diary-13-19-april-southport-inquiry-findings-european-football-fixtures-and-uk-housing-protest\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news/news-diary-13-19-april-southport-inquiry-findings-european-football-fixtures-and-uk-housing-protest\"\n}",
     "agent_callout": "",
     "generated_at": "2026-04-10T18:16:07.849077+00:00"
+  },
+  "news/comp-journalism/news-diary-14-20-december-tommy-robinson-harassment-sentencing-burnhams-ten-year-plan-civil-service-strikes": {
+    "slug": "news/comp-journalism/news-diary-14-20-december-tommy-robinson-harassment-sentencing-burnhams-ten-year-plan-civil-service-strikes",
+    "meta_description": "Monday (December 14): Burnham attends his first G20 leaders’ summit, hosted by Donald Trump in Florida; Andrew Mountbatten-Windsor testifies in...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"News diary 14-20 December: Tommy Robinson harassment sentencing, Burnham’s ten-year plan, civil service strikes\",\n  \"description\": \"Monday (December 14): Burnham attends his first G20 leaders’ summit, hosted by Donald Trump in Florida; Andrew Mountbatten-Windsor testifies in...\",\n  \"datePublished\": \"2026-12-15T02:41:14.743627+00:00\",\n  \"dateModified\": \"2026-12-15T02:41:14.743627+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news/news-diary-14-20-december-tommy-robinson-harassment-sentencing-burnhams-ten-year-plan-civil-service-strikes\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news/news-diary-14-20-december-tommy-robinson-harassment-sentencing-burnhams-ten-year-plan-civil-service-strikes\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T02:41:23.720896+00:00"
   },
   "news/comp-journalism/news-diary-14-20-september-lucy-letby-inquiry-report-uk-labour-market-and-inflation-data-primetime-emmys": {
     "slug": "news/comp-journalism/news-diary-14-20-september-lucy-letby-inquiry-report-uk-labour-market-and-inflation-data-primetime-emmys",
