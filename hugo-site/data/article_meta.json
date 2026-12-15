@@ -12060,6 +12060,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-14T22:18:06.040864+00:00"
   },
+  "news/ai-security/isc-stormcast-for-tuesday-december-8th-2026-https-isc-sans-edu-podcastdetail-10208-tue-dec-8th": {
+    "slug": "news/ai-security/isc-stormcast-for-tuesday-december-8th-2026-https-isc-sans-edu-podcastdetail-10208-tue-dec-8th",
+    "meta_description": "ISC Stormcast For Tuesday, December 8th, 2026 &lt;https://isc.sans.edu/podcastdetail/10208&gt;",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)\",\n  \"description\": \"ISC Stormcast For Tuesday, December 8th, 2026 &lt;https://isc.sans.edu/podcastdetail/10208&gt;\",\n  \"datePublished\": \"2026-12-15T23:41:37.966408+00:00\",\n  \"dateModified\": \"2026-12-15T23:41:37.966408+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33586\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33586\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:42:15.567713+00:00"
+  },
   "news/ai-security/isc-stormcast-for-tuesday-december-9th-2025-https-isc-sans-edu-podcastdetail-9730": {
     "slug": "news/ai-security/isc-stormcast-for-tuesday-december-9th-2025-https-isc-sans-edu-podcastdetail-9730",
     "meta_description": "ISC Stormcast For Tuesday, December 9th, 2025",
@@ -12332,6 +12339,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Wednesday, December 17th, 2025 https://isc.sans.edu/podcastdetail/9742, (Wed, Dec 17th)\",\n  \"description\": \"ISC Stormcast For Wednesday, December 17th, 2025\",\n  \"datePublished\": \"2025-12-19T00:03:17.478087+00:00\",\n  \"dateModified\": \"2025-12-19T00:03:17.478087+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/32576\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/32576\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:47.905863+00:00"
+  },
+  "news/ai-security/isc-stormcast-for-wednesday-december-9th-2026-https-isc-sans-edu-podcastdetail-10210-wed-dec-9th": {
+    "slug": "news/ai-security/isc-stormcast-for-wednesday-december-9th-2026-https-isc-sans-edu-podcastdetail-10210-wed-dec-9th",
+    "meta_description": "ISC Stormcast For Wednesday, December 9th, 2026 &lt;https://isc.sans.edu/podcastdetail/10210&gt;",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)\",\n  \"description\": \"ISC Stormcast For Wednesday, December 9th, 2026 &lt;https://isc.sans.edu/podcastdetail/10210&gt;\",\n  \"datePublished\": \"2026-12-15T23:41:34.049763+00:00\",\n  \"dateModified\": \"2026-12-15T23:41:34.049763+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33590\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33590\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:42:14.008485+00:00"
   },
   "news/ai-security/isc-stormcast-for-wednesday-february-11th-2026-https-isc-sans-edu-podcastdetail-9804": {
     "slug": "news/ai-security/isc-stormcast-for-wednesday-february-11th-2026-https-isc-sans-edu-podcastdetail-9804",
@@ -13669,6 +13683,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Microsoft Patch Tuesday, December 2025 Edition\",\n  \"description\": \"Microsoft today pushed updates to fix at least 56 security flaws in its Windows operating systems and supported software.\",\n  \"datePublished\": \"2025-12-12T08:03:56.453780+00:00\",\n  \"dateModified\": \"2025-12-12T08:03:56.453780+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://krebsonsecurity.com/2025/12/microsoft-patch-tuesday-december-2025-edition\"\n  },\n  \"url\": \"https://krebsonsecurity.com/2025/12/microsoft-patch-tuesday-december-2025-edition\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:31.612398+00:00"
+  },
+  "news/ai-security/microsoft-patch-tuesday-december-2026-tue-dec-8th": {
+    "slug": "news/ai-security/microsoft-patch-tuesday-december-2026-tue-dec-8th",
+    "meta_description": "Published : 2026-12-08. Last Updated : 2026-12-08 22:19:54 UTC by Johannes Ullrich (Version: 1) 0 comment(s) Microsoft today published patches for...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)\",\n  \"description\": \"Published : 2026-12-08. Last Updated : 2026-12-08 22:19:54 UTC by Johannes Ullrich (Version: 1) 0 comment(s) Microsoft today published patches for...\",\n  \"datePublished\": \"2026-12-15T23:41:36.933466+00:00\",\n  \"dateModified\": \"2026-12-15T23:41:36.933466+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33588\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33588\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:42:14.469476+00:00"
   },
   "news/ai-security/microsoft-patch-tuesday-february-2026": {
     "slug": "news/ai-security/microsoft-patch-tuesday-february-2026",
@@ -16848,6 +16869,13 @@
     "agent_callout": "",
     "generated_at": "2026-09-10T00:43:51.814430+00:00"
   },
+  "news/ai-security/shoulders-i-have-stood-upon-mon-dec-7th": {
+    "slug": "news/ai-security/shoulders-i-have-stood-upon-mon-dec-7th",
+    "meta_description": "All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Shoulders I Have Stood Upon, (Mon, Dec 7th)\",\n  \"description\": \"All of us have an origin story and some of those are interesting to others. But all of them are important, because they help shape who we are now.\",\n  \"datePublished\": \"2026-12-15T23:41:38.828226+00:00\",\n  \"dateModified\": \"2026-12-15T23:41:38.828226+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33584\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33584\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:42:14.945525+00:00"
+  },
   "news/ai-security/showboat-linux-malware-hits-middle-east-telecom-with-socks5-proxy-backdoor": {
     "slug": "news/ai-security/showboat-linux-malware-hits-middle-east-telecom-with-socks5-proxy-backdoor",
     "meta_description": "Cybersecurity researchers have disclosed details of a new Linux malware dubbed Showboat that has been put to use in a campaign targeting a...",
@@ -17785,6 +17813,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Threat Actors Mass-Scan Salesforce Experience Cloud via Modified AuraInspector Tool\",\n  \"description\": \"Ravie Lakshmanan Mar 10, 2026 Cloud Security / API Security Salesforce has warned of an increase in threat actor activity that's aimed at...\",\n  \"datePublished\": \"2026-03-10T08:15:14.389195+00:00\",\n  \"dateModified\": \"2026-03-10T08:15:14.389195+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/03/threat-actors-mass-scan-salesforce.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/03/threat-actors-mass-scan-salesforce.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T08:15:53.919830+00:00"
+  },
+  "news/ai-security/threat-hunting-with-cloudflare-s-graphql-analytics-api-wed-dec-9th": {
+    "slug": "news/ai-security/threat-hunting-with-cloudflare-s-graphql-analytics-api-wed-dec-9th",
+    "meta_description": "How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)?",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)\",\n  \"description\": \"How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)?\",\n  \"datePublished\": \"2026-12-15T23:41:33.227540+00:00\",\n  \"dateModified\": \"2026-12-15T23:41:33.227540+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33594\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33594\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-15T23:42:13.442354+00:00"
   },
   "news/ai-security/threat-intelligence-alone-won-t-close-the-exploitation-gap": {
     "slug": "news/ai-security/threat-intelligence-alone-won-t-close-the-exploitation-gap",
