@@ -108,30 +108,21 @@ structured_data_graph:
 
 At [my December 2, 2022 hearing](/hawaii-courts/the-nod-visual-allegation/), I saw Judge Wilson Loo signal “no” to a sworn witness. I saw the witness and his lawyer, Bosko Petricevic, looking toward the bench. Loo stopped me from describing the signal on the audio record.
 
-I'd give considerable weight to an independent account from Petricevic, including one that contradicted mine. I could see where he was looking. He'll have to tell us what he saw.
-
-An examiner can listen conscientiously to every second of my hearing and never see Loo's head.
+I could see where Petricevic was looking. I want his account of what he saw.
 
 How does a man whose testimony could settle a dispute acquire an interest in leaving it unsettled?
 
-Suppose a lawyer sees an official he despises do something the lawyer has a duty to report. He lets it pass. The investigator who asks him to describe the first man's conduct is about one question away from asking him to account for his own.
-
 ## The instant the relationship changes
 
-Getting from my seat in the courtroom to that hypothetical takes some doing. A lawyer can look straight at a judge and miss a gesture. He can see it and honestly disagree with me about what it meant.
+Give a judge his choice of witnesses to his own misconduct. On the way into court a lawyer who despises him would be a particularly unfortunate draw. On the way out the judge might prefer him to an old friend.
 
-Subject to [Rule 8.3(c)'s exceptions](/hawaii-courts/reporting-duty-hrpc-8-3b/), a lawyer who actually knows of a judicial conduct violation raising a substantial question about the judge's fitness for office must inform the appropriate authority. Even in open court, confidentiality can matter.[^1]
+Under Hawaiʻi Rule 8.3(b), a lawyer who actually knows of a judicial conduct violation raising a substantial question about the judge's fitness for office must inform the appropriate authority, subject to [Rule 8.3(c)'s exceptions](/hawaii-courts/reporting-duty-hrpc-8-3b/).[^1]
 
-The same view of the bench can lead to quite different professional histories.
+Suppose the lawyer knows exactly what he's seen, the rule requires him to report it and he lets it pass. Now the investigator can finish interviewing his best witness in the morning and open a file on him after lunch. The more convincingly the lawyer establishes that the violation was unmistakable, the more interesting his own silence becomes.
 
-| Add this fact | What changes between judge and lawyer |
-|---|---|
-| The lawyer sees an ambiguous movement. | The lawyer is a potential source of independent description, including a description favorable to the judge. |
-| He knows of a qualifying violation and no reporting exception applies. | The judge's conduct has created an affirmative obligation for the lawyer. |
-| He makes the required report. | His firsthand account may expose the judge while the dated receipt protects the lawyer against an allegation of inaction. |
-| He breaches an applicable duty. | Establishing the original event can now expose the lawyer's response to separate scrutiny. |
+An old friend might stick his neck out for the judge. **This man can protect the judge by looking after his own neck.** The profession has managed to give two enemies a common interest in the limits of an investigation without going to the expense of introducing them socially.
 
-In the last row both men have something to lose if the inquiry goes far enough. They could each arrive at that conclusion in complete ignorance of the other's predicament.
+That's an alignment of interests. What would give either man power over the other?
 
 In my hypothetical, suppose the lawyer made a note of what he saw. The judge doesn't know it exists. Now suppose the judge can testify that counsel acknowledged the incident in chambers. Each has evidence the other might find embarrassing. If each can expose the other's conduct, there's reciprocal leverage. Either man could have his evidence without the other having a blessed thing.
 
@@ -143,21 +134,19 @@ There's a constituency for limited government that rarely gets invited to speak 
 
 ## Who sets the limits of the inquiry?
 
-Who gets to choose the questions?
+I [reported Loo's signal and his interruption immediately after the hearing](/record/#entry-24). In December 2022 Hawaiʻi's Commission on Judicial Conduct had something no appropriation in 2026 can buy it. It could ask the people in that courtroom what they'd seen that week.
 
-The sound can test my account of the interruption. On an audio recording, a judge silently shaking his head and a judge sitting perfectly still can turn in identical performances. **What result would count against me?** A witness with a clear view who gives a credible independent account contradicting mine. I'd like to know who went looking for one.
+The sound can test my account of the interruption. On an audio recording, a judge silently shaking his head and a judge sitting perfectly still can turn in identical performances.
 
-I don't know whether the Commission listened to the recording, interviewed witnesses separately or used other methods. Who decided what would suffice? Produce the [original review record](/record/#commission-decision) for authorized inspection. An unsuccessful effort to get an eyewitness account and a decision never to ask for one can both end in insufficient evidence.
+Who decided whether to send anybody after the eyewitnesses?[^3] Federal law bars a chief judge screening a misconduct complaint from settling a reasonably disputed fact at that stage.[^screen] I'd like to see the question Hawaiʻi's Commission assigned for review. A lawyer could spend all week defending Loo's ruling without ever asking whether he signaled a witness how to answer. Did anybody establish what Petricevic saw, what he understood and what he did about it? If the inquiry disclosed a possible reporting violation, who took it to the authority responsible for attorney discipline?
 
-Was the ruling supportable? Did an official improperly influence the evidence? Did a professional who understood what happened take the required action? Counsel could write a flawless brief answering the first question and leave the other two untouched.
+Peter Bachrach and Morton Baratz ask who can keep a troublesome question off the agenda. Jonathan Fox asks what power to demand an answer or impose a consequence comes with access to information.[^2] A man who can confine an inquiry into a gesture to the contents of a sound recording can afford to let somebody else write the findings.
 
-Peter Bachrach and Morton Baratz ask who can keep a troublesome question off the agenda. Jonathan Fox asks what power to demand an answer or impose a consequence comes with access to information.[^2] Here's a way to leave a question undecided while giving it an entire case file. Accept the complaint. Issue a decision. Choose a method incapable of resolving the central allegation.
-
-NASA's guidance for independent software assessment distinguishes technical, managerial and financial independence. The managerial test includes who chooses what to examine, how to examine it and which problems to pursue.[^3] Give a scrupulously impartial examiner a pair of headphones and forbid him to interview anybody. You've secured the independence of the examiner. Whoever wrote his instructions still owns the inquiry.
+In Bulgaria an investigation into a prosecutor's murder ran up against the authority of the very office whose chief came under suspicion. In Amsterdam the independent department got involved fifteen and a half hours after a fatal police shooting. By then the officers' own force had gone door to door looking for witnesses.[^reach] Whoever gets the first interview can exercise considerable authority over the evidence available to his successor.
 
 In my hypothetical, the official has an interest in keeping the discussion on the merits. A compromised witness has a slightly different interest. He can live with a finding that the official made an error, even a serious one, provided the report stops short of establishing how obvious it was to anybody in the room. The official wants vindication. The witness can settle for ambiguity.
 
-That difference gives each something to offer the other. An account that treats an intervention as ordinary management can protect the official. An account that treats the intervention as too fleeting for anyone else to interpret can protect the witness. Both accounts might be sincere. Both might even be true. Before I called either account a favor, I'd want to know what the man said or left out on the other fellow's behalf that he'd have handled differently for a stranger.
+That difference gives each something to offer the other. An account that treats an intervention as ordinary management can protect the official. An account that treats the intervention as too fleeting for anyone else to interpret can protect the witness. Compare the first separate descriptions with the timing of the sworn answer and the interruption. Did either man supply a detail the other later adopted? Did either omit something he'd have insisted on getting into the record if a stranger had done it? That's where I'd look for the favor.
 
 A prospective change in procedure can attract unanimous support. A training session can be approved by acclamation. A retrospective finding that the old practice was unmistakably improper on a particular afternoon might have considerable difficulty getting a second.
 
@@ -186,19 +175,21 @@ Suppose the examiner already has a dated account from one witness. The other kno
 
 This is why the order of interviews is a political question. If the first institutional act is to invite a joint response, the person with the greater authority gets a chance to define the vocabulary of the event. The junior participant then pays an additional price for an independent account. He must contradict a position his office has already adopted. If the first act is to preserve separate accounts, the office has to answer for the differences between them.
 
-For my hearing I want the examiner to [ask Petricevic](/record/#questions-petricevic) and the other witnesses separately where they sat, what they could see and what happened while the answer was pending. Get each account in the witness's own words before supplying mine. Preserve the first notes, date any exposure to other accounts and compare them with the audio, the request to seal and any lawfully available reporting records. In [an experiment with pairs of witnesses](https://onlinelibrary.wiley.com/doi/10.1002/acp.885), some later recalled details picked up in discussion as if they'd seen them. A date can rule out a particular conversation as the source. It can't certify a memory.
+Suppose two lawyers separately describe the same movement of the judge's head. Over lunch one tells the other whom he thought the judge was signaling. A month later both remember the intended recipient quite distinctly. How many people worked out who was supposed to take the hint?[^memory]
 
-A dated intake receipt can settle whether a communication arrived. An authorized examiner still has to check what it covered and where it went. A timely report satisfying the rule would defeat a charge of nonreporting even if the authority ultimately rejected my complaint. A late interview may tell us how long the investigator took to ask.
+Give me [each man's account](/record/#questions-petricevic) in his own words before lunch and I'd have some hope of sorting out what each contributed over coffee. A witness who corrected his companion on the seating arrangement might have borrowed his entire explanation of the gesture.
+
+If a reporting duty arose, the authorized examiner should check the date, recipient and substance of any confidential report against the receiving office's own records. Who at that office can verify when it first heard about my hearing?
 
 ## Silence gets more expensive to break
 
 In Louisiana, Michael Riehlmann learned from a friend that the friend had suppressed exculpatory blood evidence as a prosecutor. He urged his friend to correct the wrong. Years passed before the information came out. The Louisiana Supreme Court disciplined Riehlmann for his own reporting failure.[^5] Different rule, different evidence, and a confession rather than a disputed visual event. What matters here is the second professional history that began the moment one man told another.
 
-At the outset a witness can describe an event. Later he may have to describe the event **and account for the interval**. The longer he waits, the more consequential that second interview can become. A person might initially delay because he's unsure. If he later becomes certain, he must be able to explain when and why. A contemporaneous note protecting the honest doubter is also exactly the document an investigator would want from somebody claiming years later that he doubted.
+At the outset a witness can describe an event. Later he may have to describe the event **and account for the interval**. If he dates his certainty to Tuesday, what did he write on Monday? What did he learn overnight? When did he first tell anyone he was in doubt? Put those dates alongside the investigator's first call.
 
-Elizabeth Morrison and Frances Milliken describe organizational climates in which speaking up comes to seem dangerous or futile.[^6] A courthouse adds a complication. Its participants work for different employers. Nobody has to control them all. If reports are confidential, a lawyer who takes a professional risk and reports promptly may be publicly indistinguishable from one who does nothing. The conscientious lawyer supplies no visible counterexample to the next young lawyer who thinks nobody ever reports a judge.
+Elizabeth Morrison and Frances Milliken describe organizational climates in which speaking up comes to seem dangerous or futile.[^6] A courthouse adds a complication. Its participants work for different employers. Nobody has to control them all. If reports are confidential, a lawyer who takes a professional risk and reports promptly may be publicly indistinguishable from one who does nothing. How's a young lawyer supposed to learn what happens to the last man in his office who reported a judge?
 
-Confidentiality can protect the person who speaks while depriving his colleagues of evidence that speaking is possible. That's a genuine political cost even in an office that handles every report honorably.
+Confidentiality can protect the person who speaks while depriving his colleagues of evidence that speaking is possible.
 
 ## A résumé is a very poor telephone bill
 
@@ -206,13 +197,9 @@ If the public can't see a report, it's tempting to look for something it can see
 
 A good way to manufacture a political machine on paper is to collect twenty years of professional affiliations, draw all the names on one sheet and leave the dates off. The news can travel backward in time.[^7]
 
-In [the 2015–2017 and 2020–2022 records](/hawaii-courts/information-trail-2015-2022/), the useful comparison is between the dates on which people could have acquired information and the dates on which they could have used it. A state filing identifies Vincent Kanemoto as a deputy attorney general. Bosko Petricevic's résumé puts him in the AG's Employment Law Division during my prosecution, then in other employment including Army civilian labor-law work in 2020 and private practice before the 2022 hearing.[^8]
+Vincent Kanemoto was a deputy attorney general. Bosko Petricevic worked in the AG's Employment Law Division during my prosecution and had moved into private practice by the 2022 hearing.[^8] Pick a detail from [the earlier case](/hawaii-courts/information-trail-2015-2022/). When could Petricevic first have learned it, and which decision was still his to make?
 
-<span id="the-value-of-a-person-you-havent-called-in-years"></span>Employment law gives me little reason to assume routine access to a criminal file. Leaving an office can cost a man access to the files and make him considerably more useful to an old colleague. He's learned something at the new job. People who've lost touch can get remarkably good advice from one another.[^9] An old friend can also return your call and turn you down.
-
-Even if I could establish contact, I'd still want evidence that information passed, that the recipient credited it and that it changed a decision.
-
-My own papers belong in that chronology. A detail in a filing served on counsel needs no confidential messenger. For each detail I want the earliest document containing it, proof of who received it and when, and the first decision it could have affected. I told neither defense lawyer about [Kevin's threat to destroy my career](/record/#entry-3). Neither knew about it. That rules out both lawyers as sources of that information at the time. My later publication supplies no earlier route.
+<span id="the-value-of-a-person-you-havent-called-in-years"></span>An old colleague can return a call years after he's lost access to the files.[^9] I'd want to know what passed between the two men if they spoke, whether the recipient credited it and what he did with it. Check my own filings first. I can save somebody the trouble of tracing [Kevin's threat](/record/#entry-3) through my defense lawyers during the prosecution. I told neither of them.
 
 A man who'd never met anyone in that courtroom could inherit an opinion about my hearing tomorrow morning. All he'd have to do is open the file.
 
@@ -222,19 +209,21 @@ Of all the things a courthouse might remember about my hearing, the easiest to p
 
 An office can remember through its people, its routines and the way it assigns work.[^10] Suppose an intake worker describes a caller as difficult after interrupting him repeatedly to get through a form. The supervisor sees the description without the form and assigns a specialist in difficult callers. A year later the assignment itself looks like corroboration.
 
-I'd count how many people made an observation before I counted how many agreed. Six references to one intake note can look remarkably like six witnesses once somebody removes the name of the source.
+I'd count how many people made an observation before I counted how many agreed. Six references to one intake note can look remarkably like six witnesses once somebody removes the name of the source.[^repeat]
+
+Suppose the next supervisor knows perfectly well where the description came from. He figures the specialist must have had good grounds for keeping the assignment. The specialist figured the supervisor who sent it down must have had good grounds for making it. I'd enjoy getting those two estimates of one another's diligence on the same sheet of paper.
 
 ## How an old decision acquires new defenders {#how-the-coalition-survives-a-change-of-personnel}
 
 [The Commission on Judicial Conduct's March 13, 2025 letter](/record/#entry-24) says it closed my complaint on March 22, 2023 for insufficient evidence. Loo gave [July 20, 2024 as the end of his per diem term](/hawaii-courts/review-gap-police-judicial-oversight/). The Commission [declined renewed review](/record/#commission-renewed-review) because he'd been gone more than 90 days. I reported him while he was still on the bench.
 
-The letter reports the first decision. It doesn't certify the quality of the investigation, tell me when notice first went out or identify everyone who took part. I want the Commission's intake and assignment records, interview requests, record of the vote and notices. Who decided the evidence was insufficient, and what evidence did they try to get?
+Which of the [investigative assignments and interview requests](/record/#commission-decision) had the signer examined, and what did the letter actually vouch for? There's a world of difference between signing for the accuracy of a date and signing for the adequacy of an investigation. The first takes a calendar. The second can make you a party to the next dispute.
 
 The Commission could establish when its authority ended to the satisfaction of every lawyer in Hawaiʻi and still owe me an account of what it did while it had that authority. **The date a judge left office is remarkably poor evidence of what he did in it.**
 
 Barry Staw experimentally varied personal responsibility and decision outcomes in a resource-allocation exercise. Responsibility for an earlier choice could increase commitment after adverse feedback. Joel Brockner's review cautions against treating self-justification as a complete account of escalation. Chris Argyris documented how practices intended to help an organization could reinforce its defensive routines.[^11]
 
-A successor has an opportunity to acquire a stake in a decision he never made. All he has to do is invest his own credibility in an assurance about the work. Of course, a change of administration can just as easily open the file.
+A successor has an opportunity to acquire a stake in a decision he never made. All he has to do is invest his own credibility in an assurance about the work.
 
 The cheapest time to acknowledge an inherited failure is often the first week in office.
 
@@ -244,9 +233,7 @@ Every renewal of an official assurance presents a choice about how much of the p
 
 If loyalty to a friend explains resistance, changing personnel should make a difference only where it breaks the tie that mattered. The new director may be an old friend too. He can also become a defender of people he's never met by signing his name to an assurance about their work. When did he sign it, and when did he first get the material he'd have needed to check it?
 
-To test the extension, compare successors who inherited similar adverse findings and similar legal authority. Separate those who merely transmitted the disposition from those who personally attested to the work. When new evidence arrives, compare willingness to commission fresh interviews. Record whether endorsers already had stronger evidence when they signed. Otherwise superior original investigations could explain both the willingness to endorse and the reluctance to reopen.
-
-The effect can reverse. A successor who publicly promises to find and correct inherited mistakes has invested his credibility in discovery. The same wish to justify his earlier statement can make him a formidable adversary of the people who supplied the file.
+To test the extension, compare successors who inherited similar adverse findings and similar legal authority. Separate those who merely transmitted the disposition from those who personally attested to the work. When new evidence arrives, compare willingness to commission fresh interviews. Match the files for the strength of the evidence available on the day each successor signed.
 
 There's a cheap way to be extraordinarily helpful to a colleague. Accept his first explanation. Reserve your painstaking follow-up questions for the stranger.
 
@@ -258,7 +245,7 @@ They could agree on where they want the inquiry to end without ever agreeing to 
 
 Jeffrey Fletcher and Michael Doebeli ask what helping behavior a cooperator actually encounters. Daniel Cooney and colleagues show why the effect of cooperation within a group also depends on what happens among groups.[^13] Borrow those questions for a courthouse. If officials who extend professional courtesies repeatedly receive them, while the expense of verifying disputed facts falls to occasional litigants, the arrangement can reward cooperation handsomely. A budget showing fewer hours spent on disputes will record a saving. It won't record the hours worked by the person sent home to prove his account.
 
-For my hearing, compare the work required to get an official explanation accepted with the work required to get my objection investigated. Did an examiner ask each person for an independent description before accepting anybody's interpretation? An office that routinely helps colleagues preserve evidence *against its own first impression* can turn exactly the same professional solidarity to public advantage. An independent observation makes that kind of help much cheaper.
+I'd like the Commission to account for the days between my complaint and its first attempt, if any, to reach somebody with a view of the bench. Then put the hours it can document beside the hours I've spent trying to get a second account. Who had the cheaper opportunity in December 2022?
 
 ## The political value of a second observation
 
@@ -266,9 +253,7 @@ In *Grube v. Trader*, the Hawaiʻi Supreme Court required procedural safeguards 
 
 Hawaiʻi's professional preamble makes regulation in the public interest part of the bargain for professional autonomy. The judicial code requires impartiality, specifies when judges must act on information about another judge's misconduct and requires candid, honest cooperation with disciplinary agencies.[^15] What can the inquiry establish if a crucial witness has a duty to cooperate and a personal interest in the answer?
 
-The first benefit of a second observation may go to the man I'm questioning. His dated account could show that he saw something quite different, or that he recognized the problem and acted on it. Either answer could cost me an argument. I'd rather lose it to a witness who was there than spend another year corresponding with people who weren't.
-
-That's what the public buys by getting separate accounts while the witnesses can still give them. Nobody has to volunteer to be the sole author of a colleague's downfall. Nobody gets the exclusive franchise on clearing him, either.
+A bar that can spot a conflict of interest across a crowded courtroom ought to appreciate the economy of getting a second account. It spares one man the burden of being the sole author of a colleague's downfall. **It also deprives him of the exclusive franchise on clearing the fellow.**
 
 Who at the Commission tried to get that second account while Loo was still on the bench? [Show me the work.](/record/#commission-decision)
 
@@ -291,3 +276,7 @@ Who at the Commission tried to get that second account while Loo was still on th
 [^13]: Jeffrey A. Fletcher and Michael Doebeli, [“A Simple and General Explanation for the Evolution of Altruism”](https://doi.org/10.1098/rspb.2008.0829) (2009), and Daniel B. Cooney, Simon A. Levin, Yoichiro Mori and Joshua B. Plotkin, [“Evolutionary Dynamics Within and Among Competing Groups”](https://doi.org/10.1073/pnas.2216186120) (2023). The application to who pays for verification is mine.
 [^14]: [Grube v. Trader](https://law.justia.com/cases/hawaii/supreme-court/2018/scpw-17-0000927.html) (2018).
 [^15]: [Hawaiʻi Rules of Professional Conduct](https://www.courts.state.hi.us/wp-content/uploads/2024/09/hrpcond_ada.htm), Preamble ¶¶6, 11–12, states the public purpose. [Hawaiʻi Revised Code of Judicial Conduct](https://www.courts.state.hi.us/wp-content/uploads/2025/07/rcjc_ada.htm), Rules 2.2, 2.15(a), (c) and 2.16(a), imposes duties on judges. Compare the [adopted code](https://www.courts.state.hi.us/docs/court_rules/pdf/2008/2008_rcjcam2_ada.pdf). Knowledge of another judge’s violation raising a substantial question about honesty, trustworthiness or fitness requires notice to the appropriate authority. Credible information indicating a substantial likelihood of another judge’s violation requires appropriate action. Neither provision determines what an attorney knew.
+[^memory]: Marcia K. Johnson, Shahin Hashtroudi and D. Stephen Lindsay, [Source Monitoring](https://pubmed.ncbi.nlm.nih.gov/8346328/) (1993), on attributing a memory to its source. Compare the [co-witness experiment](https://onlinelibrary.wiley.com/doi/10.1002/acp.885) with Annelies Vredeveldt and colleagues, [When Discussion Between Eyewitnesses Helps Memory](https://doi.org/10.1111/lcrp.12097) (2017), methods and results. After individual recall, collaborating pairs made fewer errors overall while recalling as much correct information. The lunch is imaginary.
+[^repeat]: Benjamin Enke and Florian Zimmermann, [Correlation Neglect in Belief Formation](https://doi.org/10.1093/restud/rdx081) (2019), experimental evidence of double counting when reports share information. The supervisors illustrate a further inference about work presumed to have been done.
+[^screen]: [28 U.S.C. § 352(a)](https://www.law.cornell.edu/uscode/text/28/352) and [§ 353(a), (c)](https://www.law.cornell.edu/uscode/text/28/353). A special committee investigates and reports if the complaint survives dismissal or conclusion under § 352(b). For Hawaiʻi’s procedure and the original records see [The Zero Commission](/hawaii-courts/zero-commission-judicial-conduct/) and [the assignment and vote](/record/#commission-decision).
+[^reach]: European Court of Human Rights, [Kolevi v. Bulgaria](https://hudoc.echr.coe.int/?i=001-95607) (2009), ¶¶191–215, and [Ramsahai and Others v. the Netherlands](https://hudoc.echr.coe.int/?i=001-80563) (Grand Chamber, 2007), ¶¶333–341. Both concerned investigations of deaths under Article 2 of the European Convention. I borrow the questions about control of scope and early evidence collection.

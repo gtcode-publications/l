@@ -125,7 +125,7 @@ The jury hung. The state didn't retry me. I later obtained an expungement. Anybo
 
 What interests me is the change in the price of my consent. In the first transaction the fellow has to offer me something worth more to me than my home. In the second he could get the benefit of an offer somebody else was in a position to make. How much of the government would he have to influence to get that far?
 
-I don't know of a private patron who arranged the proposal. I'll give an imaginary one a very small budget and see where he runs out of money.
+I'll give an imaginary patron a very small budget and see where he runs out of money.
 
 First consider who could afford to ask. In [the overlapping residential, surfing and entertainment circles I knew in Haleʻiwa](/hawaii-courts/your-lawyer-has-other-customers/), I had professional acquaintances. What I needed was somebody willing to spend his standing on a complaint. A person who can return a favor for the next twenty years has something to offer a sponsor that an outsider may need twenty years to acquire.
 
@@ -157,13 +157,15 @@ A private interest can get considerable value out of changing **whose time becom
 
 I'll give the hypothetical patron one, two or three favors. A favor is a discrete use of a relationship to obtain case-specific preferential treatment that changes a decision from the one ordinary handling would have produced. It can occur inside a lawful range of discretion. Friendship, access, a returned call, an honest mistake and a result somebody happens to like each fall short.
 
-The judge and lawyer I imagined in [Part II](/hawaii-courts/the-favors-nobody-has-to-ask-for/) could each protect himself and save the other a great deal of trouble. I'd charge the patron nothing for that. A chronically understaffed office can do him just as much good. So can two excellent lawyers doing exactly what they'd do for anybody.
+The judge and lawyer I imagined in [Part II](/hawaii-courts/the-favors-nobody-has-to-ask-for/) could each protect himself and save the other a great deal of trouble. I'd charge the patron nothing for that. A chronically understaffed office can do him just as much good. So can two lawyers doing exactly what they'd do for anybody.
 
 One introduction followed by three officials independently granting special treatment costs three favors. One preferential decision followed by fifty people faithfully carrying out its ordinary consequences costs one. A request refused may cost the caller standing. It buys no intervention. I'll spend the three favors in one possible order. The patron has every incentive to find a cheaper way.
 
-That definition keeps us from hiding an entire government inside the word *favor*. If a theory needs a fresh accommodation every time the file changes hands, it runs out of money on the fourth occasion.
+If a theory needs a fresh accommodation every time the file changes hands, it runs out of money on the fourth occasion.
 
-Dennis Thompson's work on institutional corruption explains how a practice useful to an institution can also undermine its purpose without requiring corrupt motives throughout.[^4] Once a preference enters, how much work will people do for it **in the conscientious discharge of duties they already have**?
+A man who calls in an old obligation and a man who puts himself under a new one can each get the same afternoon's work out of an investigator. Come Monday morning one of them has a creditor. Dean Karlan and his colleagues worked out how much borrowing a man's relationships could secure.[^collateral] I'd like to see our patron's books the week his creditor needs a favor the patron can't safely supply. Meanwhile the taxpayer has paid for the afternoon and the defendant still needs an investigator.
+
+Dennis Thompson's work on institutional corruption explains how a practice useful to an institution can also undermine its purpose without requiring corrupt motives throughout.[^4] Once the patron gets his preference into the file, how much of the remaining work can he leave to people already on the public payroll?
 
 ## One favor buys a starting position
 
@@ -171,15 +173,15 @@ My imaginary patron comes along after a prosecution has begun. He had nothing to
 
 An investigator has one afternoon and two sets of witnesses. In the ordinary course he'd spend it checking a report of intimidation he has in hand. As a favor he spends it strengthening the adverse account of the defendant instead. That's one decision about where to send him. If somebody else has to bury his report afterward, send me a second bill.
 
-Why buy that instead of a verdict? Because investigations produce the raw material from which conscientious people form their own opinions. The account that gets interviews, dates and signed statements acquires qualities a careful professional has good reason to value. The account left to the defendant reaches the next desk looking like the unsupported word of somebody with an obvious interest in discrediting the prosecution.
+Why buy that instead of a verdict? By five o'clock one account has dates, interviews and signed statements behind it. The account left to the defendant reaches the next desk looking like the unsupported word of somebody with an obvious interest in discrediting the prosecution.
 
-A diligent second reader who can only weigh what's in the file may increase the advantage by insisting on corroboration. Give him the time and the money to get it himself and the thin spot in the file may tell him exactly where to start.
+Now let the next man insist on corroboration. Our patron picked a remarkably good afternoon to have a say in who got interviewed.
 
-In my case I reported the [Hartmann death threat](/hawaii-courts/the-threat-report/) to both defense lawyers. I want their notes and correspondence checked against prosecution intake records. Did the report reach anyone with power to allocate investigative time while the evidence was fresh? If it never got there, that office couldn't have given it short shrift. If it did, who set its priority, on what grounds, and how did that compare with similar reports?
+Both defense lawyers heard my [Hartmann report](/hawaii-courts/the-threat-report/) directly from me. Match counsel's correspondence against prosecution intake records. How far can we trace the report, and who had it last? If it reached the prosecution while the leads were fresh, who controlled the investigator's time? Compare the hours that office gave my report with the hours it spent building the case against me and with what it gave comparable threats.
 
-The [Aiea warning](/record/#entry-1) has its own chronology. [Kevin's threat to destroy my career](/record/#entry-3) affected my willingness to speak. I told neither lawyer about it. Neither knew. What weighed on me in the witness chair and what an investigator had on his desk are two different inventories.
+The [Aiea warning](/record/#entry-1) belongs on its own timetable. Neither lawyer knew about [Kevin's career threat](/record/#entry-3). What weighed on me in the witness chair and what an investigator had on his desk are two different inventories.
 
-[Part I](/hawaii-courts/your-lawyer-has-other-customers/) identifies a possible amplifier. A second lawyer who trusts the evidentiary quality of an inherited file can reproduce the first allocation of effort without sharing its motive. An investigator who starts from the original witnesses and communications can break the chain. The strongest evidence against amplification would be a genuinely independent investigation reaching the same assessment while the leads were fresh.
+Now give [a replacement lawyer](/hawaii-courts/your-lawyer-has-other-customers/) one afternoon too. If he follows the best documented leads, how much of his time has the first investigator already allocated for him?
 
 That afternoon's work might buy an enormous head start. It leaves one rather important detail unattended. Why should a prosecutor who has a stronger case care where the defendant lives?
 
@@ -191,11 +193,19 @@ The first favor bought pressure. Who gets to specify the terms of relief?
 
 For the second favor the prosecutor puts a geographical term he'd otherwise have passed over into an offer he has authority to make. The state can offer relief from a risk the private beneficiary has no lawful power to impose or remove. The beneficiary has bought a place for his preference at the bargaining table. He's still a long way from buying a ticket for his neighbor.
 
-The elegance of this arrangement, from the beneficiary's point of view, is that the defendant can receive a genuinely valuable concession. His lawyer can be entirely right about its value. The more frightening the alternative, the more attractive the concession becomes. A transaction that serves a private interest could go into the annual report as an exercise of mercy toward the man who paid for it.
+The elegance of this arrangement, from the beneficiary's point of view, is that the defendant can receive a genuinely valuable concession. The more frightening the alternative, the more attractive the concession becomes. A transaction that serves a private interest could go into the annual report as an exercise of mercy toward the man who paid for it.
 
-[The departure proposal Stanley relayed to me](/record/#entry-10) makes this test unusually concrete. I want the prosecutor who originated or approved it identified, along with the earliest notes of the proposal and the ordinary terms offered in comparable cases. Did the office routinely consider relocation? Did the idea come from a defense inquiry? Did a documented safety concern explain it? What would the state have conceded, and what would have happened if I came back? The relevant difference is the value the office was prepared to surrender **for geography**, holding the rest of the disposition constant.
+I never got written terms or the name of [the prosecutor Stanley was referring to](/record/#entry-10). I'd start with the earliest communication to Stanley. Who proposed departure? Who in the prosecutor's office, if anybody, approved it? Suppose I'd taken the next flight out and come home the following Monday. What would the state have been entitled to do about it?
 
-If departure was routine under the circumstances, there's no favor to count for putting it on the table. If the prosecution already had enough bargaining power, the patron could have saved his first favor and spent his only one on the terms of the offer.
+I'd like the office to price the same case twice. Same defendant, same evidence. In one version I go home after court. In the other I go to the airport. What would the state give up to get me on the plane?
+
+Ordinarily the fellow who wants me gone has to come up with enough money to change my mind. In the hypothetical the prosecutor makes up the difference in concessions on a criminal case. I'd like to see the entry in the public accounts. **What did the taxpayers of Hawaiʻi buy with those concessions, and to whose address was it delivered?**
+
+In *Lee v. United States* the Supreme Court took seriously the prospect that a man with a miserable chance at trial would risk more prison time for a chance to stay in the country. His lawyer had misadvised him about deportation.[^lee] The state could have priced a concession to me in months of jail time. I'd have had to price mine in years away from home, with no idea how many years to put down.
+
+I'd like the prosecutor's office to pull its offers in comparable cases from the same period. How often did the state ask a Hawaiʻi resident to leave? Who approved those terms, and what public purpose did the office give for sending the defendant away? Charge my imaginary patron for the clause only if his intervention changed what the office would otherwise have offered.
+
+If the prosecution already had enough bargaining power, the patron could have saved his first favor and spent his only one on the terms of the offer.
 
 [The petty-misdemeanor proposal during deliberations](/hawaii-courts/the-defense-table-went-quiet/) came later. I have no basis for attaching a travel condition to it. I refused it. I stayed in Hawaiʻi.
 
@@ -207,13 +217,11 @@ The third purchase in this model is a preferential restriction on what the exami
 
 Would she have found anything in time? If her ordinary instructions already confined her to the final paperwork, the patron can save his third favor. If a second examiner can still stop the deal on independent evidence, he may have wasted it. And a man who refuses the offer can spoil the whole investment.
 
-Two separate events in 2022 show why I'd want to know who chose the limits of a review.
+I can think of two occasions in 2022 when I'd have liked to write the examiner's instructions myself. I gave HPD the name of the man who [attacked me on PaaLaa Road on September 12](/hawaii-courts/the-report-numbers/#september-12-paalaa). The “MISC PUB” entry I saw, 22-353421, omitted both the name and the attack. Who at HPD chose that classification, whose approval did he need and what did it save the next examiner the trouble of looking at? How much would a patron pay to keep the examiner away from the original call if the examiner ordinarily stopped at the entry?
 
-I identified the man to HPD when I reported the [September 12 attack on PaaLaa Road](/hawaii-courts/the-report-numbers/#september-12-paalaa). The entry I saw, 22-353421, was marked “MISC PUB.” It omitted his name and the attack. Who selected that classification, and why? I want the original 911 call, dispatch history and revisions compared with the entry. Ordinary limits on what a reviewer retrieves could do all the work a private interest might want. To count a favor we'd need evidence of a relationship changing the scope of retrieval.
+At my December 2 hearing I saw Judge Wilson Loo signal “no” to a sworn witness. The [Commission on Judicial Conduct](/hawaii-courts/zero-commission-judicial-conduct/) reported closing my complaint for insufficient evidence. Give an examiner nothing but the audio and our imaginary patron could cheerfully vote him overtime.
 
-At the December 2 hearing I saw Judge Wilson Loo signal “no” to a sworn witness. The [Commission on Judicial Conduct](/hawaii-courts/zero-commission-judicial-conduct/) says it closed my complaint in March 2023 for insufficient evidence. Its March 2025 explanation for declining renewed review after Loo left office can't tell me which witnesses it interviewed while he was serving. The valuable intervention, if one were needed, would be the one that changed what an examiner could establish while a remedy was available.
-
-These later files test the economics of a third intervention. They do not come free with the first two. To include the 2022 proceeding in a single account of private influence beginning in the prosecution, show a continuing interest, a time-ordered route to the later decision and an effect on it. [Part II](/hawaii-courts/the-favors-nobody-has-to-ask-for/) explains how a new interest in avoiding review could also arise entirely within the later proceeding. In that event the original patron gets no credit for it. If the police and the Commission each require separate preferential action after the two earlier purchases, the proposed explanation has exceeded its budget.
+To put either file on his bill, show that his interest survived the prosecution, trace his influence to the later decision and establish what he changed. [Part II](/hawaii-courts/the-favors-nobody-has-to-ask-for/) explains how the hearing itself could give somebody an interest in limiting review. Suppose instead our patron had to intervene separately at HPD and at the Commission. If he's already spent two favors on the prosecution, I'd like to know where he got the fourth.
 
 ## The price of the next favor
 
@@ -245,7 +253,9 @@ A genuinely independent safeguard can therefore do its best work without reversi
 
 Wouter Veenendaal and Jack Corbett found that personal accessibility in small political systems can reduce the need for intermediaries and also give clients greater leverage over patrons.[^6] The second effect deserves equal billing in Hawaiʻi. The person asked to take a risk may know precisely how valuable his cooperation is. He can refuse, demand protection or go elsewhere with the information. Smallness can make the patron easier to reach and easier to expose.
 
-Six signatures resting on one untested representation may be very cheap to obtain. Two offices that can independently reconstruct the event may be ruinously expensive.
+Give six offices independent budgets, separate counsel and six different officials empowered to say no. Let the first office decide which witnesses go into the file and oblige the other five to decide on the record. Suppose the first favor leaves every reviewer with the same compelling, one-sided case. The taxpayer pays for six offices. **The patron gets five endorsements thrown in.**
+
+Ask each of the five what he checked. A lawyer who catches an error in the first office's reasoning earns his pay. Give him the authority and the money to call the witness left out of the file and our patron may have to spend another favor.
 
 In *Williams v. Pennsylvania*, the U.S. Supreme Court held that a judge's significant personal involvement as prosecutor in a critical decision in the same case created an unconstitutional risk of bias when he later participated in review. His vote didn't have to be decisive.[^7] The person who frames the question can influence every vote that follows. Who can afford to frame it a second time?
 
@@ -261,9 +271,9 @@ The disturbing feature of the model is the order of events. **The leader can ear
 
 A Honolulu law practice is a long way from a Neolithic settlement. What interests me is what happens to the unused alternative. Suppose a trusted office can answer a question in an afternoon that would take an independent investigator a week. Paying for the week looks foolish. Stop buying those weeks for ten years. Who still has a business supplying them? What will it cost to put a team back together on the afternoon the trusted office becomes the subject of the complaint?
 
-Everybody who declined to pay for duplicate work could have been right about his own case. Together they may have priced independent verification out of the next one. Or the savings might support a first-rate investigator available to every small firm on the island. I'd look at who can hire him when the complaint is against the office that sends him most of his work.
+Suppose the last investigator left can make a living only by taking work from the office I want investigated. How much of his annual business can I replace with my one complaint?
 
-When I changed lawyers, how much independent investigative capacity was available to me? Which investigators would take an assignment that might put them at odds with a public agency? What did they charge, how soon could they start and could they get the original material independently?
+The [Oʻahu licenses](/hawaii-courts/your-lawyer-has-other-customers/#the-lawyer-who-can-afford-to-stay) give us a place to start measuring the loss. Follow the cases a firm used to send outside. When it takes the work in house, find out what happens to the investigator's other customers. How many of them together could keep him in business?
 
 Athena Aktipis compares cooperation across systems in which partners can move on and systems in which commitment makes separation increasingly difficult. As alternatives disappear, other ways of controlling exploitation have to do more work.[^10] In my case the word *exit* needs a street address. Was there an alternative to dependence on the same professional circle that I could exercise while living in my own home?
 
@@ -279,7 +289,7 @@ People defer to expertise. They also defer to men who make disagreement expensiv
 
 Suppose a supervisor gets promoted for keeping complaints down. I'd interview the people who quit and check the work against independent findings. Did he correct mistakes or make it expensive to mention them? Before his promotion he could discourage a caller. How many offices now take his word for what the caller said?
 
-Then I'd ask for the next promotion form. If he put low complaint counts on it, he can get his way in offices he's never visited. A hiring partner can just as easily put a premium on finding errors and give an independent investigator a living again.
+Then I'd ask for the next promotion form. If he put low complaint counts on it, he can get his way in offices he's never visited.
 
 ## Justice Preferred™
 
@@ -308,6 +318,10 @@ Who can reconstruct my call to HPD without relying on the abbreviated entry? An 
 NASA distinguishes verification, checking work against its requirements, from validation, testing whether the result serves its intended use.[^15] Apply both tests to a referral. A rule requiring prompt delivery of a complaint protects the citizen. A dated receipt can prove delivery. Now suppose every office has a receipt for sending the complaint somewhere else.
 
 **Which receipt do I show the man who threatened me?**
+
+Andrew Malkinson had an independent Criminal Cases Review Commission available to him in England. Chris Henley KC found that the Commission failed to get the police file in 2009 and again in 2018. The Commission had arranged for the police file to be preserved on the first application. Somebody at the other end of that arrangement could have done his job to perfection and kept the file available for an investigator who never sent for it. The charity APPEAL got the crucial initial tests done without the Commission's help. The Commission oversaw further testing and referred the case in 2023. The Court of Appeal quashed the convictions.[^henley]
+
+Suppose a public accountant had gone through APPEAL's books looking for services the British taxpayer was already financing elsewhere. What a splendid opportunity for economy he'd have found.[^overlap]
 
 Here's what I mean by a *cellular* alternative. Give a unit enough authority to perform a specified public function and limit its power to disable a second unit's means of checking the result.
 
@@ -345,7 +359,17 @@ Cutting the number of favors in half needn't cut the price in half. The one pers
 
 An investigator who can get to the witnesses while they still remember can spoil the return on spending early. A prosecutor with independent authority to strike the departure condition before the defendant has to choose can spoil the return on waiting. I'd want both. A man who can check the file but can't stop the deal may deliver an excellent report to the defendant's forwarding address. Even a favor spent restricting one review buys little if another examiner can still get the evidence and act on it.
 
-There's still the matter of the bill. A safeguard that takes his last dollar or requires him to leave Hawaiʻi may cost the patron nothing at all.
+Hawaiʻi's Office of the Public Defender reported &#36;10,970,596 in personal services statewide for fiscal 2024. The following June its Oʻahu chart listed a supervising investigator and three investigator positions. The budget tables tell the Legislature how the lawyers' caseloads compare with national standards for felonies and appeals and what share of the planned training the staff completed. I'd have the Public Defender bring the legislators one more table. Group the requests for witness interviews by how many days it took to make the first attempt. Give the requests nobody acted on a row of their own. For each week's delay, how often did the investigator still find the witness?[^budget]
+
+In March 2025 the Third Circuit's chief court administrator, Robert D.S. Kim, told the Legislature that Kona District Court had 86 criminal cases awaiting appointed counsel. Two Maui lawyers had just agreed to take twenty DUI cases apiece. Some defendants had waited as long as six months and been through five or more continuances while the court looked for a lawyer. The court dismissed a few cases because it couldn't find one. Other defendants gave up their constitutional right to counsel and went ahead on their own.[^kona]
+
+I'd like to know how many times each of those defendants had asked the court for a lawyer before the court got his waiver. A man who signs on his sixth trip to court has given us a pretty good idea of what he thinks of a seventh trip.
+
+Effective July 1, 2025, the Legislature raised the hourly rate for appointed counsel from &#36;90 to &#36;150 and doubled the ordinary felony ceiling to &#36;12,000. It appropriated up to &#36;2.89 million for each of two fiscal years.[^act]
+
+I'd put Budget and Finance's payments beside the Judiciary's appointment records. How many more lawyers on [Oʻahu's lists](/hawaii-courts/your-lawyer-has-other-customers/#the-lawyer-who-asked-to-be-replaced) took a case? How many days did a defendant in Kona save? Keep the waivers and dismissals in separate columns. Every time a man got tired of waiting and went to court alone, the waiting list improved.
+
+I'd start the accounting on my case with the day I told Stanley about Hartmann. If her office assigned the work, how much of it could my retained lawyer use? If any of my [trial fee](/hawaii-courts/the-defense-table-went-quiet/) went toward doing the work over, I'd like to know what became of the work I helped finance as a taxpayer.
 
 The prosperity of the legal profession would be a splendid measure of our success if we'd established the courts to maintain a legal profession.
 
@@ -375,3 +399,10 @@ I'd pay for a government in which the next man can bring his own evidence to som
 [^16]: Herbert A. Simon, [“The Architecture of Complexity”](https://www.jstor.org/stable/985254) (1962), Stuart A. West and colleagues, [“Major Evolutionary Transitions in Individuality”](https://doi.org/10.1073/pnas.1421402112) (2015), and Hiroaki Kitano, [“Biological Robustness”](https://doi.org/10.1038/nrg1471) (2004).
 [^17]: Elinor Ostrom, [“Beyond Markets and States”](https://doi.org/10.1257/aer.100.3.641) (2010), and David Sloan Wilson, Elinor Ostrom and Michael Cox, [“Generalizing the Core Design Principles for the Efficacy of Groups”](https://doi.org/10.1016/j.jebo.2012.12.010) (2013).
 [^18]: Pranab Bardhan and Dilip Mookherjee, [“Capture and Governance at Local and National Levels”](https://doi.org/10.1257/aer.90.2.135) (2000), and Benjamin A. Olken, [“Monitoring Corruption”](https://economics.mit.edu/sites/default/files/publications/Monitoring%20Corruption%20Evidence%20from%20a%20Field.pdf) (2007). The spending measure compares reported costs with independent estimates.
+[^collateral]: Dean Karlan, Markus Mobius, Tanya Rosenblat and Adam Szeidl, [Trust and Social Collateral](https://isps.yale.edu/resource/trust-and-social-collateral) (2009), model of informal borrowing secured by network ties. The obligation incurred by the patron is my hypothetical application.
+[^lee]: [Lee v. United States](https://www.law.cornell.edu/supremecourt/text/16-327) (2017), part II, on prejudice and contemporaneous evidence of Lee’s priorities. The analogy concerns the value of staying home. The legality of a proposed departure from Hawaiʻi is a separate question.
+[^henley]: Chris Henley KC, [review of the Malkinson case](https://cdn.websitebuilder.service.justice.gov.uk/uploads/sites/5/2024/07/Integrated-Report-Response-Redacted-Copy.pdf) (2024), p. 109, findings reproduced by the [Commons Justice Committee](https://publications.parliament.uk/pa/cm5901/cmselect/cmjust/749/report.html) (2025), chapter 2, especially ¶13. See also the [Commission’s account of the referral](https://ccrc.gov.uk/news/malkinson-convictions-quashed/).
+[^overlap]: Martin Landau, [Redundancy, Rationality, and the Problem of Duplication and Overlap](https://www.jstor.org/stable/973247) (1969), on the administrative case for redundancy. The accountant is mine.
+[^budget]: Hawaiʻi Budget and Finance, [BUF151, reports P61-A and program measures](https://budget.hawaii.gov/wp-content/uploads/2024/12/11.-Department-of-Budget-and-Finance-FB25-27-PFP.7Lt.pdf#page=35), FY 2023–24 personal services for the whole office, and [Oʻahu organization chart](https://data.capitol.hawaii.gov/CommitteeFiles/HOUSE/FIN/FINfiles/2026_BUF_2.pdf#page=45), Chart I, Investigation Section, June 30, 2025. Positions can be vacant. These later records cannot establish staffing during my prosecution.
+[^kona]: Robert D.S. Kim, [Third Circuit testimony on HB 396 HD1 and HB 398 HD1](https://data.capitol.hawaii.gov/sessions/session2025/Testimony/HB396_HD1_TESTIMONY_JDC_03-13-25_.PDF#page=4), March 13, 2025, p. 2. Kim described a staffing shortage at the Kona Public Defender’s office that increased demand for appointments. He gave no count of waivers or individual appearance histories.
+[^act]: [Act 199, Session Laws of Hawaiʻi 2025](https://jia.capitol.hawaii.gov/slh/Years/SLH2025/SLH2025_Act199.pdf), §§ 1–4. Scheduled maxima rose from &#36;6,000 to &#36;12,000 for felonies, &#36;3,000 to &#36;6,000 for misdemeanor jury trials and &#36;5,000 to &#36;9,000 for appeals. Excess payments require court certification and administrative judge approval. The appropriations cover FY 2025–26 and FY 2026–27.

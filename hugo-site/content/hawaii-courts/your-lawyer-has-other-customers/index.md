@@ -108,9 +108,7 @@ structured_data_graph:
 
 Ask around for a good criminal lawyer. Sooner or later somebody will recommend a man on the strength of his relationships with the people you're afraid of.
 
-Take the recommendation seriously. The man may be worth every penny.
-
-Now tell him that to defend you he may have to establish what one of those people did.
+Ask the fellow who recommended him how the lawyer came by those relationships. Then tell him whose conduct you need the lawyer to put on the record.
 
 Give the lawyer the best fee agreement in America. Pay him by the hour. Guarantee payment through a second trial. Give him an investigator, an expert and all the time he needs. Pay him double for every hour he spends establishing misconduct by a public official.
 
@@ -122,11 +120,13 @@ Hawaiʻi's Rule 2.1 requires a lawyer to “exercise independent professional ju
 
 In Louisiana, a defense lawyer anticipated having to question a ranking detective about the treatment of his client by other officers. An especially difficult part of the assignment concerned what the detective himself had failed to do. The lawyer and the detective lived in the same neighborhood, attended the same church and socialized. The lawyer went to court to get off the case. The trial court refused. In *State v. Neveaux* the appellate court let him withdraw.[^2]
 
-The defense lawyer is the hero of this little economics lesson. He identified something his client couldn't have priced when counsel was assigned. A line of questioning that might cost another lawyer an unpleasant afternoon could follow this lawyer home and into church on Sunday.
-
-Notice the subject of the difficult questions. What did you see? Why didn't you intervene? You can have an excellent relationship with an honest man and be particularly ill-equipped to make a public record of the worst ten minutes of his professional life.
+I'd use the disclosure in *Neveaux* as a standard for the bar. I want the lawyer to tell me which question it might cost him too much to ask and who makes it so expensive. In this case the lawyer could expect to see the detective in church on Sunday after asking him in open court why he hadn't intervened.
 
 Qualified replacement counsel stood ready to take over, early enough in the case to make the change practical. That's a considerable piece of good fortune to find tucked away in a discussion of professional ethics. Permission to withdraw settles the first lawyer's problem. Who's going to question the detective?
+
+When the Public Defender has a conflict on Oʻahu, the court has lists of private lawyers it can appoint. In March 2025 Judge Ronald G. Johnson counted thirteen lawyers on the Class A felony list. The same thirteen made up the entire murder list. Every time a lawyer on that list took a long murder trial, how many other defendants lost their best chance of getting counsel that month?[^lists]
+
+Eleven of the thirteen would take a Class A sexual assault case. The Class C list had twenty-five names. Nine lawyers would take appeals. Johnson told the Legislature that low pay was the chief reason qualified applicants had fallen off so sharply over the preceding decade. A lawyer can quit working for the state without moving his desk an inch. His name will still be in the directory.
 
 ## Two outsiders, one of them wearing a suit
 
@@ -155,7 +155,7 @@ These mechanisms have different signatures.
 | Where would a change be visible? | Terms offered to later clients in comparable cases | A gap between vigorous private objection and willingness to document the same objection |
 | What could limit the cost? | Reassignment to an independent negotiating office | Access to witnesses and colleagues outside the affected circle |
 
-Prosecutors have used leverage over other cases in the settings Gerstein describes. The price a lawyer might pay across a wider circle for making a record is my hypothesis. A client may have excellent reasons of his own to insist that a dispute stay private. I'd want his instructions before I tried to explain his lawyer's discretion.
+Prosecutors have used leverage over other cases in the settings Gerstein describes. The price a lawyer might pay across a wider circle for making a record is my hypothesis. When a lawyer says his client wanted the matter kept quiet, I'd like to see the client's instructions. Who first suggested discretion, and whose prospects did they discuss?
 
 ## The contract nobody signs
 
@@ -165,11 +165,11 @@ Consider the peculiar ownership arrangements at a public courthouse. The taxpaye
 
 The defendant finances part of the relationship every time he pays for a lawyer who knows how to get something done. A useful introduction may survive a change of counsel. How much of the prosecutor's trust in the first lawyer comes across the street with the file?
 
-The theory of a continuing bargain has a limit here. The parties who sustain a valuable working arrangement can do so in perfect good faith. A prosecutor takes counsel's word that a sick client needs a continuance. Counsel returns calls promptly and gives reliable estimates of trial length. Everyone benefits. The difficulty starts when someone must decide which challenges are compatible with remaining a trusted participant. That boundary can be learned by watching who gets believed. It need never be negotiated.
+A prosecutor takes counsel's word that a sick client needs a continuance. Counsel returns calls promptly and gives reliable estimates of trial length. The two men have saved everybody time. Now suppose the prosecutor's word is in dispute. How often can counsel insist on independent verification before the prosecutor starts wanting a doctor's note? A young lawyer can learn that boundary by watching who gets believed. It need never be negotiated.
 
 Jacqueline Lee and John Ropp's interviews with courtroom practitioners describe relationships carrying over between negotiations. Christi Metcalfe found something particularly useful for testing my argument. In her study, greater defense familiarity with other participants was associated with a greater likelihood of trial.[^7]
 
-Good. A respected lawyer can afford to tell a prosecutor to take a lousy offer back to the office. That's one reason to hire him. Now split the trials into two groups. In one, counsel must show that a stranger is mistaken. In the other, he must show that a professional associate knew better. A study that counts both as trials can miss the entire difference in independence I'm interested in.
+I'd split the trials into two groups. In one, counsel must show that a stranger is mistaken. In the other, he must show that a professional associate knew better. A study that counts both as trials can miss the entire difference in independence I'm interested in.
 
 ## The lawyer who can afford to stay
 
@@ -177,23 +177,25 @@ Suppose the lawyer who made a public record of an official's misconduct wins. Hi
 
 He may decide to handle the next such matter quietly. That's adaptation. He may keep doing exactly what he did, make a perfectly good living in another line of work and leave criminal practice to the people still getting the calls. That's selection. On Monday morning the courthouse has become a more accommodating place without a single lawyer in it having changed his mind.
 
-Or he stays and changes his mind. At first he keeps quiet because he needs the referrals. Ten years later, with all the work he can handle, he takes a young associate aside and explains in perfect good faith why a good lawyer would keep quiet. That's professional socialization.[^8] He may have learned a great deal about which fights help a client. I'd like to hear him give the lesson twice, once with a stranger's name on the disputed report and once with a friend's.
+Or he stays and changes his mind. At first he keeps quiet because he needs the referrals. Ten years later, with all the work he can handle, he takes a young associate aside to explain why a *good* lawyer keeps quiet. That's professional socialization.[^8]
 
-Another lawyer earns a reputation for making an accurate record even when it hurts somebody important. Colleagues send him cases they can't touch. His practice grows large enough to pay an investigator on salary. The next young lawyer deciding where to work can see a career in asking difficult questions.
+I'd like to sit in on that lesson twice. Same client, same discrepancy in a police report, same cost of checking it. The first time a stranger signed the report. The second time the senior partner's friend signed it. If the associate gets praised for diligence on Monday and taken aside for a talk about judgment on Tuesday, what exactly has the firm taught him to judge?
 
 Benjamin Schneider described how an organization comes to resemble the people attracted to it, admitted by it and willing to stay. His later work with Harold Goldstein and D. Brent Smith reviewed the evidence for that account. A courthouse presents a complication. Nobody hires the whole courthouse.
 
 A prospective lawyer chooses a field. An employer decides whether to take him. Clients select from the names that reach them. A succession of colleagues decides whether to send the next paying case. By the time a committee considers him for a position of authority, the people who found the terms of continued participation intolerable have obligingly removed themselves from consideration.
 
-We have good reasons to leave the direction of that process open. In India, Rema Hanna and Shing-Yi Wang found that students who cheated on an experimental task were more likely to prefer government work. They also checked the task against behavior among serving officials. In Denmark, Sebastian Barfort and colleagues found more honest participants disproportionately drawn to public service. Those are studies of who wants in. In Brazil, Emanuele Colonnelli, Mounu Prem and Edoardo Teso used close elections and employment records to study who actually got in. Political connections helped determine public employment, at a cost to the competence of the people selected.[^9]
+In India, Rema Hanna and Shing-Yi Wang found that students who cheated on an experimental task were more likely to prefer government work. They also checked the task against behavior among serving officials. In Denmark, Sebastian Barfort and colleagues found more honest participants disproportionately drawn to public service. Those are studies of who wants in. In Brazil, Emanuele Colonnelli, Mounu Prem and Edoardo Teso used close elections and employment records to study who actually got in. Political connections helped determine public employment, at a cost to the competence of the people selected.[^9]
 
 I'd like to follow something else through the hiring process. **Which relationships get hired again?**
 
-A firm recruits a lawyer who can get a difficult matter heard. Clients follow. The firm assigns a junior lawyer to work with him. In time the junior lawyer becomes the familiar voice at the other end of the call. When the senior lawyer retires, a personal friendship may go with him. A referral channel that now runs through the firm can stay open.
+Damon Phillips traced fifty years of family history among Silicon Valley law firms. Lawyers starting firms of their own could take the old firm's routines along with them, including some that had served the old firm rather poorly.[^offspring] I'd follow a Honolulu lawyer out the door with two questions. How much business went with him? Who kept the investigator on the payroll?
 
 Paul Milgrom's work on influence inside organizations explains why access is worth investing in when people have a great deal riding on discretionary decisions and leaving is expensive.[^10] In a local bar, an especially valuable connection might be to a prosecutor willing to reconsider a charge. It might equally be to a first-rate investigator willing to contradict a police report. A client who hears that counsel has excellent connections ought to ask which of those two services the connections deliver.
 
-The unit I'd follow is the pairing. When a prosecutor changes assignments, do the same defense lawyers continue to obtain independent investigations, or does the pattern move with a particular negotiating relationship? When a lawyer leaves a firm, which referrals follow him and which go to the person who inherited his desk? Track comparable cases before and after rotations the participants didn't choose. People with similar habits also seek one another out. A photograph of the network can't tell us whether they learned those habits together.[^11]
+Take a prosecutor's reassignment that neither lawyer chose. Compare similar cases on either side of the move. Does the defense lawyer still get the same hearing for a disputed police report? Does his old firm? People with similar habits also seek one another out. A photograph of the network can't tell us whether they learned those habits together.[^11]
+
+Hawaiʻi's licensing division counted eleven active private detective agency licenses on Oʻahu in June 2025 and seventeen active sole proprietors in a separate category.[^licenses] I'd start calling. Who takes criminal defense work? How soon could he start? Then ask each investigator which three customers paid him the most last year. Suppose I have my choice of five investigators and the office whose work I want checked supplies half the income of every one of them. What would it cost me to guarantee the fifth man against the loss of that account?
 
 By the time the defendant opens a directory, a great many people have already voted on his shortlist. What if some of the most influential votes belong to the people he needs his lawyer to challenge?
 
@@ -207,9 +209,9 @@ In the second, counsel anticipates an ugly collateral dispute. He never sends th
 
 Both lawyers can give the same advice. Ask the second one to finish his sentence. *There is very little independent support for your account, and here is what I decided against doing to find any.*
 
-In *Wiggins v. Smith*, a capital sentencing case, the Supreme Court went back a step before deferring to strategy. Applying *Strickland*, it asked whether reasonable professional judgment supported the limits counsel placed on the investigation. A lawyer can have excellent reasons to stop. The thinness of the file he brings back doesn't tell us what they were.[^12]
+In *Wiggins v. Smith*, a capital sentencing case, the Supreme Court went back a step before deferring to strategy. Applying *Strickland*, it asked whether reasonable professional judgment supported the limits counsel placed on the investigation.[^12] The second lawyer's file is admirably suited to proving how little evidence it contains. Where does it establish the wisdom of leaving it that way?
 
-Suppose the witness was already beyond reach, or the client asked counsel to leave his family out of it. A limited budget might buy one interview, and the alibi witness might have first claim on it. I'd want the lawyer's reasons while there was still a choice. A shortage of money, a client's decision and a lawyer's fear for his own practice call for three quite different remedies.
+An interview the client declined, one the office refused to fund and one the lawyer couldn't afford professionally leave the same entry on the investigator's bill. None. The distinction matters a great deal to anybody trying to decide whose interests governed the defense.
 
 **Assessing the insufficiency of the evidence is a professional service. Producing the insufficiency is quite another.**
 
@@ -225,31 +227,35 @@ Even unlimited money has a closing date. Once memories fade and records disappea
 
 I reported the [Hartmann death threat](/hawaii-courts/the-threat-report/) to both my assigned public defender and my privately retained trial lawyer. Audrey Stanley dismissed it. Retained counsel advised me to leave it out of my testimony. I did.
 
-I changed who selected my lawyer. What did I buy the second time that I hadn't been able to get the first?
+Hiring my own lawyer bought me the right to pick the man who'd tell me what my evidence was worth. What did it buy me by way of evidence?
 
-Which witness, message or contemporaneous note did the second representation reach that the first hadn't? I want both lawyers' dated intake notes, requests for investigative help, replies and records of any effort to preserve the evidence. When did each decide how far to pursue Hartmann, and on what grounds? Leaving the threat out of my testimony could have been sound tactics. I want to know what I learned for my money that neither lawyer could have learned simply by asking me again.
+Put the lawyers' dated intake notes side by side and count what I told them once. Match each request for investigative help with the reply and the record of what was preserved. Whom did retained counsel first contact to check my account? If he decided to stop looking, or never to start, when did he decide and what evidence did he have that day?
+
+Which leads did retained counsel check for himself, and what did my money buy me that Stanley's office had missed?
+
+If expense stood in the way, did he check whether I qualified for a court-paid investigator? When did he tell me I could apply, if he ever did?[^arnold]
+
+Suppose the only source in either file turns out to be me. **By the time I got a third opinion I'd be out another retainer and the bar would have three independent opinions of my uncorroborated word.**
 
 [Kevin's separate threat to destroy my career](/record/#entry-3) also affected my willingness to speak. I told neither lawyer about it. Neither knew. I know what it cost me to contemplate testifying. They knew only part of the price.
 
-A lawyer who learns of both threats has two problems even if he can arrange perfect physical protection. A man who can get safely to the witness stand may still be unable to afford what happens when he comes down. That's a good reason for asking a client privately what it would cost him to speak.
-
-This is where a defense lawyer's local standing could be most valuable. He could get an independent investigator heard, find a safe route to a witness or insist that a threat be examined separately from the prosecution. Evidence of those efforts would weigh heavily against the theory that professional dependency constrained investigation, even if the jury never heard a word about Hartmann's threat.
+Suppose I'd told my trial lawyer about both threats. He could have arranged to get me safely to the witness stand and still had a client who couldn't afford what happened when he came down. How much was I prepared to risk to put somebody else's conduct on the record? I'd have liked to hear my lawyer answer the same question about his own practice.
 
 ## The cost of making it official
 
 David Luban asks how far the adversary system can justify what a lawyer does for a client.[^14] Turn that defense around. If the moral defense of the system depends on each side having a vigorous advocate, who pays to find out how vigorous the advocacy was?
 
-A quiet concession can make a client very happy. A published finding that an official repeatedly misled the court can help a hundred people who never paid the lawyer a cent. The second service is likely to be underfunded even if the lawyer is fearless. Why should the first client bear the entire risk of producing a public good?
+A defendant can put a price on getting his own case over with quietly. A published finding that an official repeatedly misled the court can help a hundred people who never paid the lawyer a cent. The second service is likely to be underfunded. Why should the first client bear the entire risk of producing a public good?
 
-That creates a serious difficulty for anyone trying to measure professional timidity. Sometimes the client wants privacy and an immediate exit. Sometimes the lawyer wants those things and has the enormous advantage of being the person who explains the odds. To tell the two situations apart, find out what the client wanted before the lawyer described the alternatives, and which alternatives the lawyer had actually investigated.
+I followed my lawyer's advice about Hartmann and refused his advice about the plea. I knew how badly I wanted a trial. To judge the chances of corroborating the threat I'd have needed to know whom he'd asked and what they'd told him. That's a peculiar advantage a lawyer enjoys in advising a client. He can have considerable influence over how much the client knows about the quality of the advice.[^trust]
 
-[Kanemoto's closing and the chambers conference](/hawaii-courts/the-defense-table-went-quiet/) offer a second comparison within a single representation. I recall an instruction to disregard the episode. Counsel pressed a plea I refused. I want to compare the effort he spent improving my immediate bargaining position with the effort he spent preserving an independently reviewable description of the prosecutor's gesture. A forceful private objection followed by a specific correction and an adequate record would cut against my concern. An improved offer alone couldn't answer it. And the office's willingness to deal with counsel on my case tells us nothing by itself about what he expected in the next one.
+Suppose he tells me on Friday that nobody will back me up and I tell him to drop it. If he cancelled Monday's appointment with the witness because he couldn't afford a fight with an old associate, he'll have a genuine instruction from me to put in his file. I'd like Monday's appointment book kept with it.
 
-Extend that comparison across cases. Start with incidents documented independently of the defense lawyer, including those that led to no appellate opinion. Otherwise we select for the lawyers willing to put an incident on the record. Compare objections to equally consequential mistakes by strangers and recurring colleagues. Track requests for corrective action separately from requests to preserve the facts. Account for the client's wishes, the risk of emphasizing damaging material, the strength of the evidence and whether the judge had already supplied a remedy. Look especially for lawyers whose relationships help them win concessions **and** preserve challenges. They would tell us where the supposed tradeoff breaks down.
+Suppose another defendant wanted to establish that [Kanemoto made a mock-pistol gesture in closing argument at my trial](/hawaii-courts/the-defense-table-went-quiet/). How far could he get with the record my lawyer left him? What would a concession offered to me in private be worth to him?
+
+Extend that comparison across cases. Start with incidents documented independently of the defense lawyer, including those that led to no appellate opinion. Otherwise we select for the lawyers willing to put an incident on the record. Compare objections to equally consequential mistakes by strangers and recurring colleagues. Track requests for corrective action separately from requests to preserve the facts. Account for the client's wishes, the risk of emphasizing damaging material, the strength of the evidence and whether the judge had already supplied a remedy.
 
 Hawaiʻi's *Harter* decision illustrates the importance of a serious judicial inquiry when a concrete personal conflict comes before the court in a substitution dispute. Rule 1.7 addresses significant risks of material limitation from a lawyer's own interests.[^15] The political problem with relying on disclosure alone is that the professional best situated to identify a dependency is often the only person who can tell the client what it prevented him from learning.
-
-The man in *Neveaux* did something more valuable than assuring his client he could be objective. He told the court exactly which question might cost him too much to ask.
 
 I can buy a second opinion about the file almost anywhere. Independence is worth paying for when the second lawyer can afford to find out what's missing, preserve it and get somebody to act on it while it can still do me some good. If a lawyer has to step aside, the bar ought to be able to tell me where I can get that work done.
 
@@ -274,3 +280,8 @@ Back to the directory. Cross off the lawyer who had to withdraw. How many lawyer
 [^13]: National Academies of Sciences, Engineering, and Medicine, [Reproducibility and Replicability in Science](https://doi.org/10.17226/25303) (2019), chapter 3. The analogy concerns the source of the evidence.
 [^14]: David Luban, [Lawyers and Justice](https://www.jstor.org/stable/j.ctv346rrr) (1988) and [“The Adversary System Excuse”](https://doi.org/10.1017/CBO9780511487484.002) in *Legal Ethics and Human Dignity* (2007).
 [^15]: [State v. Harter](https://law.justia.com/cases/hawaii/supreme-court/2014/scwc-12-0000962-0.html) (2014) and [Hawaiʻi Rules of Professional Conduct](https://www.courts.state.hi.us/docs/court_rules/rules/hrpc.pdf), Rules 1.2, 1.4 and 1.7.
+[^offspring]: Damon J. Phillips, [A Genealogical Approach to Organizational Life Chances](https://doi.org/10.2307/3094848) (2002), discussion of failed parents and their progeny. Compare Jordi Blanes i Vidal, Mirko Draca and Christian Fons-Rosen, [Revolving Door Lobbyists](https://doi.org/10.1257/aer.102.7.3731) (2012). Former Senate staffers in lobbying lost an average 24 percent of revenue when their senator left office. The comparison concerns how to measure the value of a connection.
+[^licenses]: Hawaiʻi DCCA, [current licenses, June 30, 2025](https://cca.hawaii.gov/wp-content/uploads/2026/02/GEO-Report-6-30-25-r1.pdf#page=46), table 3, Board of Private Detectives and Guards, Oahu, active columns for PDA and PD – Sole Proprietor. The table gives no criminal defense specialty, billings or customer shares. The five investigators are hypothetical.
+[^trust]: William H. Simon, [Lawyer Advice and Client Autonomy](https://scholarship.law.columbia.edu/faculty_scholarship/886/) (1991), on persuasion in professional advice. In Christi Metcalfe and Theodore Wilson’s [plea experiments](https://www.crimrxiv.com/pub/5lu89vlx/release/1) (2026), perceived trustworthiness strongly affected whether respondents followed advice. The particular goal frames tested had little effect. The experiments used hypothetical cases.
+[^lists]: Ronald G. Johnson, [Judiciary testimony on HB 396 HD1](https://data.capitol.hawaii.gov/sessions/session2025/Testimony/HB396_HD1_TESTIMONY_JDC_03-13-25_.PDF#page=1), March 13, 2025, pp. 1–2. The counts cover Oʻahu criminal appointments. Johnson also reported that several lawyers took only federal appointments because of the pay difference.
+[^arnold]: In [*Arnold v. Higa*, 61 Haw. 203, 600 P.2d 1383, 1385–86 (1979)](https://law.justia.com/cases/hawaii/supreme-court/1979/7366-2.html), Arnold's parents hired private counsel after he'd had appointed counsel. The judge took that as proof Arnold could pay an investigator. Hawaiʻi's Supreme Court sent him back for an ex parte hearing on his ability to pay and the necessity of the work under [HRS § 802-7](https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0802/HRS_0802-0007.htm). Counsel could explain his strategy in private. The court considered an appeal after judgment inadequate because by then the out-of-state witnesses would be harder to find and their accounts less accurate. My eligibility would depend on my own circumstances.

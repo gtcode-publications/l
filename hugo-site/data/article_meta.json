@@ -3772,6 +3772,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-09T05:28:37.832097+00:00"
   },
+  "news/ai-research/pushing-the-frontier-of-natural-conversations-with-gemini-live-1-and-gemini-live-duplex-1": {
+    "slug": "news/ai-research/pushing-the-frontier-of-natural-conversations-with-gemini-live-1-and-gemini-live-duplex-1",
+    "meta_description": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1. Built on a shared foundation of low-latency audio-visual dialogue, Gemini Live...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1\",\n  \"description\": \"Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1. Built on a shared foundation of low-latency audio-visual dialogue, Gemini Live...\",\n  \"datePublished\": \"2026-12-16T21:47:39.653242+00:00\",\n  \"dateModified\": \"2026-12-16T21:47:39.653242+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1\"\n  },\n  \"url\": \"https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T21:48:06.682836+00:00"
+  },
   "news/ai-research/putting-a-spotlight-on-ai-society-and-humanity": {
     "slug": "news/ai-research/putting-a-spotlight-on-ai-society-and-humanity",
     "meta_description": "Supported by the MIT Human Insight Collaborative, scholars are exploring how AI is impacting the human experience and reshaping higher education.",
@@ -5235,6 +5242,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-14T22:18:05.154194+00:00"
   },
+  "news/ai-security/a-hat-tip-to-dr-johannes-ullrich-fri-dec-11th": {
+    "slug": "news/ai-security/a-hat-tip-to-dr-johannes-ullrich-fri-dec-11th",
+    "meta_description": "As many readers will have noticed from the various diaries posted since the start of December 2026, Dr. Johannes Ullrich will retire and step down...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)\",\n  \"description\": \"As many readers will have noticed from the various diaries posted since the start of December 2026, Dr. Johannes Ullrich will retire and step down...\",\n  \"datePublished\": \"2026-12-16T21:47:23.500643+00:00\",\n  \"dateModified\": \"2026-12-16T21:47:23.500643+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33608\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33608\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T21:48:05.288310+00:00"
+  },
   "news/ai-security/a-little-bit-pivoting-what-web-shells-are-attackers-looking-for-tue-apr-7th": {
     "slug": "news/ai-security/a-little-bit-pivoting-what-web-shells-are-attackers-looking-for-tue-apr-7th",
     "meta_description": "Webshells remain a popular method for attackers to maintain persistence on a compromised web server. Many \"arbitrary file write\" and \"remote code...",
@@ -6320,6 +6334,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-08T16:28:03.001572+00:00"
   },
+  "news/ai-security/artexpot-defensive-deception-sun-dec-13th": {
+    "slug": "news/ai-security/artexpot-defensive-deception-sun-dec-13th",
+    "meta_description": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ArtexPot: Defensive Deception, (Sun, Dec 13th)\",\n  \"description\": \"ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be...\",\n  \"datePublished\": \"2026-12-16T21:47:21.754176+00:00\",\n  \"dateModified\": \"2026-12-16T21:47:21.754176+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33618\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33618\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T21:48:06.257162+00:00"
+  },
   "news/ai-security/as-the-us-midterms-approach-ai-is-going-to-emerge-as-a-key-issue-concerning-voters": {
     "slug": "news/ai-security/as-the-us-midterms-approach-ai-is-going-to-emerge-as-a-key-issue-concerning-voters",
     "meta_description": "In December, the Trump administration signed an executive order that neutered states’ ability to regulate AI by ordering his administration to...",
@@ -6522,6 +6543,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Autonomous AI Tool Finds 2-Year-Old RCE Flaw in Redis (CVE-2026-23479)\",\n  \"description\": \"Redis has patched a use-after-free in its blocking-client code that lets an authenticated user run arbitrary OS commands on the machine hosting...\",\n  \"datePublished\": \"2026-06-09T02:58:23.984975+00:00\",\n  \"dateModified\": \"2026-06-09T02:58:23.984975+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/06/autonomous-ai-tool-finds-2-year-old-rce.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/06/autonomous-ai-tool-finds-2-year-old-rce.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-06-09T02:59:20.063152+00:00"
+  },
+  "news/ai-security/avant-data-breach-impacts-close-to-11-million-people": {
+    "slug": "news/ai-security/avant-data-breach-impacts-close-to-11-million-people",
+    "meta_description": "Online lender Avant has disclosed a data breach affecting the personal information of nearly 11 million people. Chicago-based Avant runs an online...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Avant Data Breach Impacts Close to 11 Million People\",\n  \"description\": \"Online lender Avant has disclosed a data breach affecting the personal information of nearly 11 million people. Chicago-based Avant runs an online...\",\n  \"datePublished\": \"2026-12-16T21:47:19.983982+00:00\",\n  \"dateModified\": \"2026-12-16T21:47:19.983982+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people\"\n  },\n  \"url\": \"https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T21:48:04.229557+00:00"
   },
   "news/ai-security/aws-codebuild-misconfiguration-exposed-github-repos-to-potential-supply-chain-attacks": {
     "slug": "news/ai-security/aws-codebuild-misconfiguration-exposed-github-repos-to-potential-supply-chain-attacks",
@@ -14384,6 +14412,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-16T06:11:17.137932+00:00"
   },
+  "news/ai-security/nemesiis-exploits-using-cmd-x-headers-for-command-execution-moving-back-to-infocon-green-fri-dec-11th": {
+    "slug": "news/ai-security/nemesiis-exploits-using-cmd-x-headers-for-command-execution-moving-back-to-infocon-green-fri-dec-11th",
+    "meta_description": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \\\"Green\\\", (Fri, Dec 11th)\",\n  \"description\": \"We decided to move the Infocon back to \\\"Green\\\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring...\",\n  \"datePublished\": \"2026-12-16T21:47:22.798697+00:00\",\n  \"dateModified\": \"2026-12-16T21:47:22.798697+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33616\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33616\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T21:48:05.750723+00:00"
+  },
   "news/ai-security/nemesiis-hackers-use-artex-ai-to-hunt-for-asp-net-keys-that-could-preserve-post-patch-access": {
     "slug": "news/ai-security/nemesiis-hackers-use-artex-ai-to-hunt-for-asp-net-keys-that-could-preserve-post-patch-access",
     "meta_description": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the...",
@@ -15503,6 +15538,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Palo Alto Crosswalk Signals Had Default Passwords\",\n  \"description\": \"Palo Alto’s crosswalk signals were hacked last year. Turns out the city never changed the default passwords . Tags: hacking , infrastructure ,...\",\n  \"datePublished\": \"2026-01-09T12:15:13.997270+00:00\",\n  \"dateModified\": \"2026-01-09T12:15:13.997270+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/01/palo-alto-crosswalk-signals-had-default-passwords.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/01/palo-alto-crosswalk-signals-had-default-passwords.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:28.848186+00:00"
+  },
+  "news/ai-security/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability": {
+    "slug": "news/ai-security/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability",
+    "meta_description": "Palo Alto Networks warns that a newly patched unauthenticated PAN-OS vulnerability has been exploited in the wild. Described as an improper...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability\",\n  \"description\": \"Palo Alto Networks warns that a newly patched unauthenticated PAN-OS vulnerability has been exploited in the wild. Described as an improper...\",\n  \"datePublished\": \"2026-12-16T21:47:20.688731+00:00\",\n  \"dateModified\": \"2026-12-16T21:47:20.688731+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability\"\n  },\n  \"url\": \"https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T21:48:04.695028+00:00"
   },
   "news/ai-security/palo-alto-fixes-globalprotect-dos-flaw-that-can-crash-firewalls-without-login": {
     "slug": "news/ai-security/palo-alto-fixes-globalprotect-dos-flaw-that-can-crash-firewalls-without-login",
@@ -21209,6 +21251,13 @@
     "agent_callout": "",
     "generated_at": "2026-06-09T03:16:26.854801+00:00"
   },
+  "news/comp-journalism/court-reporting-and-investigations-help-men-hit-7000-paying-online-readers": {
+    "slug": "news/comp-journalism/court-reporting-and-investigations-help-men-hit-7000-paying-online-readers",
+    "meta_description": "Manchester Evening News editor Sarah Lester. Picture: Reach Manchester Evening News exceeded its first-year subscriber target despite some readers...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Court reporting and investigations help MEN hit 7,000 paying online readers\",\n  \"description\": \"Manchester Evening News editor Sarah Lester. Picture: Reach Manchester Evening News exceeded its first-year subscriber target despite some readers...\",\n  \"datePublished\": \"2026-12-16T21:47:57.117842+00:00\",\n  \"dateModified\": \"2026-12-16T21:47:57.117842+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/paywalls/manchester-evening-news-paywall-court-investigations-subscriptions-first-year-sarah-lester\"\n  },\n  \"url\": \"https://pressgazette.co.uk/paywalls/manchester-evening-news-paywall-court-investigations-subscriptions-first-year-sarah-lester\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T21:48:08.975320+00:00"
+  },
   "news/comp-journalism/creating-a-public-ai-policy-for-your-newsroom": {
     "slug": "news/comp-journalism/creating-a-public-ai-policy-for-your-newsroom",
     "meta_description": "Features : This article was co-published with The Open Notebook . Within journalism, the explosion of generative AI has enabled ambitious new...",
@@ -22286,6 +22335,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Government backs bill to stop SLAPPs silencing journalism\",\n  \"description\": \"A Bill to stop the use of “lawfare” to intimidate and silence whistleblowers and journalists has been backed by the Government.\",\n  \"datePublished\": \"2026-12-01T21:40:22.938138+00:00\",\n  \"dateModified\": \"2026-12-01T21:40:22.938138+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/media_law/government-backs-bill-to-stop-slapps-silencing-journalism\"\n  },\n  \"url\": \"https://pressgazette.co.uk/media_law/government-backs-bill-to-stop-slapps-silencing-journalism\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-01T21:40:37.945297+00:00"
+  },
+  "news/comp-journalism/government-calls-for-massive-expansion-in-bbc-local-digital-news-output": {
+    "slug": "news/comp-journalism/government-calls-for-massive-expansion-in-bbc-local-digital-news-output",
+    "meta_description": "The BBC should implement an “unprecedented expansion” of local news services under reform as part of the next Royal Charter, the Government said...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Government calls for massive expansion in BBC local digital news output\",\n  \"description\": \"The BBC should implement an “unprecedented expansion” of local news services under reform as part of the next Royal Charter, the Government said...\",\n  \"datePublished\": \"2026-12-16T21:47:54.321916+00:00\",\n  \"dateModified\": \"2026-12-16T21:47:54.321916+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news/government-calls-for-massive-expansion-in-bbc-local-digital-news-output\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news/government-calls-for-massive-expansion-in-bbc-local-digital-news-output\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T21:48:07.569624+00:00"
   },
   "news/comp-journalism/government-names-50-local-news-publishers-receiving-share-of-ps6m-grant": {
     "slug": "news/comp-journalism/government-names-50-local-news-publishers-receiving-share-of-ps6m-grant",
@@ -24289,6 +24345,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:05.305897+00:00"
   },
+  "news/comp-journalism/piers-morgan-appreciates-power-of-silence-after-first-british-journalism-award-win": {
+    "slug": "news/comp-journalism/piers-morgan-appreciates-power-of-silence-after-first-british-journalism-award-win",
+    "meta_description": "Piers Morgan accepts prize for interviewer of the year at 2026 British Journalism Awards. Picture: Press Gazette/ASV Photography Piers Morgan...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Piers Morgan appreciates ‘power of silence’ after first British Journalism Award win\",\n  \"description\": \"Piers Morgan accepts prize for interviewer of the year at 2026 British Journalism Awards. Picture: Press Gazette/ASV Photography Piers Morgan...\",\n  \"datePublished\": \"2026-12-16T21:47:55.925965+00:00\",\n  \"dateModified\": \"2026-12-16T21:47:55.925965+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/press-gazette-events/piers-morgan-appreciates-power-of-silence-after-first-british-journalism-award-win\"\n  },\n  \"url\": \"https://pressgazette.co.uk/press-gazette-events/piers-morgan-appreciates-power-of-silence-after-first-british-journalism-award-win\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T21:48:07.996083+00:00"
+  },
   "news/comp-journalism/piers-morgan-production-company-moves-into-red-but-has-big-ambitions": {
     "slug": "news/comp-journalism/piers-morgan-production-company-moves-into-red-but-has-big-ambitions",
     "meta_description": "Piers Morgan. Picture: Uncensored Piers Morgan’s Morgan’s Uncensored has ambitions to become a top five digital first newsbrand, despite his...",
@@ -25682,6 +25745,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:14.474959+00:00"
   },
+  "news/comp-journalism/tommy-robinson-spared-jail-over-harassment-of-daily-mail-journalists": {
+    "slug": "news/comp-journalism/tommy-robinson-spared-jail-over-harassment-of-daily-mail-journalists",
+    "meta_description": "Tommy Robinson, whose real name is Stephen Yaxley-Lennon, arrives at Southwark Crown Court, central London, for sentencing on 16 December 2026...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Tommy Robinson spared jail over harassment of Daily Mail journalists\",\n  \"description\": \"Tommy Robinson, whose real name is Stephen Yaxley-Lennon, arrives at Southwark Crown Court, central London, for sentencing on 16 December 2026...\",\n  \"datePublished\": \"2026-12-16T21:47:55.132692+00:00\",\n  \"dateModified\": \"2026-12-16T21:47:55.132692+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news/tommy-robinson-sentencing-spared-jail-over-harassment-of-daily-mail-journalists\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news/tommy-robinson-sentencing-spared-jail-over-harassment-of-daily-mail-journalists\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T21:48:08.395851+00:00"
+  },
   "news/comp-journalism/tommy-robinson-wanted-to-put-pressure-on-daily-mail-journalists-he-tells-court": {
     "slug": "news/comp-journalism/tommy-robinson-wanted-to-put-pressure-on-daily-mail-journalists-he-tells-court",
     "meta_description": "Tommy Robinson arrives at Southwark Crown Court on 22 October 2026. Picture: James Manning/Press Association Tommy Robinson has admitted he wanted...",
@@ -25926,6 +25996,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"UK publishers urge CMA to curb Google as search giant claims AI does them no harm\",\n  \"description\": \"Google AI Overview answer to ‘what is fine-tuning in ai’ query News publishers have disputed a claim from Google that using their content to...\",\n  \"datePublished\": \"2026-04-21T20:15:50.332614+00:00\",\n  \"dateModified\": \"2026-04-21T20:15:50.332614+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/platforms/uk-publishers-urge-cma-to-curb-google-in-uk-as-search-giant-ai-does-them-no-harm\"\n  },\n  \"url\": \"https://pressgazette.co.uk/platforms/uk-publishers-urge-cma-to-curb-google-in-uk-as-search-giant-ai-does-them-no-harm\"\n}",
     "agent_callout": "",
     "generated_at": "2026-04-21T20:16:03.118221+00:00"
+  },
+  "news/comp-journalism/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief": {
+    "slug": "news/comp-journalism/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief",
+    "meta_description": "This article is the result of a collaboration with Jeune Afrique. You can find their corresponding piece here . Livio Spani, Nicole Kies, Mathis...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Ukrainian ‘Intelligence Operatives’ Pictured on DRC Frontline in Photo Shared by Former Spy Chief\",\n  \"description\": \"This article is the result of a collaboration with Jeune Afrique. You can find their corresponding piece here . Livio Spani, Nicole Kies, Mathis...\",\n  \"datePublished\": \"2026-12-16T21:47:53.740073+00:00\",\n  \"dateModified\": \"2026-12-16T21:47:53.740073+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief\"\n  },\n  \"url\": \"https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T21:48:07.189404+00:00"
   },
   "news/comp-journalism/uncovering-syrias-stolen-children": {
     "slug": "news/comp-journalism/uncovering-syrias-stolen-children",
