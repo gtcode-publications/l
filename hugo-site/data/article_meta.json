@@ -272,6 +272,13 @@
     "agent_callout": "",
     "generated_at": "2026-06-10T03:43:17.903407+00:00"
   },
+  "news/ai-research/advancing-frontier-cyber-defense-with-gemini-titanium": {
+    "slug": "news/ai-research/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "meta_description": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense. The world has seen a surge in AI-assisted...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Advancing frontier cyber defense with Gemini Titanium\",\n  \"description\": \"Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense. The world has seen a surge in AI-assisted...\",\n  \"datePublished\": \"2026-12-16T19:28:14.607345+00:00\",\n  \"dateModified\": \"2026-12-16T19:28:14.607345+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium\"\n  },\n  \"url\": \"https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:28:43.809809+00:00"
+  },
   "news/ai-research/advancing-international-trade-research-and-finding-community": {
     "slug": "news/ai-research/advancing-international-trade-research-and-finding-community",
     "meta_description": "The sense of support and community was palpable when Sojun Park , a postdoc at the MIT Center for International Studies (CIS), delivered a recent...",
@@ -1993,6 +2000,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hugging Face and OpenRouter join forces to make open-weight models easy to run\",\n  \"description\": \"Hugging Face and OpenRouter are teaming up to make open-weight models easy to run. Every major open-weight release is already being published on...\",\n  \"datePublished\": \"2026-11-16T17:56:35.296042+00:00\",\n  \"dateModified\": \"2026-11-16T17:56:35.296042+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/openrouter\"\n  },\n  \"url\": \"https://huggingface.co/blog/openrouter\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-16T17:56:58.133409+00:00"
+  },
+  "news/ai-research/hugging-face-memo-series": {
+    "slug": "news/ai-research/hugging-face-memo-series",
+    "meta_description": "Given high interest among policy and decisionmakers, researchers, and community members around popular policy topics, we are launching a memo...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hugging Face Memo Series\",\n  \"description\": \"Given high interest among policy and decisionmakers, researchers, and community members around popular policy topics, we are launching a memo...\",\n  \"datePublished\": \"2026-12-16T19:28:15.293539+00:00\",\n  \"dateModified\": \"2026-12-16T19:28:15.293539+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/huggingface/hugging-face-memo-series-security\"\n  },\n  \"url\": \"https://huggingface.co/blog/huggingface/hugging-face-memo-series-security\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:28:44.479414+00:00"
   },
   "news/ai-research/hugging-face-torchtpu-tpus-natively": {
     "slug": "news/ai-research/hugging-face-torchtpu-tpus-natively",
@@ -4437,6 +4451,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:18:34.324096+00:00"
   },
+  "news/ai-research/tokenizers-v1-0-0-faster-correct-everywhere": {
+    "slug": "news/ai-research/tokenizers-v1-0-0-faster-correct-everywhere",
+    "meta_description": "&gt; This post looks best in dark mode: switch the theme at the bottom of the page. Three months after the first release candidate, we're excited...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"tokenizers v1.0.0: Faster. Correct. Everywhere.\",\n  \"description\": \"&gt; This post looks best in dark mode: switch the theme at the bottom of the page. Three months after the first release candidate, we're excited...\",\n  \"datePublished\": \"2026-12-16T19:28:16.057254+00:00\",\n  \"dateModified\": \"2026-12-16T19:28:16.057254+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/tokenizers-v1-release\"\n  },\n  \"url\": \"https://huggingface.co/blog/tokenizers-v1-release\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:28:45.249616+00:00"
+  },
   "news/ai-research/tokenizers-v1-encode-decode-and-scaling-measured": {
     "slug": "news/ai-research/tokenizers-v1-encode-decode-and-scaling-measured",
     "meta_description": "The tokenizer has not historically been the bottleneck within ML workflows. Compute-wise, tokenization is light compared to the heavy modeling...",
@@ -5479,6 +5500,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI and Voter Engagement\",\n  \"description\": \"Social media has been a familiar, even mundane, part of life for nearly two decades. It can be easy to forget it was not always that way.\",\n  \"datePublished\": \"2026-02-13T06:40:00.005313+00:00\",\n  \"dateModified\": \"2026-02-13T06:40:00.005313+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2025/11/ai-and-voter-engagement.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2025/11/ai-and-voter-engagement.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-02-13T06:41:58.040121+00:00"
+  },
+  "news/ai-security/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million": {
+    "slug": "news/ai-security/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million",
+    "meta_description": "GitHub has seen a massive surge in vulnerability report submissions in 2026, with bug bounty payouts already surpassing 2025’s total.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million\",\n  \"description\": \"GitHub has seen a massive surge in vulnerability report submissions in 2026, with bug bounty payouts already surpassing 2025’s total.\",\n  \"datePublished\": \"2026-12-16T19:27:53.460029+00:00\",\n  \"dateModified\": \"2026-12-16T19:27:53.460029+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million\"\n  },\n  \"url\": \"https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:28:43.310544+00:00"
   },
   "news/ai-security/ai-assisted-threat-actor-compromises-600-fortigate-devices-in-55-countries": {
     "slug": "news/ai-security/ai-assisted-threat-actor-compromises-600-fortigate-devices-in-55-countries",
@@ -9526,6 +9554,13 @@
     "agent_callout": "",
     "generated_at": "2026-05-14T02:29:52.449106+00:00"
   },
+  "news/ai-security/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean": {
+    "slug": "news/ai-security/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean",
+    "meta_description": "Nice photo . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean\",\n  \"description\": \"Nice photo . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered.\",\n  \"datePublished\": \"2026-12-16T19:27:50.837493+00:00\",\n  \"dateModified\": \"2026-12-16T19:27:50.837493+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:28:42.193472+00:00"
+  },
   "news/ai-security/friday-squid-blogging-how-squid-survived-extinction-events": {
     "slug": "news/ai-security/friday-squid-blogging-how-squid-survived-extinction-events",
     "meta_description": "Science news : > Scientists have finally cracked a long-standing mystery about squid and cuttlefish evolution by analyzing newly sequenced genomes...",
@@ -11051,6 +11086,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Initial Stages of Romance Scams &#x5b;Guest Diary&#x5d;, (Tue, Jan 27th)\",\n  \"description\": \"This is a Guest Diary by Fares Azhari, an ISC intern as part of the SANS.edu [BACS program] Romance scams are a form of social-engineering fraud...\",\n  \"datePublished\": \"2026-01-27T02:15:13.114021+00:00\",\n  \"dateModified\": \"2026-01-27T02:15:13.114021+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/32650\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/32650\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:20.334493+00:00"
+  },
+  "news/ai-security/inside-pentera-apps-how-an-ai-agent-reasons-through-an-attack": {
+    "slug": "news/ai-security/inside-pentera-apps-how-an-ai-agent-reasons-through-an-attack",
+    "meta_description": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Inside Pentera Apps: How an AI Agent Reasons Through an Attack\",\n  \"description\": \"Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.\",\n  \"datePublished\": \"2026-12-16T19:27:50.169164+00:00\",\n  \"dateModified\": \"2026-12-16T19:27:50.169164+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:28:41.140454+00:00"
   },
   "news/ai-security/insider-betting-on-polymarket": {
     "slug": "news/ai-security/insider-betting-on-polymarket",
@@ -16470,6 +16512,13 @@
     "agent_callout": "",
     "generated_at": "2025-11-13T00:29:07.648122+00:00"
   },
+  "news/ai-security/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model": {
+    "slug": "news/ai-security/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model",
+    "meta_description": "Cryptomus , a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model\",\n  \"description\": \"Cryptomus , a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in...\",\n  \"datePublished\": \"2026-12-16T19:27:52.908678+00:00\",\n  \"dateModified\": \"2026-12-16T19:27:52.908678+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model\"\n  },\n  \"url\": \"https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:28:41.677508+00:00"
+  },
   "news/ai-security/sansar-linux-cryptomining-malware-uses-modified-nvidia-library-to-hide-gpu-activity": {
     "slug": "news/ai-security/sansar-linux-cryptomining-malware-uses-modified-nvidia-library-to-hide-gpu-activity",
     "meta_description": "Ravie Lakshmanan Nov 16, 2026 United States A financially motivated threat activity cluster tracked as REF3364 has been attributed to a...",
@@ -17260,6 +17309,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Stealing AI Reasoning Traces\",\n  \"description\": \"Interesting research: “ Stealing Reasoning Traces from Proprietary LLM APIs “: &gt; Abstract: &gt; Leading large language model providers now...\",\n  \"datePublished\": \"2026-09-28T16:28:19.977216+00:00\",\n  \"dateModified\": \"2026-09-28T16:28:19.977216+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/09/stealing-ai-reasoning-traces.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/09/stealing-ai-reasoning-traces.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-09-28T16:29:29.408965+00:00"
+  },
+  "news/ai-security/stealing-cryptocurrency-using-look-alike-addresses": {
+    "slug": "news/ai-security/stealing-cryptocurrency-using-look-alike-addresses",
+    "meta_description": "One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Stealing Cryptocurrency Using Look-Alike Addresses\",\n  \"description\": \"One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer...\",\n  \"datePublished\": \"2026-12-16T19:27:51.544959+00:00\",\n  \"dateModified\": \"2026-12-16T19:27:51.544959+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:28:42.677098+00:00"
   },
   "news/ai-security/storm-0249-escalates-ransomware-attacks-with-clickfix-fileless-powershell-and-dll-sideloading": {
     "slug": "news/ai-security/storm-0249-escalates-ransomware-attacks-with-clickfix-fileless-powershell-and-dll-sideloading",
@@ -20313,6 +20369,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-02T10:16:17.958986+00:00"
   },
+  "news/comp-journalism/agentic-wallets-will-open-a-new-market-for-journalism": {
+    "slug": "news/comp-journalism/agentic-wallets-will-open-a-new-market-for-journalism",
+    "meta_description": "In 2027, we’ll see a new class of paying customers for journalism who may not be paying to “read” an article. Instead, the buyer will be an AI...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Agentic wallets will open a new market for journalism\",\n  \"description\": \"In 2027, we’ll see a new class of paying customers for journalism who may not be paying to “read” an article. Instead, the buyer will be an AI...\",\n  \"datePublished\": \"2026-12-16T19:28:33.674159+00:00\",\n  \"dateModified\": \"2026-12-16T19:28:33.674159+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/agentic-wallets-will-open-a-new-market-for-journalism\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/agentic-wallets-will-open-a-new-market-for-journalism\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:28:47.950072+00:00"
+  },
   "news/comp-journalism/agents-of-chaos-unpacking-the-actions-of-border-patrol-agents-across-the-us": {
     "slug": "news/comp-journalism/agents-of-chaos-unpacking-the-actions-of-border-patrol-agents-across-the-us",
     "meta_description": "This investigation is part of a collaboration between Bellingcat, Evident Media and CalMatters. You can watch Evident’s investigative video here ,...",
@@ -22868,6 +22931,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-15T02:41:23.278523+00:00"
   },
+  "news/comp-journalism/journalists-stop-treating-democratic-backsliding-as-a-spectator-sport": {
+    "slug": "news/comp-journalism/journalists-stop-treating-democratic-backsliding-as-a-spectator-sport",
+    "meta_description": "Scholars like me have long criticized the press’ reliance on game-framing the news: pitting left against right, reducing policy debates to a...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Journalists stop treating democratic backsliding as a spectator sport\",\n  \"description\": \"Scholars like me have long criticized the press’ reliance on game-framing the news: pitting left against right, reducing policy debates to a...\",\n  \"datePublished\": \"2026-12-16T19:28:34.196247+00:00\",\n  \"dateModified\": \"2026-12-16T19:28:34.196247+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/journalists-stop-treating-democratic-backsliding-as-a-spectator-sport\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/journalists-stop-treating-democratic-backsliding-as-a-spectator-sport\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:28:46.813573+00:00"
+  },
   "news/comp-journalism/judge-rules-against-famous-man-but-itn-guardian-injunction-stands-pending-appeal": {
     "slug": "news/comp-journalism/judge-rules-against-famous-man-but-itn-guardian-injunction-stands-pending-appeal",
     "meta_description": "High Court in London. Picture: Getty Images A famous man has lost his bid for a High Court injunction against two media organisations to prevent...",
@@ -24534,6 +24604,13 @@
     "agent_callout": "",
     "generated_at": "2026-08-09T09:51:19.519115+00:00"
   },
+  "news/comp-journalism/readers-will-reject-ai-pilled-news-orgs": {
+    "slug": "news/comp-journalism/readers-will-reject-ai-pilled-news-orgs",
+    "meta_description": "Early in 2026, McClatchy began to publish AI-generated “stories” using the bylines of real reporters without their consent.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Readers will reject AI-pilled news orgs\",\n  \"description\": \"Early in 2026, McClatchy began to publish AI-generated “stories” using the bylines of real reporters without their consent.\",\n  \"datePublished\": \"2026-12-16T19:28:32.585440+00:00\",\n  \"dateModified\": \"2026-12-16T19:28:32.585440+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/readers-will-reject-ai-pilled-news-orgs\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/readers-will-reject-ai-pilled-news-orgs\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:28:45.687037+00:00"
+  },
   "news/comp-journalism/readly-deluged-with-user-complaints-post-cafeyn-merger": {
     "slug": "news/comp-journalism/readly-deluged-with-user-complaints-post-cafeyn-merger",
     "meta_description": "A screenshot of the “old bricked app” that redirects the user to the new app. Picture: Jonathan Simon All-you-can-read app Readly has said its...",
@@ -25107,6 +25184,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The attention economy will break\",\n  \"description\": \"There are all kinds of warning signs that the platforms, tools, and metrics we use to measure culture don’t really work anymore.\",\n  \"datePublished\": \"2026-12-15T23:25:44.744789+00:00\",\n  \"dateModified\": \"2026-12-15T23:25:44.744789+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-attention-economy-will-break\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-attention-economy-will-break\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-15T23:25:58.529567+00:00"
+  },
+  "news/comp-journalism/the-best-things-cant-be-summarized": {
+    "slug": "news/comp-journalism/the-best-things-cant-be-summarized",
+    "meta_description": "AI agents are becoming personal bouncers for our attention. They scan everything, summarizing it and deciding what gets through.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The best things can’t be summarized\",\n  \"description\": \"AI agents are becoming personal bouncers for our attention. They scan everything, summarizing it and deciding what gets through.\",\n  \"datePublished\": \"2026-12-16T19:28:33.184692+00:00\",\n  \"dateModified\": \"2026-12-16T19:28:33.184692+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-best-things-cant-be-summarized\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-best-things-cant-be-summarized\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:28:46.174242+00:00"
   },
   "news/comp-journalism/the-big-dig-podcast-goes-nationwide-with-the-highway-teardown-tour": {
     "slug": "news/comp-journalism/the-big-dig-podcast-goes-nationwide-with-the-highway-teardown-tour",
@@ -26304,6 +26388,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"You couldn’t create a more anti-news internet if you tried\",\n  \"description\": \"If there were a dictator of the internet who intentionally set out to destroy your ability to get accurate information, the result would look a...\",\n  \"datePublished\": \"2026-06-01T01:10:57.917139+00:00\",\n  \"dateModified\": \"2026-06-01T01:10:57.917139+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/05/you-couldnt-create-a-more-anti-news-internet-if-you-tried\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/05/you-couldnt-create-a-more-anti-news-internet-if-you-tried\"\n}",
     "agent_callout": "",
     "generated_at": "2026-06-01T01:11:12.684003+00:00"
+  },
+  "news/comp-journalism/youll-know-the-news-but-will-you-know-who-reported-it": {
+    "slug": "news/comp-journalism/youll-know-the-news-but-will-you-know-who-reported-it",
+    "meta_description": "In 2027, more Americans will know the news without knowing who reported it. We already see hints of this. Seven in 10 Americans say they get news...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"You’ll know the news. But will you know who reported it?\",\n  \"description\": \"In 2027, more Americans will know the news without knowing who reported it. We already see hints of this. Seven in 10 Americans say they get news...\",\n  \"datePublished\": \"2026-12-16T19:28:31.727371+00:00\",\n  \"dateModified\": \"2026-12-16T19:28:31.727371+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/youll-know-the-news-but-will-you-know-who-reported-it\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/youll-know-the-news-but-will-you-know-who-reported-it\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:28:47.244965+00:00"
   },
   "news/comp-journalism/youll-need-journalism-so-distinctive-it-has-its-own-gravity-new-york-times-publisher-a-g-sulzberger-on-how-news-organizations-can-stand-up-to-ai-companies": {
     "slug": "news/comp-journalism/youll-need-journalism-so-distinctive-it-has-its-own-gravity-new-york-times-publisher-a-g-sulzberger-on-how-news-organizations-can-stand-up-to-ai-companies",
