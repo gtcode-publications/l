@@ -1,1 +1,12 @@
-<span class="content-use-footer">Original content: all rights reserved. <a href="{{ "policies/content-use/" | relURL }}">Copyright and republication</a>.</span>
+{{- $active := partial "exception/resolve-active-page.html" . -}}
+{{- $thirdParty := or (and (eq .Section "news") (not $active.Params.news_original)) (and $active.Params.source_url (not $active.Params.news_original)) -}}
+{{- $original := and .IsPage (not $thirdParty) (ne .Section "repos") -}}
+<span class="content-use-footer">
+  {{- if and $original $active.Params.license -}}
+    License: {{ $active.Params.license }}.
+  {{- else if and $original $active.Params.copyright_owner -}}
+    Original content: &copy; {{ $active.Params.copyright_owner }}. All rights reserved.
+  {{- else -}}
+    Original content: all rights reserved.
+  {{- end }} <a href="{{ "policies/content-use/" | relURL }}">Copyright and republication</a>.
+</span>

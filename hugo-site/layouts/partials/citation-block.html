@@ -4,7 +4,6 @@
   Reads from hugo.Data.citations keyed by .RelPermalink.
   Only renders if citation data exists for the current page.
 */}}
-{{ partial "content-use-notice.html" . }}
 {{- $page := . -}}
 {{- $cite := dict -}}
 {{- if not (partial "exception/is-hidden.html" $page) -}}

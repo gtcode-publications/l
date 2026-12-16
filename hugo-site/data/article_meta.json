@@ -10338,6 +10338,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-15T04:03:31.305601+00:00"
   },
+  "news/ai-security/hackers-begin-probing-microsoft-iis2bleed-flaw-as-nemesiis-attacks-hit-over-3200-servers": {
+    "slug": "news/ai-security/hackers-begin-probing-microsoft-iis2bleed-flaw-as-nemesiis-attacks-hit-over-3200-servers",
+    "meta_description": "Ravie Lakshmanan Dec 11, 2026 Vulnerability / Windows Security Threat actors have been observed probing for a newly patched Microsoft HTTP.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers\",\n  \"description\": \"Ravie Lakshmanan Dec 11, 2026 Vulnerability / Windows Security Threat actors have been observed probing for a newly patched Microsoft HTTP.\",\n  \"datePublished\": \"2026-12-16T06:21:27.540557+00:00\",\n  \"dateModified\": \"2026-12-16T06:21:27.540557+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T06:22:01.029557+00:00"
+  },
   "news/ai-security/hackers-deploy-malware-in-fresh-screenconnect-campaign": {
     "slug": "news/ai-security/hackers-deploy-malware-in-fresh-screenconnect-campaign",
     "meta_description": "A threat actor has compromised hundreds of endpoints across dozens of ConnectWise ScreenConnect customers in a fresh campaign, cybersecurity...",
@@ -10365,6 +10372,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Exploit Critical Cisco Expressway Flaw, Breach Four Devices and Reach Internal Network\",\n  \"description\": \"Ravie Lakshmanan Nov 20, 2026 Vulnerability / Network Security Threat actors have been observed exploiting a recently disclosed critical security...\",\n  \"datePublished\": \"2026-11-21T22:27:10.417245+00:00\",\n  \"dateModified\": \"2026-11-21T22:27:10.417245+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/hackers-exploit-critical-cisco.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-21T22:27:41.734280+00:00"
+  },
+  "news/ai-security/hackers-exploit-critical-vite-flaw-to-deploy-havoc-via-shellcode-hidden-in-battery-chemistry-data": {
+    "slug": "news/ai-security/hackers-exploit-critical-vite-flaw-to-deploy-havoc-via-shellcode-hidden-in-battery-chemistry-data",
+    "meta_description": "Threat actors have been observed exploiting a critical security flaw in Vite , a frontend build tool and development server, to deliver a...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data\",\n  \"description\": \"Threat actors have been observed exploiting a critical security flaw in Vite , a frontend build tool and development server, to deliver a...\",\n  \"datePublished\": \"2026-12-16T06:21:27.124012+00:00\",\n  \"dateModified\": \"2026-12-16T06:21:27.124012+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T06:22:00.616536+00:00"
   },
   "news/ai-security/hackers-exploit-critical-vmware-cisco-and-apache-flaws-as-espionage-attacks-emerge": {
     "slug": "news/ai-security/hackers-exploit-critical-vmware-cisco-and-apache-flaws-as-espionage-attacks-emerge",
@@ -10540,6 +10554,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Harvester Deploys Linux GoGra Backdoor in South Asia Using Microsoft Graph API\",\n  \"description\": \"Ravie Lakshmanan Apr 22, 2026 Cyber Espionage / Malware The threat actor known as Harvester has been attributed to a new Linux version of its...\",\n  \"datePublished\": \"2026-04-22T16:15:14.090238+00:00\",\n  \"dateModified\": \"2026-04-22T16:15:14.090238+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/04/harvester-deploys-linux-gogra-backdoor.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/04/harvester-deploys-linux-gogra-backdoor.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-04-22T16:16:15.709268+00:00"
+  },
+  "news/ai-security/hashicorp-confirms-hcp-terraform-breach-impacted-customers-as-service-remains-offline": {
+    "slug": "news/ai-security/hashicorp-confirms-hcp-terraform-breach-impacted-customers-as-service-remains-offline",
+    "meta_description": "Swati Khandelwal Dec 12, 2026 Incident Response / Cloud Security A breach of HashiCorp's HCP Terraform service affected some customers, the...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline\",\n  \"description\": \"Swati Khandelwal Dec 12, 2026 Incident Response / Cloud Security A breach of HashiCorp's HCP Terraform service affected some customers, the...\",\n  \"datePublished\": \"2026-12-16T06:21:25.673855+00:00\",\n  \"dateModified\": \"2026-12-16T06:21:25.673855+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T06:22:02.119356+00:00"
   },
   "news/ai-security/hex-package-manager-warns-of-potential-data-breach": {
     "slug": "news/ai-security/hex-package-manager-warns-of-potential-data-breach",
@@ -13565,6 +13586,13 @@
     "agent_callout": "",
     "generated_at": "2026-05-05T08:16:08.314644+00:00"
   },
+  "news/ai-security/microsoft-details-shadowwraith-windows-backdoor-that-compiles-and-runs-c-in-memory": {
+    "slug": "news/ai-security/microsoft-details-shadowwraith-windows-backdoor-that-compiles-and-runs-c-in-memory",
+    "meta_description": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C#...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory\",\n  \"description\": \"Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C#...\",\n  \"datePublished\": \"2026-12-16T06:21:26.652570+00:00\",\n  \"dateModified\": \"2026-12-16T06:21:26.652570+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T06:22:02.657029+00:00"
+  },
   "news/ai-security/microsoft-develops-scanner-to-detect-backdoors-in-open-weight-large-language-models": {
     "slug": "news/ai-security/microsoft-develops-scanner-to-detect-backdoors-in-open-weight-large-language-models",
     "meta_description": "Ravie Lakshmanan Feb 04, 2026 Artificial Intelligence / Software Security Microsoft on Wednesday said it built a lightweight scanner that it said...",
@@ -14285,6 +14313,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"NemesiIIS Malware Upload, (Thu, Dec 10th)\",\n  \"description\": \"Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday's earlier...\",\n  \"datePublished\": \"2026-12-16T06:10:39.657716+00:00\",\n  \"dateModified\": \"2026-12-16T06:10:39.657716+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33602\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33602\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-16T06:11:17.137932+00:00"
+  },
+  "news/ai-security/nemesiis-hackers-use-artex-ai-to-hunt-for-asp-net-keys-that-could-preserve-post-patch-access": {
+    "slug": "news/ai-security/nemesiis-hackers-use-artex-ai-to-hunt-for-asp-net-keys-that-could-preserve-post-patch-access",
+    "meta_description": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access\",\n  \"description\": \"Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the...\",\n  \"datePublished\": \"2026-12-16T06:21:26.277242+00:00\",\n  \"dateModified\": \"2026-12-16T06:21:26.277242+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T06:22:01.601739+00:00"
   },
   "news/ai-security/nemesiis-patch-your-microsoft-iis-servers-immediately-wed-dec-9th": {
     "slug": "news/ai-security/nemesiis-patch-your-microsoft-iis-servers-immediately-wed-dec-9th",
