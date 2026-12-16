@@ -1,0 +1,19 @@
+{{- $path := .Get 0 -}}
+{{- with .Page.Site.GetPage $path -}}
+<section class="ou-series-entry" id="{{ $.Get 1 }}">
+  <div class="ou-series-entry-art">
+    {{ partial "media/responsive-image.html" (dict
+      "page" . "src" .Params.hero_image "alt" .Params.hero_image_alt
+      "width" .Params.hero_image_width "height" .Params.hero_image_height
+      "slot" "investigation_series_thumb"
+      "sizes" "(max-width: 759px) calc(100vw - 40px), 290px"
+    ) }}
+  </div>
+  <div>
+    <h2><span>{{ .Params.series_part }}</span><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <p>{{ $.Inner | strings.TrimSpace | markdownify }}</p>
+  </div>
+</section>
+{{- else -}}
+  {{ errorf "Missing series entry %s at %s" $path $.Position }}
+{{- end -}}

@@ -7,7 +7,7 @@ seo_title: "The Defense Table Went Quiet: Plea Pressure at Trial"
 subtitle: "Counsel’s preparation, the information I needed after chambers, and the plea he kept pressing despite my refusal."
 description: "My lawyer never got the booth photo I asked for. After the mock-pistol closing, he kept pressing me to take a plea while the jury deliberated."
 date: 2026-10-03
-lastmod: "2026-12-13"
+lastmod: "2026-12-15"
 case_details:
   - label: "Trial"
     value: "July 2017"
@@ -20,7 +20,7 @@ portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "October 3, 2026"
-modified_display: "December 13, 2026"
+modified_display: "December 15, 2026"
 # SEO & Indexing
 canonical: "https://gtcode.com/hawaii-courts/the-defense-table-went-quiet/"
 robots: "index, follow, max-image-preview:large"
@@ -61,7 +61,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2026-10-03T00:00:00-10:00"
-article_modified_time: "2026-12-13T00:00:00-10:00"
+article_modified_time: "2026-12-15T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Hawaii Courts"
@@ -103,7 +103,7 @@ structured_data_graph:
       description: "My lawyer never got the booth photo I asked for. After the mock-pistol closing, he kept pressing me to take a plea while the jury deliberated."
       image: "https://gtcode.com/img/ou-defense-table-og-1200x630.jpg"
       datePublished: "2026-10-03T00:00:00-10:00"
-      dateModified: "2026-12-13T00:00:00-10:00"
+      dateModified: "2026-12-15T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -506,6 +506,8 @@ Primary records control the sequence. The most consequential findings would be:
 - records tying the petty-misdemeanor concession directly to the chambers conference.
 
 Those records could distinguish informed advice in my interest from decisions affected by counsel’s own interests.
+
+*Related analysis · [Your Lawyer Has Other Customers](/hawaii-courts/your-lawyer-has-other-customers/) asks how to tell whether changing lawyers bought an independent investigation.*
 
 ## Source and Response Note
 

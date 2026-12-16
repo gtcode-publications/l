@@ -7104,6 +7104,13 @@
     "agent_callout": "",
     "generated_at": "2026-05-02T02:16:24.848232+00:00"
   },
+  "news/ai-security/china-linked-hackers-use-nepal-tibet-flood-lures-in-sliver-phishing-campaign-targeting-over-200": {
+    "slug": "news/ai-security/china-linked-hackers-use-nepal-tibet-flood-lures-in-sliver-phishing-campaign-targeting-over-200",
+    "meta_description": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200\",\n  \"description\": \"A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with...\",\n  \"datePublished\": \"2026-12-16T06:10:40.038360+00:00\",\n  \"dateModified\": \"2026-12-16T06:10:40.038360+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T06:11:16.717378+00:00"
+  },
   "news/ai-security/china-linked-hackers-use-terndoor-peertime-bruteentry-in-south-american-telecom-attacks": {
     "slug": "news/ai-security/china-linked-hackers-use-terndoor-peertime-bruteentry-in-south-american-telecom-attacks",
     "meta_description": "Ravie Lakshmanan Mar 06, 2026 Cyber Espionage / Threat Intelligence A China-linked advanced persistent threat (APT) actor has been targeting...",
@@ -11339,6 +11346,13 @@
     "agent_callout": "",
     "generated_at": "2026-09-10T00:43:52.238836+00:00"
   },
+  "news/ai-security/isc-stormcast-for-friday-december-11th-2026-https-isc-sans-edu-podcastdetail-10214-fri-dec-11th": {
+    "slug": "news/ai-security/isc-stormcast-for-friday-december-11th-2026-https-isc-sans-edu-podcastdetail-10214-fri-dec-11th",
+    "meta_description": "ISC Stormcast For Friday, December 11th, 2026 &lt;https://isc.sans.edu/podcastdetail/10214&gt;",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)\",\n  \"description\": \"ISC Stormcast For Friday, December 11th, 2026 &lt;https://isc.sans.edu/podcastdetail/10214&gt;\",\n  \"datePublished\": \"2026-12-16T06:10:32.758526+00:00\",\n  \"dateModified\": \"2026-12-16T06:10:32.758526+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33606\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33606\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T06:11:16.311482+00:00"
+  },
   "news/ai-security/isc-stormcast-for-friday-december-12th-2025-https-isc-sans-edu-podcastdetail-9736": {
     "slug": "news/ai-security/isc-stormcast-for-friday-december-12th-2025-https-isc-sans-edu-podcastdetail-9736",
     "meta_description": "ISC Stormcast For Friday, December 12th, 2025",
@@ -12907,6 +12921,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-12T23:18:43.320988+00:00"
   },
+  "news/ai-security/ledger-urges-affected-users-to-move-funds-as-signing-flaw-risks-private-keys-in-8-crypto-apps": {
+    "slug": "news/ai-security/ledger-urges-affected-users-to-move-funds-as-signing-flaw-risks-private-keys-in-8-crypto-apps",
+    "meta_description": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps\",\n  \"description\": \"A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker...\",\n  \"datePublished\": \"2026-12-16T06:10:40.528742+00:00\",\n  \"dateModified\": \"2026-12-16T06:10:40.528742+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T06:11:17.546559+00:00"
+  },
   "news/ai-security/legacy-python-bootstrap-scripts-create-domain-takeover-risk-in-multiple-pypi-packages": {
     "slug": "news/ai-security/legacy-python-bootstrap-scripts-create-domain-takeover-risk-in-multiple-pypi-packages",
     "meta_description": "Nov 28, 2025 Ravie Lakshmanan Malware / Vulnerability Cybersecurity researchers have discovered vulnerable code in legacy Python packages that...",
@@ -14257,6 +14278,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Nearly 800 Malicious npm Packages Deliver Cross-Platform RAT and Infostealer\",\n  \"description\": \"A cluster of nearly 800 malicious packages has been published to the npm registry as part of a new campaign designed to deliver cross-platform...\",\n  \"datePublished\": \"2026-08-09T09:50:06.396264+00:00\",\n  \"dateModified\": \"2026-08-09T09:50:06.396264+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/08/nearly-800-malicious-npm-packages.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/08/nearly-800-malicious-npm-packages.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-08-09T09:51:17.046312+00:00"
+  },
+  "news/ai-security/nemesiiis-malware-upload-thu-dec-10th": {
+    "slug": "news/ai-security/nemesiiis-malware-upload-thu-dec-10th",
+    "meta_description": "Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday's earlier...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"NemesiIIS Malware Upload, (Thu, Dec 10th)\",\n  \"description\": \"Just saw this malware upload hit our honeypot. For the prior update, including links to the new Microsoft emergency patch, see Thursday's earlier...\",\n  \"datePublished\": \"2026-12-16T06:10:39.657716+00:00\",\n  \"dateModified\": \"2026-12-16T06:10:39.657716+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33602\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33602\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T06:11:17.137932+00:00"
   },
   "news/ai-security/nemesiis-patch-your-microsoft-iis-servers-immediately-wed-dec-9th": {
     "slug": "news/ai-security/nemesiis-patch-your-microsoft-iis-servers-immediately-wed-dec-9th",
@@ -17449,6 +17477,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The Back Door Attackers Know About — and Most Security Teams Still Haven’t Closed\",\n  \"description\": \"Every AI tool, workflow automation, and productivity app your employees connected to Google or Microsoft this year left something behind: a...\",\n  \"datePublished\": \"2026-05-05T14:15:17.186790+00:00\",\n  \"dateModified\": \"2026-05-05T14:15:17.186790+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/05/the-back-door-attackers-know-about-and.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/05/the-back-door-attackers-know-about-and.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-05-05T14:16:09.472351+00:00"
+  },
+  "news/ai-security/the-best-gift-you-can-give-this-holiday-season-a-secure-network-thu-dec-10th": {
+    "slug": "news/ai-security/the-best-gift-you-can-give-this-holiday-season-a-secure-network-thu-dec-10th",
+    "meta_description": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)\",\n  \"description\": \"Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero...\",\n  \"datePublished\": \"2026-12-16T06:10:33.613642+00:00\",\n  \"dateModified\": \"2026-12-16T06:10:33.613642+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33604\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33604\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T06:11:18.032938+00:00"
   },
   "news/ai-security/the-case-for-dynamic-ai-saas-security-as-copilots-scale": {
     "slug": "news/ai-security/the-case-for-dynamic-ai-saas-security-as-copilots-scale",

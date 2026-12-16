@@ -7,14 +7,14 @@ seo_title: "Hawaii Oversight Loop: CJC, Attorney General, SIPD"
 subtitle: "A series on the Hawaii Commission on Judicial Conduct, Attorney General, SIPD, and gaps in public oversight"
 description: "Series map of Hawaii oversight and self-investigation focused on the Hawaii Commission on Judicial Conduct, Attorney General, SIPD, and accountability gaps."
 date: 2026-02-15
-lastmod: "2026-12-14"
+lastmod: "2026-12-15"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "February 15, 2026"
-modified_display: "December 14, 2026"
+modified_display: "December 15, 2026"
 layout: "series"
 
 
@@ -55,7 +55,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2026-02-15T00:00:00Z"
-article_modified_time: "2026-12-14T00:00:00-10:00"
+article_modified_time: "2026-12-15T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Closed Loop"
@@ -104,7 +104,7 @@ structured_data_graph:
       url: "https://gtcode.com/hawaii-courts/closed-loop-oversight-failure/"
       image: "https://gtcode.com/img/ou-closed-loop-og-1200x630.jpg"
       datePublished: "2026-02-15T00:00:00Z"
-      dateModified: "2026-12-14T00:00:00-10:00"
+      dateModified: "2026-12-15T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -177,6 +177,7 @@ The series compares judicial, executive, and police oversight. Records must esta
 
 ## Read Next
 
+- [Three Favors and a Government](/hawaii-courts/three-favors-and-a-government/) asks when independent review makes private influence too expensive to pursue.
 - [Part I: The Zero Commission and the Hawaii Commission on Judicial Conduct](/hawaii-courts/zero-commission-judicial-conduct/)
 - [Part II: The Paper Bag and the Architecture of Self-Investigation](/hawaii-courts/paper-bag-self-investigation/)
 - [The Two Questions: investigative triage in the Wilson M.N. Loo matter](/hawaii-courts/two-questions-wilson-loo/)

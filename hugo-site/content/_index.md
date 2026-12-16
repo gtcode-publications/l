@@ -5,7 +5,7 @@ title: "Investigate HPD Officer Brandt and Judge Loo Now"
 linkTitle: "Hawaiʻi Accountability Archive"
 seo_title: "Investigate HPD Officer Brandt and Judge Loo Now"
 description: "HPD Officer Brandt blocked my death-threat report. Judge Wilson M. N. Loo shouted me down. I demand criminal investigations under 18 U.S.C. § 242 now."
-lastmod: "2026-12-14"
+lastmod: "2026-12-15"
 og_title: "Investigate HPD Officer Brandt and Judge Loo Now"
 og_image: "/img/ou-home-og-1200x630.jpg"
 og_image_width: 1200
@@ -41,7 +41,7 @@ structured_data_graph:
         url: https://gtcode.com/img/ou-home-og-1200x630.jpg
         width: 1200
         height: 630
-      dateModified: "2026-12-14T00:00:00-10:00"
+      dateModified: "2026-12-15T00:00:00-10:00"
       inLanguage: en-US
       isPartOf:
         '@id': https://gtcode.com/#website
@@ -121,6 +121,11 @@ hub:
         - path: "/hawaii-courts/rights-are-not-a-character-reference"
           title: "Rights Are Not a Character Reference"
           hook: "A New Jersey investigator invoked my past. Years later, I asked Hawaiʻi police and courts for protection. What did officials think my past authorized them to do?"
+    - title: "Political analysis · Three essays"
+      files:
+        - path: "/hawaii-courts/three-favors-series"
+          title: "Three Favors and a Government"
+          hook: "How far could one private preference travel on the public payroll? Three essays on the price of independence in Hawaiʻi’s courts."
   outcomes:
     - date: "November 2015–July 2017"
       body: "2017 trial"

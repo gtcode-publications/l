@@ -8,14 +8,14 @@ seo_title: "The Information Trail: 2015–2022 | Oahu Underground"
 subtitle: "An Open Investigation into the 2015–2022 Sequence"
 description: "An investigation into what participants knew during the 2015–2022 events, how information may have traveled, and which records could distinguish the explanations."
 date: 2026-10-03
-lastmod: "2026-12-13"
+lastmod: "2026-12-15"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "October 3, 2026"
-modified_display: "December 13, 2026"
+modified_display: "December 15, 2026"
 # SEO & Indexing
 canonical: "https://gtcode.com/hawaii-courts/information-trail-2015-2022/"
 aliases:
@@ -51,7 +51,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2026-10-03T00:00:00Z"
-article_modified_time: "2026-12-13T00:00:00-10:00"
+article_modified_time: "2026-12-15T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Open Investigation"
@@ -98,7 +98,7 @@ structured_data_graph:
       description: "An investigation into what participants knew during the 2015–2022 events, how information may have traveled, and which records could distinguish the explanations."
       image: "https://gtcode.com/img/ou-information-trail-chronology-og-1200x630.jpg"
       datePublished: "2026-10-03T00:00:00Z"
-      dateModified: "2026-12-13T00:00:00-10:00"
+      dateModified: "2026-12-15T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -328,6 +328,8 @@ A job title or professional history can suggest where to look for information. E
 ---
 
 ## Part IV — Later Events: H0–H4
+
+*Related analysis · [The Favors Nobody Has to Ask For](/hawaii-courts/the-favors-nobody-has-to-ask-for/) asks how an event can change the interests of the people who witness it, whatever their earlier relationship.*
 
 The later events include assault complaints, TRO handling, HPD report numbers 22-353421 and 22-365099, the desk-sergeant exchange, an undated detective call I recall as after the PaaLaa Road incident, the December 2, 2022 Wilson Loo hearing, and the later attempt to put the Hartmann threat into an HPD record.
 

@@ -9,7 +9,7 @@ title: "Hawaii Courts Accountability Files"
 seo_title: "Hawaii Courts Accountability Files | Oahu Underground"
 description: "A records-first hub for the Wilson Loo review path, sealed audio, attempted record preservation, HRPC 8.3(b), and Hawaii court oversight context."
 date: 2026-05-14
-lastmod: "2026-12-14"
+lastmod: "2026-12-15"
 type: "investigation"
 layout: "list"
 canonical: "https://gtcode.com/hawaii-courts/"
@@ -62,7 +62,7 @@ structured_data_graph:
   name: "Hawaii Courts Accountability Files"
   description: "A records-first hub for the Wilson Loo review path, sealed audio, attempted record preservation, HRPC 8.3(b), and Hawaii court oversight context."
   inLanguage: "en"
-  dateModified: "2026-12-14T00:00:00-10:00"
+  dateModified: "2026-12-15T00:00:00-10:00"
 
 standards_eyebrow: "Legal Audit Route"
 standards_title: "Hawaii Courts Portfolio"
@@ -120,11 +120,17 @@ portfolio_sections:
     description: "What participants knew, how information may have traveled, and which records could test the explanations."
     pages:
       - "/hawaii-courts/information-trail-2015-2022"
+  - id: "three-favors"
+    eyebrow: "Political analysis"
+    title: "The price of institutional independence"
+    description: "Three essays ask how much influence a private interest would have to exercise before the ordinary work of government carried it the rest of the way."
+    pages:
+      - "/hawaii-courts/three-favors-series"
 
 grid_eyebrow: "Additional Files"
 grid_title: "Hawaii Courts Files"
 grid_description: "Any remaining files in this silo are shown here without crossing into other research portfolios."
-modified_display: "December 14, 2026"
+modified_display: "December 15, 2026"
 ---
 ## Primary Event Accounts
 
