@@ -277,7 +277,7 @@ If the independent practice does disappear, the loss reaches the hiring partner'
 
 People defer to expertise. They also defer to men who make disagreement expensive. Sometimes the people paying that price get together and put a stop to it.[^11] In a study of 131 firms, sales performance counted heavily toward promotion even when other qualities better predicted managerial success.[^12]
 
-Suppose a supervisor gets promoted for keeping complaints down. I'd interview the people who quit and check the work against independent findings. Did he correct mistakes or make it expensive to mention them? How many decisions elsewhere depend on his word?
+Suppose a supervisor gets promoted for keeping complaints down. I'd interview the people who quit and check the work against independent findings. Did he correct mistakes or make it expensive to mention them? Before his promotion he could discourage a caller. How many offices now take his word for what the caller said?
 
 Then I'd ask for the next promotion form. If he put low complaint counts on it, he can get his way in offices he's never visited. A hiring partner can just as easily put a premium on finding errors and give an independent investigator a living again.
 
@@ -301,9 +301,9 @@ A defendant could have a choice of half a dozen investigators, every one of them
 
 John Knight and Nancy Leveson tested 27 independently developed versions of a program written to the same specification. The programs failed together more often than independence would predict.[^13] Engineering has its own expensive history of mistaking the confidence of an organization for a property of its work.[^14]
 
-When three offices concur, we've established the independence of the letterheads. Now take away the source they all relied on.
+When three offices concur, we've established the independence of the letterheads. If their common source is wrong, which of the three can find out?
 
-In my police file, take away the abbreviated entry. Who can still reconstruct the call? At my hearing, give every examiner his own copy of the audio. An independent copy solves the problem of losing the audio. A thousand copies still give you the same view of the bench.
+Who can reconstruct my call to HPD without relying on the abbreviated entry? An independent copy of my hearing audio solves the problem of losing the audio. A thousand copies still give you the same view of the bench.
 
 NASA distinguishes verification, checking work against its requirements, from validation, testing whether the result serves its intended use.[^15] Apply both tests to a referral. A rule requiring prompt delivery of a complaint protects the citizen. A dated receipt can prove delivery. Now suppose every office has a receipt for sending the complaint somewhere else.
 
@@ -329,7 +329,7 @@ These are powers I'd pay for. Each has to be available to the man with a hearing
 | Secure court records | Seek lawful access and interview witnesses separately | Remove the participants' joint explanation. What can still be established? |
 | Review deadlines | Pause an action pending a prompt outside decision | Can the second office act over the first's objection? Who can review the pause? |
 
-The serious objection to small units is local loyalty. The people who know enough to catch an abuse may be the people who can least afford to mention it. Pranab Bardhan and Dilip Mookherjee's comparison of local and national capture gives no automatic advantage to either scale. In Benjamin Olken's randomized study of Indonesian road projects, raising the announced probability of government audit from four percent to certainty reduced estimated missing expenditures by about eight percentage points. Greater community participation had much less effect overall.[^18]
+The serious objection to small units is local loyalty. The people who know enough to catch an abuse may be the people who can least afford to mention it. The bar knows enough to ask a witness how he knows the parties. Who checks the bar's work when everybody knows everybody? Pranab Bardhan and Dilip Mookherjee's comparison of local and national capture gives no automatic advantage to either scale. In Benjamin Olken's randomized study of Indonesian road projects, raising the announced probability of government audit from four percent to certainty reduced estimated missing expenditures by about eight percentage points. Greater community participation had much less effect overall.[^18]
 
 Give one outside examiner exclusive power over every challenge and the next patron knows exactly where to concentrate his attention.
 
@@ -346,6 +346,8 @@ Cutting the number of favors in half needn't cut the price in half. The one pers
 An investigator who can get to the witnesses while they still remember can spoil the return on spending early. A prosecutor with independent authority to strike the departure condition before the defendant has to choose can spoil the return on waiting. I'd want both. A man who can check the file but can't stop the deal may deliver an excellent report to the defendant's forwarding address. Even a favor spent restricting one review buys little if another examiner can still get the evidence and act on it.
 
 There's still the matter of the bill. A safeguard that takes his last dollar or requires him to leave Hawaiʻi may cost the patron nothing at all.
+
+The prosperity of the legal profession would be a splendid measure of our success if we'd established the courts to maintain a legal profession.
 
 I wanted a threat investigated, a chance to present my evidence and the freedom to stay in my home. Every office may be able to account for its share of the work. Which one has to account for the result?
 

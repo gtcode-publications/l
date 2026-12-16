@@ -120,7 +120,7 @@ Suppose a lawyer sees an official he despises do something the lawyer has a duty
 
 Getting from my seat in the courtroom to that hypothetical takes some doing. A lawyer can look straight at a judge and miss a gesture. He can see it and honestly disagree with me about what it meant.
 
-Under Hawaiʻi's Rule 8.3(b), a lawyer who actually knows a judge committed a judicial conduct violation raising a substantial question about the judge's fitness for office must inform the appropriate authority. Knowledge can be inferred from circumstances. Rule 8.3(c) exempts information protected by Rule 1.6 and information learned through participation in the Attorneys and Judges Assistance Program. Seeing something in open court doesn't by itself dispose of confidentiality.[^1]
+Subject to [Rule 8.3(c)'s exceptions](/hawaii-courts/reporting-duty-hrpc-8-3b/), a lawyer who actually knows of a judicial conduct violation raising a substantial question about the judge's fitness for office must inform the appropriate authority. Even in open court, confidentiality can matter.[^1]
 
 The same view of the bench can lead to quite different professional histories.
 
@@ -137,9 +137,13 @@ In my hypothetical, suppose the lawyer made a note of what he saw. The judge doe
 
 A lawyer who thinks the judge remembers that conversation may take pains to spare him a difficult interview. The judge may have forgotten it before lunch. I'd want to know what each could establish, what each thought the other could establish and what either actually did for the other. A man can do a considerable kindness for a colleague on the strength of a perfectly imaginary danger to himself.
 
-Two people can disagree bitterly about what happened and agree entirely about which questions they'd prefer nobody asked. Who gets to choose the questions?
+Two people can disagree bitterly about what happened and agree entirely about which questions they'd prefer nobody asked.
+
+There's a constituency for limited government that rarely gets invited to speak at the convention.
 
 ## Who sets the limits of the inquiry?
+
+Who gets to choose the questions?
 
 The sound can test my account of the interruption. On an audio recording, a judge silently shaking his head and a judge sitting perfectly still can turn in identical performances. **What result would count against me?** A witness with a clear view who gives a credible independent account contradicting mine. I'd like to know who went looking for one.
 
@@ -272,7 +276,7 @@ Who at the Commission tried to get that second account while Loo was still on th
 
 [Part III](/hawaii-courts/three-favors-and-a-government/) · Why spend a favor getting a man to do something he's already anxious to do for himself?
 
-[^1]: [The Lawyer in the Room](/hawaii-courts/lawyer-in-the-room-bosko-petricevic/) and [The Reporting Duty](/hawaii-courts/reporting-duty-hrpc-8-3b/) address actual knowledge, seriousness and confidentiality under [Hawaiʻi Rules 3.3 and 8.3](https://www.courts.state.hi.us/wp-content/uploads/2024/09/hrpcond_ada.htm).
+[^1]: Hawaiʻi Rule 8.3(b) requires actual knowledge, which may be inferred from circumstances. Rule 8.3(c) exempts information protected by Rule 1.6 and information gained through participation in the Attorneys and Judges Assistance Program. [The Lawyer in the Room](/hawaii-courts/lawyer-in-the-room-bosko-petricevic/) and [The Reporting Duty](/hawaii-courts/reporting-duty-hrpc-8-3b/) address actual knowledge, seriousness and confidentiality under [Hawaiʻi Rules 3.3 and 8.3](https://www.courts.state.hi.us/wp-content/uploads/2024/09/hrpcond_ada.htm).
 [^2]: Peter Bachrach and Morton S. Baratz, [“Two Faces of Power”](https://doi.org/10.2307/1952796) (1962) and Jonathan Fox, [“The Uncertain Relationship Between Transparency and Accountability”](https://escholarship.org/uc/item/8c25c3z4) (2007).
 [^3]: [NASA, Independent Verification and Validation Overview](https://www.nasa.gov/ivv-overview/), on separation of technical assessment, control of scope and control of funds. The comparison tests the design of an inquiry. It imposes no legal duty on the Commission.
 [^4]: Cécile Aubert, Patrick Rey and William E. Kovacic, [“The Impact of Leniency and Whistle-Blowing Programs on Cartels”](https://www.ftc.gov/system/files/documents/public_statements/418011/2006leniency.pdf) (2006). The timing model here is my own.

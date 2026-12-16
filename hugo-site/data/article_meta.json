@@ -6481,6 +6481,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-03T22:20:33.435905+00:00"
   },
+  "news/ai-security/authorities-dismantle-chaos-ransomware-infrastructure": {
+    "slug": "news/ai-security/authorities-dismantle-chaos-ransomware-infrastructure",
+    "meta_description": "German police this week announced that they have dismantled the infrastructure behind the Chaos ransomware operation. Likely active since February...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Authorities Dismantle Chaos Ransomware Infrastructure\",\n  \"description\": \"German police this week announced that they have dismantled the infrastructure behind the Chaos ransomware operation. Likely active since February...\",\n  \"datePublished\": \"2026-12-16T19:35:00.017873+00:00\",\n  \"dateModified\": \"2026-12-16T19:35:00.017873+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure\"\n  },\n  \"url\": \"https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:35:42.647682+00:00"
+  },
   "news/ai-security/authorities-disrupt-socksescort-proxy-botnet-exploiting-369000-ips-across-163-countries": {
     "slug": "news/ai-security/authorities-disrupt-socksescort-proxy-botnet-exploiting-369000-ips-across-163-countries",
     "meta_description": "A court-authorized international law enforcement operation has dismantled a criminal proxy service named SocksEscort that enslaved thousands of...",
@@ -9869,6 +9876,13 @@
     "agent_callout": "",
     "generated_at": "2026-05-14T22:14:49.178071+00:00"
   },
+  "news/ai-security/github-confirms-customer-data-stolen-in-may-cyberattack": {
+    "slug": "news/ai-security/github-confirms-customer-data-stolen-in-may-cyberattack",
+    "meta_description": "GitHub on Thursday announced that it has notified enterprise customers whose information was compromised in a cyberattack that came to light in...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"GitHub Confirms Customer Data Stolen in May Cyberattack\",\n  \"description\": \"GitHub on Thursday announced that it has notified enterprise customers whose information was compromised in a cyberattack that came to light in...\",\n  \"datePublished\": \"2026-12-16T19:34:59.360833+00:00\",\n  \"dateModified\": \"2026-12-16T19:34:59.360833+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack\"\n  },\n  \"url\": \"https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:35:43.229744+00:00"
+  },
   "news/ai-security/github-tightens-npm-publishing-after-flaw-left-1500-packages-vulnerable-to-hijacking": {
     "slug": "news/ai-security/github-tightens-npm-publishing-after-flaw-left-1500-packages-vulnerable-to-hijacking",
     "meta_description": "GitHub has taken the step of expiring unvalidated npm trusted publishing configurations 48 hours after creation after researchers found that it...",
@@ -10926,6 +10940,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-06T21:51:30.361903+00:00"
   },
+  "news/ai-security/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption": {
+    "slug": "news/ai-security/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption",
+    "meta_description": "IBM (NYSE: IBM) is looking to capitalize on both sides of the quantum computing revolution, investing billions of dollars in developing...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption\",\n  \"description\": \"IBM (NYSE: IBM) is looking to capitalize on both sides of the quantum computing revolution, investing billions of dollars in developing...\",\n  \"datePublished\": \"2026-12-16T19:34:58.953511+00:00\",\n  \"dateModified\": \"2026-12-16T19:34:58.953511+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption\"\n  },\n  \"url\": \"https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:35:41.357428+00:00"
+  },
   "news/ai-security/ibm-warns-of-critical-api-connect-bug-allowing-remote-authentication-bypass": {
     "slug": "news/ai-security/ibm-warns-of-critical-api-connect-bug-allowing-remote-authentication-bypass",
     "meta_description": "Dec 31, 2026 Ravie Lakshmanan API Security / Vulnerability IBM has disclosed details of a critical security flaw in API Connect that could allow...",
@@ -10988,6 +11009,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"In Other News: AI Used in Korean Bank Breaches, Poem-Guided Botnet, Empire Admin Gets 40 Years\",\n  \"description\": \"Noteworthy stories that might have slipped under the radar: Tensorlake npm SDK compromised, Empire Market co-founder gets 40 years, exposed NVIDIA...\",\n  \"datePublished\": \"2026-10-10T20:20:41.253392+00:00\",\n  \"dateModified\": \"2026-10-10T20:20:41.253392+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/in-other-news-ai-used-in-korean-bank-breaches-poem-guided-botnet-empire-admin-gets-40-years\"\n  },\n  \"url\": \"https://www.securityweek.com/in-other-news-ai-used-in-korean-bank-breaches-poem-guided-botnet-empire-admin-gets-40-years\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-10T20:21:28.909785+00:00"
+  },
+  "news/ai-security/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban": {
+    "slug": "news/ai-security/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban",
+    "meta_description": "Not every important security story gets its own article. SecurityWeek’s weekly cybersecurity news roundup fills that gap with brief summaries of...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban\",\n  \"description\": \"Not every important security story gets its own article. SecurityWeek’s weekly cybersecurity news roundup fills that gap with brief summaries of...\",\n  \"datePublished\": \"2026-12-16T19:34:57.997452+00:00\",\n  \"dateModified\": \"2026-12-16T19:34:57.997452+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban\"\n  },\n  \"url\": \"https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:35:41.987396+00:00"
   },
   "news/ai-security/in-other-news-new-cisa-director-nominee-connected-car-hacking-baker-tilly-data-breach": {
     "slug": "news/ai-security/in-other-news-new-cisa-director-nominee-connected-car-hacking-baker-tilly-data-breach",
@@ -20166,6 +20194,13 @@
     "agent_callout": "",
     "generated_at": "2026-06-11T02:01:10.610405+00:00"
   },
+  "news/ai-security/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time": {
+    "slug": "news/ai-security/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time",
+    "meta_description": "Many board members can tell you how much their organizations spend on cybersecurity. Fewer can tell you how long the business can keep operating...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?\",\n  \"description\": \"Many board members can tell you how much their organizations spend on cybersecurity. Fewer can tell you how long the business can keep operating...\",\n  \"datePublished\": \"2026-12-16T19:34:58.540922+00:00\",\n  \"dateModified\": \"2026-12-16T19:34:58.540922+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time\"\n  },\n  \"url\": \"https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:35:40.539820+00:00"
+  },
   "news/ai-security/your-digital-footprint-can-lead-right-to-your-front-door": {
     "slug": "news/ai-security/your-digital-footprint-can-lead-right-to-your-front-door",
     "meta_description": "Jan 16, 2026 The Hacker News Privacy / Data Protection You lock your doors at night. You avoid sketchy phone calls. You're careful about what you...",
@@ -22931,6 +22966,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-15T02:41:23.278523+00:00"
   },
+  "news/comp-journalism/journalists-go-from-collaboration-to-collective-action": {
+    "slug": "news/comp-journalism/journalists-go-from-collaboration-to-collective-action",
+    "meta_description": "Collaborative journalism, once considered radical, has become a mainstay of the global media landscape. The model of different newsrooms sharing...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Journalists go from collaboration to collective action\",\n  \"description\": \"Collaborative journalism, once considered radical, has become a mainstay of the global media landscape. The model of different newsrooms sharing...\",\n  \"datePublished\": \"2026-12-16T19:35:33.099048+00:00\",\n  \"dateModified\": \"2026-12-16T19:35:33.099048+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/journalists-go-from-collaboration-to-collective-action\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/journalists-go-from-collaboration-to-collective-action\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:35:45.870652+00:00"
+  },
   "news/comp-journalism/journalists-stop-treating-democratic-backsliding-as-a-spectator-sport": {
     "slug": "news/comp-journalism/journalists-stop-treating-democratic-backsliding-as-a-spectator-sport",
     "meta_description": "Scholars like me have long criticized the press’ reliance on game-framing the news: pitting left against right, reducing policy debates to a...",
@@ -24478,6 +24520,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-18T22:16:13.884663+00:00"
   },
+  "news/comp-journalism/publishers-can-band-together-in-the-ai-mediated-information-universe-and-win": {
+    "slug": "news/comp-journalism/publishers-can-band-together-in-the-ai-mediated-information-universe-and-win",
+    "meta_description": "This year, publishers watched helplessly as their user numbers leaked into the AI-mediated information universe. Next year, they’ll have a chance...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Publishers can band together in the AI-mediated information universe — and win\",\n  \"description\": \"This year, publishers watched helplessly as their user numbers leaked into the AI-mediated information universe. Next year, they’ll have a chance...\",\n  \"datePublished\": \"2026-12-16T19:35:32.570933+00:00\",\n  \"dateModified\": \"2026-12-16T19:35:32.570933+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/publishers-can-band-together-in-the-ai-mediated-information-universe-and-win\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/publishers-can-band-together-in-the-ai-mediated-information-universe-and-win\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:35:43.737873+00:00"
+  },
   "news/comp-journalism/publishers-dont-just-need-more-traffic-they-need-a-loyalty-system": {
     "slug": "news/comp-journalism/publishers-dont-just-need-more-traffic-they-need-a-loyalty-system",
     "meta_description": "Audience engagement strategy for publishers As search, social, and AI reshape discovery, publishers need to move beyond acquisition and design an...",
@@ -25318,6 +25367,13 @@
     "agent_callout": "",
     "generated_at": "2026-05-14T20:41:00.074535+00:00"
   },
+  "news/comp-journalism/the-job-ai-cant-take-local-reporter": {
+    "slug": "news/comp-journalism/the-job-ai-cant-take-local-reporter",
+    "meta_description": "Journalists are professional skeptics. That’s what makes us good at our jobs — yet also what’s made us so bad at change. When the internet...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The job AI can’t take: local reporter\",\n  \"description\": \"Journalists are professional skeptics. That’s what makes us good at our jobs — yet also what’s made us so bad at change. When the internet...\",\n  \"datePublished\": \"2026-12-16T19:35:31.342743+00:00\",\n  \"dateModified\": \"2026-12-16T19:35:31.342743+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-job-ai-cant-take-local-reporter\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-job-ai-cant-take-local-reporter\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:35:45.068756+00:00"
+  },
   "news/comp-journalism/the-less-lethal-weapons-used-by-the-dhs": {
     "slug": "news/comp-journalism/the-less-lethal-weapons-used-by-the-dhs",
     "meta_description": "To stay up to date on our latest investigations, join Bellingcat’s WhatsApp channel here . Federal agents have frequently used so-called...",
@@ -25338,6 +25394,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The ‘Lost’ Villages of Myanmar’s Rakhine\",\n  \"description\": \"A “river of blood” was how one survivor described the scene in western Myanmar. “I saw shooting. I saw mass killing.” Another told the UN High...\",\n  \"datePublished\": \"2026-06-04T03:26:08.667550+00:00\",\n  \"dateModified\": \"2026-06-04T03:26:08.667550+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.bellingcat.com/news/2026/05/27/the-lost-villages-of-myanmars-rakhine\"\n  },\n  \"url\": \"https://www.bellingcat.com/news/2026/05/27/the-lost-villages-of-myanmars-rakhine\"\n}",
     "agent_callout": "",
     "generated_at": "2026-06-04T03:26:26.295900+00:00"
+  },
+  "news/comp-journalism/the-market-beyond-media": {
+    "slug": "news/comp-journalism/the-market-beyond-media",
+    "meta_description": "Ask almost anyone in media how they’re feeling about business and you’ll hear a predominant narrative: we’re screwed. Yet I’m of the opinion that...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The market beyond media\",\n  \"description\": \"Ask almost anyone in media how they’re feeling about business and you’ll hear a predominant narrative: we’re screwed. Yet I’m of the opinion that...\",\n  \"datePublished\": \"2026-12-16T19:35:32.047877+00:00\",\n  \"dateModified\": \"2026-12-16T19:35:32.047877+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-market-beyond-media\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-market-beyond-media\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:35:44.478553+00:00"
   },
   "news/comp-journalism/the-minnesota-star-tribune-will-cut-15-of-its-staff-and-may-become-a-nonprofit": {
     "slug": "news/comp-journalism/the-minnesota-star-tribune-will-cut-15-of-its-staff-and-may-become-a-nonprofit",
@@ -25513,6 +25576,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The year we move from insight to intelligence\",\n  \"description\": \"The last fifteen years have seen an admirable progression in newsrooms from paying lip service to ‘data’ to forming, growing, and embedding...\",\n  \"datePublished\": \"2026-12-15T00:01:58.141987+00:00\",\n  \"dateModified\": \"2026-12-15T00:01:58.141987+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-year-we-move-from-insight-to-intelligence\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-year-we-move-from-insight-to-intelligence\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-15T00:02:07.835098+00:00"
+  },
+  "news/comp-journalism/there-will-be-big-news-about-publishers-and-ai": {
+    "slug": "news/comp-journalism/there-will-be-big-news-about-publishers-and-ai",
+    "meta_description": "Set aside, for a moment, the rogue agents. The supercharged hackers. The hulking, humming data centers. The slop. The killer drones.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"There will be big news about publishers and AI\",\n  \"description\": \"Set aside, for a moment, the rogue agents. The supercharged hackers. The hulking, humming data centers. The slop. The killer drones.\",\n  \"datePublished\": \"2026-12-16T19:35:33.578627+00:00\",\n  \"dateModified\": \"2026-12-16T19:35:33.578627+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/there-will-be-big-news-about-publishers-and-ai\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/there-will-be-big-news-about-publishers-and-ai\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-16T19:35:46.379113+00:00"
   },
   "news/comp-journalism/these-16-new-journalism-jobs-could-help-publishers-future-proof-their-newsrooms": {
     "slug": "news/comp-journalism/these-16-new-journalism-jobs-could-help-publishers-future-proof-their-newsrooms",
