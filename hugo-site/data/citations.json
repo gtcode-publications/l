@@ -666,7 +666,7 @@
     "author_family": "Lono",
     "author_given": "Ekewaka",
     "date": "2026-12-15",
-    "lastmod": "2026-12-15",
+    "lastmod": "2026-12-16",
     "abstract": "Three essays on how cooperation can make independent judgment harder to obtain, from choosing a defense lawyer to challenging a public decision without leaving home.",
     "canonical": "https://gtcode.com/hawaii-courts/three-favors-series/",
     "section": "investigation",
@@ -691,7 +691,7 @@
     "repo_url": "https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/three-favors-series",
     "license_url": "https://gtcode.com/policies/content-use/",
     "bibtex_key": "lono2026threefavorsseries",
-    "bibtex": "@article{lono2026threefavorsseries,\n  author  = {Lono, Ekewaka},\n  title   = {Three Favors and a Government},\n  journal = {GTCode.com Investigations},\n  year    = {2026},\n  month   = dec,\n  url     = {https://gtcode.com/hawaii-courts/three-favors-series/},\n  note    = {Archived at \\url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/three-favors-series}}\n}",
+    "bibtex": "@article{lono2026threefavorsseries,\n  author  = {Lono, Ekewaka},\n  title   = {Three Favors and a Government},\n  journal = {GTCode.com Investigations},\n  year    = {2026},\n  month   = dec,\n  url     = {https://gtcode.com/hawaii-courts/three-favors-series/},\n  note    = {Last modified 2026-12-16; Archived at \\url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/three-favors-series}}\n}",
     "apa": "Lono, E. (2026, December 15). Three Favors and a Government. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/three-favors-series/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/three-favors-series)",
     "chicago": "Ekewaka Lono. \"Three Favors and a Government.\" *GTCode.com Investigations*, December 15, 2026. https://gtcode.com/hawaii-courts/three-favors-series/. Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/three-favors-series."
   },

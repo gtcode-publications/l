@@ -12,7 +12,7 @@ card_summary: Three essays on how cooperation can make independent judgment hard
 summary: Three essays on how cooperation can make independent judgment harder to obtain, from choosing a defense lawyer to challenging a public
   decision without leaving home.
 date: '2026-12-15'
-lastmod: '2026-12-15'
+lastmod: '2026-12-16'
 publishDate: '2026-12-15'
 author: Ekewaka Lono
 type: investigation
@@ -20,7 +20,7 @@ portfolio_key: hawaii-courts
 portfolio_label: Hawaii Courts
 portfolio_index: /hawaii-courts/
 published_display: December 15, 2026
-modified_display: December 15, 2026
+modified_display: December 16, 2026
 canonical: https://gtcode.com/hawaii-courts/three-favors-series/
 robots: index, follow, max-image-preview:large
 meta_keywords:
@@ -47,7 +47,7 @@ og_image_alt: A blindfolded figure holds three gold threads connected to the mac
 og_type: article
 article_author: https://gtcode.com/about/
 article_published_time: '2026-12-15T00:00:00-10:00'
-article_modified_time: '2026-12-15T00:00:00-10:00'
+article_modified_time: '2026-12-16T00:00:00-10:00'
 article_section: Hawaii Courts
 article_tags:
 - Three Favors and a Government
@@ -89,7 +89,7 @@ structured_data_graph:
     url: https://gtcode.com/hawaii-courts/three-favors-series/
     image: https://gtcode.com/img/ou-favors-3-og-1200x630.jpg
     datePublished: '2026-12-15T00:00:00-10:00'
-    dateModified: '2026-12-15T00:00:00-10:00'
+    dateModified: '2026-12-16T00:00:00-10:00'
     author:
       '@type': Person
       name: Ekewaka Lono
@@ -105,7 +105,7 @@ structured_data_graph:
 ---
 > “You could go on and on.”
 
-That's how I remember Judge Wilson Loo putting it when he cut me off. So I will.
+That's how I remember Judge [Wilson M N Loo](https://www.avvo.com/attorneys/wilson-loo-4246144.html) putting it when he cut me off. So I will.
 
 The [courtroom account](/hawaii-courts/the-nod-visual-allegation/) gives the words I tried to get onto the recording and the interruption I reported. What follows is a longer answer to a different question. How much of a government would somebody have to influence to put its power at the disposal of a private interest?
 

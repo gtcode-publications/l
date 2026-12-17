@@ -11696,6 +11696,13 @@
     "agent_callout": "",
     "generated_at": "2026-09-22T04:27:28.221416+00:00"
   },
+  "news/ai-security/isc-stormcast-for-monday-december-14th-2026-https-isc-sans-edu-podcastdetail-10216-mon-dec-14th": {
+    "slug": "news/ai-security/isc-stormcast-for-monday-december-14th-2026-https-isc-sans-edu-podcastdetail-10216-mon-dec-14th",
+    "meta_description": "ISC Stormcast For Monday, December 14th, 2026 &lt;https://isc.sans.edu/podcastdetail/10216&gt;",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)\",\n  \"description\": \"ISC Stormcast For Monday, December 14th, 2026 &lt;https://isc.sans.edu/podcastdetail/10216&gt;\",\n  \"datePublished\": \"2026-12-17T00:28:14.830085+00:00\",\n  \"dateModified\": \"2026-12-17T00:28:14.830085+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33620\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33620\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T00:28:50.824900+00:00"
+  },
   "news/ai-security/isc-stormcast-for-monday-december-15th-2025-https-isc-sans-edu-podcastdetail-9738": {
     "slug": "news/ai-security/isc-stormcast-for-monday-december-15th-2025-https-isc-sans-edu-podcastdetail-9738",
     "meta_description": "ISC Stormcast For Monday, December 15th, 2025",
@@ -13648,6 +13655,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Microsoft 365 Android Apps Let Any App Steal Account Tokens via Leftover Debug Flag\",\n  \"description\": \"Swati Khandelwal Jun 03, 2026 Vulnerability / Mobile Security A development flag left switched on in production builds of several Microsoft 365...\",\n  \"datePublished\": \"2026-06-09T02:58:23.638750+00:00\",\n  \"dateModified\": \"2026-06-09T02:58:23.638750+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/06/microsoft-365-android-apps-let-any-app.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/06/microsoft-365-android-apps-let-any-app.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-06-09T02:59:19.604936+00:00"
+  },
+  "news/ai-security/microsoft-365-flaw-let-attackers-spoof-over-100-brands-and-bypass-email-authentication": {
+    "slug": "news/ai-security/microsoft-365-flaw-let-attackers-spoof-over-100-brands-and-bypass-email-authentication",
+    "meta_description": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication\",\n  \"description\": \"Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious...\",\n  \"datePublished\": \"2026-12-17T00:28:15.470577+00:00\",\n  \"dateModified\": \"2026-12-17T00:28:15.470577+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T00:28:51.291631+00:00"
   },
   "news/ai-security/microsoft-365-outage-disrupts-outlook-exchange-online-and-teams": {
     "slug": "news/ai-security/microsoft-365-outage-disrupts-outlook-exchange-online-and-teams",
@@ -15784,6 +15798,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-07T01:32:24.389775+00:00"
   },
+  "news/ai-security/police-seize-over-300-servers-and-domains-eur3-million-in-akira-ransomware-takedown": {
+    "slug": "news/ai-security/police-seize-over-300-servers-and-domains-eur3-million-in-akira-ransomware-takedown",
+    "meta_description": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira , a notorious ransomware...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown\",\n  \"description\": \"An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira , a notorious ransomware...\",\n  \"datePublished\": \"2026-12-17T00:28:15.864691+00:00\",\n  \"dateModified\": \"2026-12-17T00:28:15.864691+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T00:28:52.722513+00:00"
+  },
   "news/ai-security/policy-and-disclosure-2025-edition": {
     "slug": "news/ai-security/policy-and-disclosure-2025-edition",
     "meta_description": "Posted by Tim Willis, Google Project Zero In 2021, we updated our vulnerability disclosure policy to the current \"90+30\" model.",
@@ -16134,6 +16155,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-07T04:42:49.975932+00:00"
   },
+  "news/ai-security/recap-microsoft-iis-0-day-iphone-spyware-crypto-wallet-implants-fake-ai-tools-and-more": {
+    "slug": "news/ai-security/recap-microsoft-iis-0-day-iphone-spyware-crypto-wallet-implants-fake-ai-tools-and-more",
+    "meta_description": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More\",\n  \"description\": \"A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own...\",\n  \"datePublished\": \"2026-12-17T00:28:16.264163+00:00\",\n  \"dateModified\": \"2026-12-17T00:28:16.264163+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T00:28:51.743975+00:00"
+  },
   "news/ai-security/recent-outages-have-economic-causes": {
     "slug": "news/ai-security/recent-outages-have-economic-causes",
     "meta_description": "This essay originally appeared in The Guardian . It’s an expanded version of the one I posted as “ We Get the Infrastructure We Pay For .",
@@ -16252,6 +16280,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Researchers Find Serious AI Bugs Exposing Meta, Nvidia, and Microsoft Inference Frameworks\",\n  \"description\": \"Cybersecurity researchers have uncovered critical remote code execution vulnerabilities impacting major artificial intelligence (AI) inference engines, including those from Meta, Nvidia, Microsoft, and open-source PyTorch projects such as vLLM and SGLang.\",\n  \"datePublished\": \"2025-11-14T16:15:52Z\",\n  \"dateModified\": \"2025-11-14T16:15:52Z\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"\"\n    }\n  },\n  \"mainEntityOfPage\": \"https://thehackernews.com/2025/11/researchers-find-serious-ai-bugs.html\",\n  \"sameAs\": \"https://thehackernews.com/2025/11/researchers-find-serious-ai-bugs.html\"\n}",
     "agent_callout": "",
     "generated_at": "2025-11-14T16:16:29.204511+00:00"
+  },
+  "news/ai-security/researchers-identify-kryptos-logic-as-supplier-of-zero-days-used-in-predator-spyware-attacks": {
+    "slug": "news/ai-security/researchers-identify-kryptos-logic-as-supplier-of-zero-days-used-in-predator-spyware-attacks",
+    "meta_description": "Kryptos Logic , a U.S. security company, supplied the zero-day exploits that Intellexa 's Predator spyware used to break into phones from at least...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks\",\n  \"description\": \"Kryptos Logic , a U.S. security company, supplied the zero-day exploits that Intellexa 's Predator spyware used to break into phones from at least...\",\n  \"datePublished\": \"2026-12-17T00:28:16.620765+00:00\",\n  \"dateModified\": \"2026-12-17T00:28:16.620765+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T00:28:52.245701+00:00"
   },
   "news/ai-security/researchers-null-route-over-550-kimwolf-and-aisuru-botnet-command-servers": {
     "slug": "news/ai-security/researchers-null-route-over-550-kimwolf-and-aisuru-botnet-command-servers",
