@@ -272,6 +272,13 @@
     "agent_callout": "",
     "generated_at": "2026-06-10T03:43:17.903407+00:00"
   },
+  "news/ai-research/adding-segmentation-and-text-free-pointing-to-vllm-for-molmo-3": {
+    "slug": "news/ai-research/adding-segmentation-and-text-free-pointing-to-vllm-for-molmo-3",
+    "meta_description": "📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin [](https://www.datocms-assets.com/64837/1797437069-molmo3-vllm-six-steps-cover.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Adding segmentation and text-free pointing to vLLM for Molmo 3\",\n  \"description\": \"📄 Tech Report | 🤗 Models and data | 💻 vLLM plugin [](https://www.datocms-assets.com/64837/1797437069-molmo3-vllm-six-steps-cover.\",\n  \"datePublished\": \"2026-12-17T23:49:39.143332+00:00\",\n  \"dateModified\": \"2026-12-17T23:49:39.143332+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/allenai/molmo3-vllm\"\n  },\n  \"url\": \"https://huggingface.co/blog/allenai/molmo3-vllm\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T23:50:05.441199+00:00"
+  },
   "news/ai-research/advancing-frontier-cyber-defense-with-gemini-titanium": {
     "slug": "news/ai-research/advancing-frontier-cyber-defense-with-gemini-titanium",
     "meta_description": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense. The world has seen a surge in AI-assisted...",
@@ -1329,6 +1336,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-03T05:02:06.477493+00:00"
   },
+  "news/ai-research/fine-tuning-nvidia-nemotron-3-5-decision-for-model-handoff-in-agents": {
+    "slug": "news/ai-research/fine-tuning-nvidia-nemotron-3-5-decision-for-model-handoff-in-agents",
+    "meta_description": "[](https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/H0GgexWE8-tqMR2i2O2Lp.png) We fine-tuned Nemotron 3.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents\",\n  \"description\": \"[](https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/H0GgexWE8-tqMR2i2O2Lp.png) We fine-tuned Nemotron 3.\",\n  \"datePublished\": \"2026-12-17T23:49:38.433786+00:00\",\n  \"dateModified\": \"2026-12-17T23:49:38.433786+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/nvidia/nemotron-decide-handoff\"\n  },\n  \"url\": \"https://huggingface.co/blog/nvidia/nemotron-decide-handoff\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T23:50:07.408132+00:00"
+  },
   "news/ai-research/finite-difference-flow-optimization-rl-post-training-for-flow-based-image-generators": {
     "slug": "news/ai-research/finite-difference-flow-optimization-rl-post-training-for-flow-based-image-generators",
     "meta_description": "This post originally appeared on David McAllister's blog . Epoch 0 Epoch 50 Results from before and after our human preference RL post-training.",
@@ -1685,6 +1699,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Granite Speech 5.0: Transcribe, Translate, and Attribute more Accurately and Faster\",\n  \"description\": \"We're excited to share three updates to IBM's Granite Speech collection: a new speech-language model, granite-speech-5.0-2b , and revised versions...\",\n  \"datePublished\": \"2026-11-08T04:59:48.810773+00:00\",\n  \"dateModified\": \"2026-11-08T04:59:48.810773+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/ibm-granite/granite-speech-5\"\n  },\n  \"url\": \"https://huggingface.co/blog/ibm-granite/granite-speech-5\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-08T05:00:17.206698+00:00"
+  },
+  "news/ai-research/granite-switch-4-1-2-augmenting-frontier-models-with-granite-switch": {
+    "slug": "news/ai-research/granite-switch-4-1-2-augmenting-frontier-models-with-granite-switch",
+    "meta_description": "[](https://cdn-uploads.huggingface.co/production/uploads/6484ca4d5ff9a3d2ee52a83b/RDHnCNSs8NlWkVcBS3bZF.gif) The Granite Switch project enables a...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch\",\n  \"description\": \"[](https://cdn-uploads.huggingface.co/production/uploads/6484ca4d5ff9a3d2ee52a83b/RDHnCNSs8NlWkVcBS3bZF.gif) The Granite Switch project enables a...\",\n  \"datePublished\": \"2026-12-17T23:49:39.678329+00:00\",\n  \"dateModified\": \"2026-12-17T23:49:39.678329+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2\"\n  },\n  \"url\": \"https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T23:50:05.030165+00:00"
   },
   "news/ai-research/granite-switch-4-1-chat-decisions-and-speech-from-one-endpoint": {
     "slug": "news/ai-research/granite-switch-4-1-chat-decisions-and-speech-from-one-endpoint",
@@ -2924,6 +2945,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Many languages, one common neural code\",\n  \"description\": \"Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.\",\n  \"datePublished\": \"2026-11-30T04:18:43.574273+00:00\",\n  \"dateModified\": \"2026-11-30T04:18:43.574273+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://news.mit.edu/2026/many-languages-one-common-neural-code-1123\"\n  },\n  \"url\": \"https://news.mit.edu/2026/many-languages-one-common-neural-code-1123\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-30T04:19:14.982966+00:00"
+  },
+  "news/ai-research/mapping-the-ai-evaluation-ecosystem-expertise-access-and-openness": {
+    "slug": "news/ai-research/mapping-the-ai-evaluation-ecosystem-expertise-access-and-openness",
+    "meta_description": "Third-party evaluation provides external scrutiny of AI systems and plays an important role in assessing their safety and security before and...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness\",\n  \"description\": \"Third-party evaluation provides external scrutiny of AI systems and plays an important role in assessing their safety and security before and...\",\n  \"datePublished\": \"2026-12-17T23:49:40.199987+00:00\",\n  \"dateModified\": \"2026-12-17T23:49:40.199987+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/mapping-evaluation-ecosystem\"\n  },\n  \"url\": \"https://huggingface.co/blog/mapping-evaluation-ecosystem\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T23:50:06.907106+00:00"
   },
   "news/ai-research/measure-by-measure-studying-society-accurately": {
     "slug": "news/ai-research/measure-by-measure-studying-society-accurately",
@@ -4437,6 +4465,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-19T01:44:34.136163+00:00"
   },
+  "news/ai-research/to-adapt-an-ai-model-to-a-small-device-keep-its-training-notes-concise": {
+    "slug": "news/ai-research/to-adapt-an-ai-model-to-a-small-device-keep-its-training-notes-concise",
+    "meta_description": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"To adapt an AI model to a small device, keep its training notes concise\",\n  \"description\": \"AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on...\",\n  \"datePublished\": \"2026-12-17T23:49:37.612331+00:00\",\n  \"dateModified\": \"2026-12-17T23:49:37.612331+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217\"\n  },\n  \"url\": \"https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T23:50:06.318034+00:00"
+  },
   "news/ai-research/tod-machover-receives-george-peabody-medal-for-contributions-to-music-and-technology": {
     "slug": "news/ai-research/tod-machover-receives-george-peabody-medal-for-contributions-to-music-and-technology",
     "meta_description": "Tod Machover, the Muriel R. Cooper Professor of Music and Media, faculty director of the MIT Media Lab, and director of the Opera of the Future...",
@@ -5654,6 +5689,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI Security\",\n  \"description\": \"Two weeks ago, I attended the [[un]prompted](https://unpromptedcon.org/) AI security conference in San Francisco. It was an excellent event: three...\",\n  \"datePublished\": \"2026-11-15T06:10:05.368983+00:00\",\n  \"dateModified\": \"2026-11-15T06:10:05.368983+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/11/ai-security.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/11/ai-security.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-15T06:10:37.164867+00:00"
+  },
+  "news/ai-security/ai-solves-j-o-mauborgones-1915-cipher": {
+    "slug": "news/ai-security/ai-solves-j-o-mauborgones-1915-cipher",
+    "meta_description": "Another historical cipher is solved using AI. &gt; The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI Solves J.O. Mauborgone’s 1915 Cipher\",\n  \"description\": \"Another historical cipher is solved using AI. &gt; The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October...\",\n  \"datePublished\": \"2026-12-17T23:49:17.567267+00:00\",\n  \"dateModified\": \"2026-12-17T23:49:17.567267+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T23:50:03.797722+00:00"
   },
   "news/ai-security/ai-turns-familiar-cyberattacks-into-a-race-against-time": {
     "slug": "news/ai-security/ai-turns-familiar-cyberattacks-into-a-race-against-time",
@@ -8209,6 +8251,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Critical Unpatched Telnetd Flaw (CVE-2026-32746) Enables Unauthenticated Root RCE\",\n  \"description\": \"Ravie Lakshmanan Mar 18, 2026 Vulnerability / Data Protection Cybersecurity researchers have disclosed a critical security flaw impacting the GNU...\",\n  \"datePublished\": \"2026-03-19T00:15:15.272468+00:00\",\n  \"dateModified\": \"2026-03-19T00:15:15.272468+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/03/critical-telnetd-flaw-cve-2026-32746.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/03/critical-telnetd-flaw-cve-2026-32746.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-19T00:16:05.913116+00:00"
+  },
+  "news/ai-security/critical-vite-vulnerability-exploited-before-cve-publication": {
+    "slug": "news/ai-security/critical-vite-vulnerability-exploited-before-cve-publication",
+    "meta_description": "Hackers have exploited a critical-severity vulnerability in the Vite frontend tooling framework for JavaScript before a CVE was published,...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Critical Vite Vulnerability Exploited Before CVE Publication\",\n  \"description\": \"Hackers have exploited a critical-severity vulnerability in the Vite frontend tooling framework for JavaScript before a CVE was published,...\",\n  \"datePublished\": \"2026-12-17T23:49:18.633177+00:00\",\n  \"dateModified\": \"2026-12-17T23:49:18.633177+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication\"\n  },\n  \"url\": \"https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T23:50:03.356338+00:00"
   },
   "news/ai-security/critical-vm2-node-js-flaw-allows-sandbox-escape-and-arbitrary-code-execution": {
     "slug": "news/ai-security/critical-vm2-node-js-flaw-allows-sandbox-escape-and-arbitrary-code-execution",
@@ -13530,6 +13579,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-22T20:29:49.152795+00:00"
   },
+  "news/ai-security/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents": {
+    "slug": "news/ai-security/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents",
+    "meta_description": "US medical imaging giant RadNet on Friday disclosed a series of cybersecurity incidents involving possible patient data exposure and disruptions...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents\",\n  \"description\": \"US medical imaging giant RadNet on Friday disclosed a series of cybersecurity incidents involving possible patient data exposure and disruptions...\",\n  \"datePublished\": \"2026-12-17T23:49:18.334631+00:00\",\n  \"dateModified\": \"2026-12-17T23:49:18.334631+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents\"\n  },\n  \"url\": \"https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T23:50:04.614453+00:00"
+  },
   "news/ai-security/medieval-encrypted-letter-decoded": {
     "slug": "news/ai-security/medieval-encrypted-letter-decoded",
     "meta_description": "Sent by a Spanish diplomat. Apparently people have been working on it since it was rediscovered in 1860. Tags: history of cryptography Posted on...",
@@ -17303,6 +17359,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:07.761694+00:00"
   },
+  "news/ai-security/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks": {
+    "slug": "news/ai-security/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks",
+    "meta_description": "The Social Security Administration has cut off computer connections from state unemployment insurance programs in an apparent attempt to protect...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks\",\n  \"description\": \"The Social Security Administration has cut off computer connections from state unemployment insurance programs in an apparent attempt to protect...\",\n  \"datePublished\": \"2026-12-17T23:49:18.970598+00:00\",\n  \"dateModified\": \"2026-12-17T23:49:18.970598+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks\"\n  },\n  \"url\": \"https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T23:50:02.891493+00:00"
+  },
   "news/ai-security/solarwinds-fixes-four-critical-web-help-desk-flaws-with-unauthenticated-rce-and-auth-bypass": {
     "slug": "news/ai-security/solarwinds-fixes-four-critical-web-help-desk-flaws-with-unauthenticated-rce-and-auth-bypass",
     "meta_description": "Ravie Lakshmanan Jan 29, 2026 Vulnerability / Software Security SolarWinds has released security updates to address multiple security...",
@@ -17491,6 +17554,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Survey of 100+ Energy Systems Reveals Critical OT Cybersecurity Gaps\",\n  \"description\": \"A study by OMICRON has revealed widespread cybersecurity gaps in the operational technology (OT) networks of substations, power plants, and...\",\n  \"datePublished\": \"2026-01-29T12:15:13.383667+00:00\",\n  \"dateModified\": \"2026-01-29T12:15:13.383667+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/01/survey-of-100-energy-systems-reveals.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/01/survey-of-100-energy-systems-reveals.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:00.908778+00:00"
+  },
+  "news/ai-security/suspected-kazu-ransomware-operator-arrested-in-morocco": {
+    "slug": "news/ai-security/suspected-kazu-ransomware-operator-arrested-in-morocco",
+    "meta_description": "Authorities have announced the arrest of a Moroccan national suspected of operating the Kazu ransomware group. Active since mid-2025, Kazu...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Suspected Kazu Ransomware Operator Arrested in Morocco\",\n  \"description\": \"Authorities have announced the arrest of a Moroccan national suspected of operating the Kazu ransomware group. Active since mid-2025, Kazu...\",\n  \"datePublished\": \"2026-12-17T23:49:17.973503+00:00\",\n  \"dateModified\": \"2026-12-17T23:49:17.973503+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco\"\n  },\n  \"url\": \"https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T23:50:04.229776+00:00"
   },
   "news/ai-security/suspected-vietnam-linked-hackers-target-southeast-asia-in-south-china-sea-espionage-campaign": {
     "slug": "news/ai-security/suspected-vietnam-linked-hackers-target-southeast-asia-in-south-china-sea-espionage-campaign",
@@ -21482,6 +21552,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-05T01:07:34.553751+00:00"
   },
+  "news/comp-journalism/disinformation-reporters-can-take-a-break-from-their-beat": {
+    "slug": "news/comp-journalism/disinformation-reporters-can-take-a-break-from-their-beat",
+    "meta_description": "When I started reporting on the disinformation beat more than a decade ago, my work detailing the online activity of extremists and troublemakers...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Disinformation reporters can take a break from their beat\",\n  \"description\": \"When I started reporting on the disinformation beat more than a decade ago, my work detailing the online activity of extremists and troublemakers...\",\n  \"datePublished\": \"2026-12-17T23:49:55.592319+00:00\",\n  \"dateModified\": \"2026-12-17T23:49:55.592319+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/disinformation-reporters-can-take-a-break-from-their-beat\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/disinformation-reporters-can-take-a-break-from-their-beat\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T23:50:09.561065+00:00"
+  },
   "news/comp-journalism/display-advertising-revenue-returns-to-growth-for-uk-publishers": {
     "slug": "news/comp-journalism/display-advertising-revenue-returns-to-growth-for-uk-publishers",
     "meta_description": "Picture: Shutterstock/The Kong Display advertising revenue growth has been reported by a survey of leading UK online publishers for the first time...",
@@ -21775,6 +21852,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Facing a “deluge” from AI, this publication will only take pitches by phone\",\n  \"description\": \"Whether you’re a reporter or an editor, your inbox has probably seen an influx of pitches, increasingly written with artificial intelligence.\",\n  \"datePublished\": \"2026-09-22T04:27:08.496041+00:00\",\n  \"dateModified\": \"2026-09-22T04:27:08.496041+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/08/facing-a-deluge-from-ai-this-publication-will-only-take-pitches-by-phone\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/08/facing-a-deluge-from-ai-this-publication-will-only-take-pitches-by-phone\"\n}",
     "agent_callout": "",
     "generated_at": "2026-09-22T04:27:32.364874+00:00"
+  },
+  "news/comp-journalism/fact-checkers-get-the-ai-programmer-treatment": {
+    "slug": "news/comp-journalism/fact-checkers-get-the-ai-programmer-treatment",
+    "meta_description": "The weekend before Thanksgiving, I took 82 recent images from X, many of dubious provenance, and fed them into an AI-based fact-checking process I...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Fact-checkers get the AI programmer treatment\",\n  \"description\": \"The weekend before Thanksgiving, I took 82 recent images from X, many of dubious provenance, and fed them into an AI-based fact-checking process I...\",\n  \"datePublished\": \"2026-12-17T23:49:54.228260+00:00\",\n  \"dateModified\": \"2026-12-17T23:49:54.228260+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/fact-checkers-get-the-ai-programmer-treatment\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/fact-checkers-get-the-ai-programmer-treatment\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T23:50:08.694173+00:00"
   },
   "news/comp-journalism/fact-checking-in-2024-five-tools-to-help-with-research-and-promotion": {
     "slug": "news/comp-journalism/fact-checking-in-2024-five-tools-to-help-with-research-and-promotion",
@@ -23106,6 +23190,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-16T19:28:46.813573+00:00"
   },
+  "news/comp-journalism/journalists-will-rethink-the-categories-of-liberal-and-the-left": {
+    "slug": "news/comp-journalism/journalists-will-rethink-the-categories-of-liberal-and-the-left",
+    "meta_description": "2027 will be the year, I hope, that journalists — and all political communicators — start treating the terms “liberal” and “the left” as arguments...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Journalists will rethink the categories of “liberal” and “the left”\",\n  \"description\": \"2027 will be the year, I hope, that journalists — and all political communicators — start treating the terms “liberal” and “the left” as arguments...\",\n  \"datePublished\": \"2026-12-17T23:49:54.634212+00:00\",\n  \"dateModified\": \"2026-12-17T23:49:54.634212+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/journalists-will-rethink-the-categories-of-liberal-and-the-left\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/journalists-will-rethink-the-categories-of-liberal-and-the-left\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T23:50:08.219237+00:00"
+  },
   "news/comp-journalism/judge-rules-against-famous-man-but-itn-guardian-injunction-stands-pending-appeal": {
     "slug": "news/comp-journalism/judge-rules-against-famous-man-but-itn-guardian-injunction-stands-pending-appeal",
     "meta_description": "High Court in London. Picture: Getty Images A famous man has lost his bid for a High Court injunction against two media organisations to prevent...",
@@ -23217,6 +23308,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Lethal Firing Orders at Protests, Besieged Bawm Community, an Island Habitat in Peril: 2025’s Top Investigative Stories from Bangladesh\",\n  \"description\": \"Following the 2024 uprising and the fall of the Sheikh Hasina government, an interim administration assumed power in Bangladesh.\",\n  \"datePublished\": \"2026-01-12T10:15:42.847396+00:00\",\n  \"dateModified\": \"2026-01-12T10:15:42.847396+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://gijn.org/stories/editors-picks-2025-bangladesh\"\n  },\n  \"url\": \"https://gijn.org/stories/editors-picks-2025-bangladesh\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:01.082756+00:00"
+  },
+  "news/comp-journalism/lets-build-a-corporation-for-public-spirited-ai": {
+    "slug": "news/comp-journalism/lets-build-a-corporation-for-public-spirited-ai",
+    "meta_description": "The Corporation for Public Broadcasting is gone. We are on a glide path to Google Zero. And broadcast as we knew it may be dying.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Let’s build a corporation for public-spirited AI\",\n  \"description\": \"The Corporation for Public Broadcasting is gone. We are on a glide path to Google Zero. And broadcast as we knew it may be dying.\",\n  \"datePublished\": \"2026-12-17T23:49:55.356700+00:00\",\n  \"dateModified\": \"2026-12-17T23:49:55.356700+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/lets-build-a-corporation-for-public-spirited-ai\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/lets-build-a-corporation-for-public-spirited-ai\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T23:50:07.860048+00:00"
   },
   "news/comp-journalism/lets-stop-waiting-for-good-journalism-to-save-journalism": {
     "slug": "news/comp-journalism/lets-stop-waiting-for-good-journalism-to-save-journalism",
@@ -25695,6 +25793,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The year journalism builds its own tech stack\",\n  \"description\": \"This is the year journalism takes back control over the infrastructure it relies on and the year journalism gains a whole new audience.\",\n  \"datePublished\": \"2026-12-14T22:17:57.696460+00:00\",\n  \"dateModified\": \"2026-12-14T22:17:57.696460+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-year-journalism-builds-its-own-tech-stack\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-year-journalism-builds-its-own-tech-stack\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-14T22:18:09.734409+00:00"
+  },
+  "news/comp-journalism/the-year-newsrooms-lawyer-up-or-get-lawyered": {
+    "slug": "news/comp-journalism/the-year-newsrooms-lawyer-up-or-get-lawyered",
+    "meta_description": "The most important decisions impacting how we experience American journalism next year may not be made by reporters and editors, but by lawyers...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The year newsrooms lawyer up or get lawyered\",\n  \"description\": \"The most important decisions impacting how we experience American journalism next year may not be made by reporters and editors, but by lawyers...\",\n  \"datePublished\": \"2026-12-17T23:49:54.958837+00:00\",\n  \"dateModified\": \"2026-12-17T23:49:54.958837+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-year-newsrooms-lawyer-up-or-get-lawyered\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-year-newsrooms-lawyer-up-or-get-lawyered\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T23:50:09.089237+00:00"
   },
   "news/comp-journalism/the-year-vulture-capital-gets-bored-with-journalism": {
     "slug": "news/comp-journalism/the-year-vulture-capital-gets-bored-with-journalism",
