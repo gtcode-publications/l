@@ -7,10 +7,10 @@ seo_title: "Federal Triage: The Wilson Loo Referral"
 subtitle: "Referral chronology, federal legal requirements, sealed-record access, and unanswered agency review questions"
 description: "The Wilson Loo referral chronology, §242 and §1513(e) requirements, sealed evidence, and records needed to establish what DOJ and FBI reviewed."
 date: 2026-02-28
-lastmod: "2026-12-14"
+lastmod: "2026-12-16"
 author: "Ekewaka Lono"
 published_display: "February 28, 2026"
-modified_display: "December 14, 2026"
+modified_display: "December 16, 2026"
 type: "investigation"
 portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
@@ -105,7 +105,7 @@ structured_data_graph:
       url: "https://gtcode.com/hawaii-courts/federal-triage-governance-proximity/"
       image: "https://gtcode.com/img/ou-investigations-index-og-1200x630.jpg"
       datePublished: "2026-02-28T00:00:00Z"
-      dateModified: "2026-12-14T00:00:00-10:00"
+      dateModified: "2026-12-16T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -181,7 +181,14 @@ The cutoff is evidence relevant to whether I received a meaningful opportunity t
 
 The [Two Questions](/hawaii-courts/two-questions-wilson-loo/) develops the hearing evidence and the separate Hawaiʻi false-testimony questions. This referral article does not rely on federal §1622: no federal perjury predicate has been established for the state-court oath.
 
-Assuming the ordinary five-year limitation in [18 U.S.C. §3282](https://www.law.cornell.edu/uscode/text/18/3282) applies to the §242 theory, the period for the December 2, 2022 conduct would run to approximately December 2, 2027, subject to applicable exceptions and tolling.
+### Who calendared the deadline?
+
+Under 18 U.S.C. §3282(a), the ordinary noncapital deadline runs five years from commission of the offense. The government must obtain an indictment or institute an information. **My July 2025 referral did neither.**[^1]
+
+* **§242.** Absent an applicable exception or suspension, the ordinary deadline for the alleged December 2, 2022 deprivation is **December 2, 2027**. The facts I describe do not invoke §242’s death-eligible provisions.
+* **§1513(e).** Identify the particular harmful act first. If it was the hearing conduct itself and the retaliation elements can be proved, the same calculation gives December 2, 2027. For a distinct qualifying act on another date, count five years from that act. My earlier contacts with federal agents supply no start date for a later act of retaliation.[^1]
+
+I see no basis here for a suspension such as a court order under §3292 for evidence sought abroad. Which office recorded each deadline and who was responsible for acting before it passed?[^1]
 
 ## Evidence Available for Review {#what-non-action-means}
 
@@ -194,6 +201,10 @@ Witness accounts should be tested for specificity, opportunity to observe, consi
 Reuters reported on June 9, 2025 that the Public Integrity Section had fallen from more than thirty attorneys to about five, with limits on its authority to bring new cases.[^capacity] An August 28, 2025 congressional oversight letter cited reports that an FBI public-corruption squad was being disbanded.[^capacity] These are dated reports about agency capacity, not a statement of staffing in October 2026. No cited agency record establishes that those changes affected this referral.
 
 ## Records Needed
+
+In the Nassar investigation, DOJ’s Inspector General found that FBI Los Angeles took numerous investigative steps and still failed to notify the Lansing office. That finding changes the document I want to see. A copy of an outgoing referral tells me where somebody meant it to go. **Show me the receiving office’s entry accepting responsibility.**[^2]
+
+Who asked the court to preserve the complete audio and sealed exhibit pending an access decision? Give the date, the custodian’s reply and any scheduled destruction date.
 
 **DOJ, who decided whether my allegations warranted investigation?** Identify the office and official responsible, the witnesses interviewed and the primary records examined before any transfer, declination or closure. If you sent the referral to the FBI, identify the receiving office and date. If the matter remains open, [give its present status](/record/#doj-referral).
 
@@ -233,3 +244,7 @@ Confirmation of an investigation, transfer, or merits decision would change the 
 [^exhibit]: Text-message exhibit introduced in the December 2, 2022 hearing. On file with the court; the record is sealed. I was a party to the proceeding.
 
 [^capacity]: Reuters, [How Trump defanged the Justice Department’s political corruption watchdogs](https://www.reuters.com/investigations/how-trump-defanged-justice-departments-political-corruption-watchdogs-2025-06-09/), June 9, 2025 ([archival copy](/sources/the-federal-layer/Reuters_DOJ_PublicIntegrity_2025.html)). An [August 28, 2025 congressional oversight letter](https://docs.house.gov/meetings/JU/JU00/20250917/118612/HHRG-119-JU00-20250917-SD001.pdf) also cited reports of those reductions and sought an explanation from DOJ and FBI. Neither source addresses this referral.
+
+[^1]: [18 U.S.C. §3282(a)](https://www.law.cornell.edu/uscode/text/18/3282), [§242](https://www.law.cornell.edu/uscode/text/18/242), [§1513(e)](https://www.law.cornell.edu/uscode/text/18/1513) and [§3292(a)–(c)](https://www.law.cornell.edu/uscode/text/18/3292). Dates assume no applicable suspension or other exception.
+
+[^2]: DOJ Office of the Inspector General, [Report 21-093, findings on the Indianapolis and Los Angeles field offices](https://oig.justice.gov/news/doj-oig-releases-report-investigation-and-review-fbis-handling-allegations-sexual-abuse-former), July 2021, opening two paragraphs.

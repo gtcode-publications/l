@@ -8,7 +8,7 @@ seo_title: 'Rights Are Not a Character Reference: Official Misconduct and Federa
 subtitle: Criminal-association stigma, official misconduct, and the law that binds the officials
 description: I examine reported misconduct by Hawaiʻi police, prosecutors, lawyers and a judge against the law, federal civil-rights statutes and research on criminal stigma.
 date: 2026-12-14
-lastmod: '2026-12-15'
+lastmod: '2026-12-16'
 author: Ekewaka Lono
 type: investigation
 prose_tables: true
@@ -16,7 +16,7 @@ portfolio_key: hawaii-courts
 portfolio_label: Hawaii Courts
 portfolio_index: /hawaii-courts/
 published_display: December 14, 2026
-modified_display: December 15, 2026
+modified_display: December 16, 2026
 canonical: https://gtcode.com/hawaii-courts/rights-are-not-a-character-reference/
 robots: "index, follow, max-image-preview:large"
 meta_description: I examine reported misconduct by Hawaiʻi police, prosecutors, lawyers and a judge against the law, federal civil-rights statutes and research on criminal stigma.
@@ -87,7 +87,7 @@ structured_data_graph:
     description: I examine reported misconduct by Hawaiʻi police, prosecutors, lawyers and a judge against the law, federal civil-rights statutes and research on criminal stigma.
     image: https://gtcode.com/img/ou-rights-character-reference-og-1200x630.jpg
     datePublished: '2026-12-14T00:00:00-10:00'
-    dateModified: '2026-12-15T00:00:00-10:00'
+    dateModified: '2026-12-16T00:00:00-10:00'
     author:
       '@type': Person
       name: Ekewaka Lono
@@ -203,7 +203,7 @@ I paid Retained Trial Counsel $2,000 above his $6,000 plea-representation fee to
 
 After the gun argument and chambers conference, while the jury was still deciding my case, counsel pressed a petty-misdemeanor plea. I kept refusing. The jury was out. I wanted to see what it would do. The lawyer already knew what I wanted; I had paid extra for it.
 
-A petty misdemeanor might have been an excellent bargain. Advising me to accept it was within counsel's professional role. The question is what he knew after chambers that I did not, what remedies he considered and whether he explained them before he started selling me the plea. A mistrial might have served my interest; a curative instruction might have served it better. He did not make a mistrial motion in my presence. What did he ask the court to do? If he decided against a motion, what was his advice to me about the consequences?
+How was I supposed to put a price on that plea without knowing what happened in chambers? What did my lawyer learn in there that I didn’t know? Did he ask for a curative instruction? He made no mistrial motion in my presence. What did he ask the court to do, and what did he tell me about the consequences of each choice before he started selling me the plea?
 
 The client decides whether to plead. Rule 1.2(a) says so. Rule 1.4 requires consultation and information sufficient for informed decisions. Rules 1.1 and 1.3 address competence and diligence; Rule 1.7 bars representation subject to specified conflicts unless the rule's conditions for proceeding are met. The Sixth Amendment also secures effective assistance of counsel in a criminal prosecution. *Strickland v. Washington* requires deficient performance and prejudice for the ordinary constitutional claim.[^22][^23]
 

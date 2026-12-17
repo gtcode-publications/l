@@ -7,14 +7,14 @@ seo_title: "Mechanisms of Review Failure and Sealed Records"
 subtitle: "A mechanism library for sealed records, stigma, routing, and oversight closure"
 description: "A framework for examining how sealed records, complaint routing, and written dispositions affect whether oversight bodies can review a complaint."
 date: 2026-02-24
-lastmod: "2026-11-21"
+lastmod: "2026-12-16"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "February 24, 2026"
-modified_display: "November 21, 2026"
+modified_display: "December 16, 2026"
 
 # SEO & Indexing
 homepage_exclude: true
@@ -116,7 +116,7 @@ structured_data_graph:
       description: "A framework for examining how sealed records, complaint routing, and written dispositions affect whether oversight bodies can review a complaint."
       image: "https://gtcode.com/img/ou-investigations-index-og-1200x630.jpg"
       datePublished: "2026-02-24T00:00:00Z"
-      dateModified: "2026-11-21T00:00:00-10:00"
+      dateModified: "2026-12-16T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -182,6 +182,16 @@ Social, informational, legal, and economic burdens can accumulate. That accumula
 Hupe and Hill's analysis of frontline discretion explains how decisions made within overlapping governance and accountability relationships become institutional outcomes.[^16] For any proposed mechanism, the inquiry is concrete: who made the local decision, under what authority, based on which information, and what did the next institution receive?
 
 Herd and colleagues distinguish learning, compliance, and psychological costs in public administration.[^17] Extending that framework to complaint review makes resource depletion and oversight exhaustion testable: identify the requirements, access barriers, and time costs at each stage, then determine whether the reviewing body examined the underlying evidence.
+
+### Who benefits from leaving a question open? {#strategic-ignorance}
+
+Linsey McGoey describes how ignorance can serve an organization. She studied drug regulation. Here is how I would test the idea in a complaint file.[^19]
+
+Give the first reviewer the original complaint. Give every subsequent reviewer a summary that leaves out the name of an eyewitness. By the third review, three officials can agree that the file contains no corroborating interview. **How many people decided against calling the witness?** Possibly one. Possibly nobody, if the intake form dropped the name before anybody saw it.
+
+Compare the original, the intake fields, the summary, the assignment and the closing memorandum. Find the first place the name disappears. Then find out what happened when someone supplied it again. A form that repeatedly drops witnesses calls for a different remedy from a supervisor who orders staff to leave a particular witness alone. Both can spare an office the trouble of explaining what that witness had to say.
+
+The [California audit](/hawaii-courts/zero-commission-judicial-conduct/#who-listened) shows how to check an omission. [The Information Trail](/hawaii-courts/information-trail-2015-2022/#strategic-non-inquiry) asks what would support a finding of deliberate avoidance in a particular decision.
 
 ### Observable Outputs
 
@@ -289,7 +299,7 @@ Three variants appear repeatedly in documented cases:
 
 **The Judicial Loop.** Judges investigating judges. The most thoroughly documented example is Chicago's Operation Greylord, in which federal investigators discovered that the Cook County court system had been captured by a corruption network so thoroughly that internal oversight was structurally compromised — it took an FBI sting operation, run for years inside the courthouse itself, to break the cycle.[^8] The Pennsylvania "Kids for Cash" scandal demonstrated a comparable architecture: judges using authority in systematically abusive ways that internal review mechanisms failed to detect or correct until federal intervention.[^9]
 
-**The Executive Loop.** When the attorney general's office investigates executive-branch corruption while reporting to the executive branch. The structural conflict is self-evident and has been litigated extensively. The relevant legal principle, stated by the Hawaii Supreme Court in *Amemiya v. Sapienza* (1981): "doubts should be resolved in favor of disqualification."[^10]
+**The Executive Loop.** Who screens the attorney general’s office for conflicts when it investigates another executive official? In *Amemiya v. Sapienza*, the Hawaiʻi Supreme Court upheld disqualification of a county prosecutor and his deputies in the Kukui Plaza matter. The court resolved serious doubt in favor of disqualification. [Apply that public-trust test](/hawaii-courts/paper-bag-self-investigation/) to the actual relationships and publish the reasons for keeping the investigation in-house.[^10]
 
 **The Law Enforcement Loop.** Police officers whose misconduct is investigated by their own department, with termination decisions subject to labor arbitration under collective bargaining agreements that can reinstate officers after formal findings. Arbitration can reinstate officers even after sustained findings, which can structurally weaken the accountability mechanism.
 
@@ -419,7 +429,7 @@ The framework should not be applied where ordinary records show substantive revi
 
 [^9]: Juvenile Law Center, "Luzerne 'Kids for Cash' Scandal." [jlc.org](https://jlc.org/luzerne-kids-cash-scandal).
 
-[^10]: *Amemiya v. Sapienza*, 63 Haw. 424, 629 P.2d 1126 (1981). [Justia](https://law.justia.com/cases/hawaii/supreme-court/1981/6463-2.html).
+[^10]: *Amemiya v. Sapienza*, 63 Haw. 424, 629 P.2d 1126, 1129–30 (1981). [Justia](https://law.justia.com/cases/hawaii/supreme-court/1981/6463-2.html).
 
 [^11]: Reporters Committee for Freedom of the Press, "Understanding Anti-SLAPP Laws." [rcfp.org](https://www.rcfp.org/resources/anti-slapp-laws/).
 
@@ -437,3 +447,5 @@ The framework should not be applied where ordinary records show substantive revi
 
 [^18]: Brian Martin and Will Rifkin, [The Dynamics of Employee Dissent: Whistleblowers and Organizational Jiu-Jitsu](https://www.bmartin.cc/pubs/04por.html), *Public Organization Review* 4(3), 221–238 (2004). DOI: [10.1023/B:PORJ.0000036869.45076.39](https://doi.org/10.1023/B:PORJ.0000036869.45076.39). The employee-dissent model distinguishes underlying wrongdoing from responses to reporting it; the case-specific comparison requires separate records of each response. ([archival copy — published article](/sources/academic-foundations/Martin_Rifkin_Dissent_2004.pdf))
 
+
+[^19]: Linsey McGoey, [“The logic of strategic ignorance”](https://pubmed.ncbi.nlm.nih.gov/22950467/), British Journal of Sociology 63 (2012), abstract. The complaint example is hypothetical.

@@ -7,14 +7,14 @@ seo_title: "Hawaii Commission on Judicial Conduct: The Zero Commission"
 subtitle: "Hawaiʻi’s System for Judging Its Own Judges — Where Did My Complaint Go?"
 description: "I reported Judge Wilson Loo to Hawaiʻi’s Commission on Judicial Conduct. How did it count my report in a year with 651 inquiries and zero complaints processed?"
 date: 2026-02-15
-lastmod: "2026-12-14"
+lastmod: "2026-12-16"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "February 15, 2026"
-modified_display: "December 14, 2026"
+modified_display: "December 16, 2026"
 
 # SEO & Indexing
 canonical: "https://gtcode.com/hawaii-courts/zero-commission-judicial-conduct/"
@@ -104,7 +104,7 @@ structured_data_graph:
       url: "https://gtcode.com/hawaii-courts/zero-commission-judicial-conduct/"
       image: "https://gtcode.com/img/ou-zero-commission-og-1200x630.jpg"
       datePublished: "2026-02-15T00:00:00Z"
-      dateModified: "2026-12-14T00:00:00-10:00"
+      dateModified: "2026-12-16T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -195,15 +195,31 @@ The Commission gave me the March 22, 2023 closure date in a letter nearly two ye
 
 The Commission’s [current instructions](https://www.courts.state.hi.us/courts/judicial_conduct/commission_on_judicial_conduct) say additional submissions can extend review time and that complainants will be told of dismissals for lack of merit or jurisdiction. They do not identify what notice went to me in 2023 or describe a right to reopen a closed matter.[^8] Rule 8.7 describes special counsel and discretionary Supreme Court review when the court receives a Commission report. It gives me no answer about what happened to my own submission.[^4]
 
-The same 2025 letter declined renewed review because Loo had left office in July 2024. Loo himself gave **July 20, 2024** as the end of his judicial term in a disclosure filed April 10, 2025.[^17] [My first report and the reported closure both preceded his departure](/hawaii-courts/wilson-loo-judicial-signaling/#the-departure-and-jurisdictional-window). Rule 8.6(h)(2) permits reference to a closed file in later proceedings. Whether the Commission could [reopen my file](/record/#commission-renewed-review) is a separate question.
+The same 2025 letter declined renewed review because Loo had left office in July 2024. Loo himself gave **July 20, 2024** as the end of his judicial term in a disclosure filed April 10, 2025.[^17] [My first report and the reported closure both preceded his departure](/hawaii-courts/wilson-loo-judicial-signaling/#the-departure-and-jurisdictional-window).
 
 ### Who listened?
+
+California’s State Auditor examined the files of 30 completed judicial misconduct investigations. In 11, investigators had left reasonable steps untaken. In one, court reporters told the investigator they had recordings. When the reporters balked at searching them, the investigator never asked for the files. She thought she had enough witnesses and said listening would take time. The Commission’s trial counsel staff never asked either.[^18]
+
+**The judge was disciplined.** Anyone checking the outcome could have counted that case as a success. It took an auditor reading the file to discover that nobody had asked for the recordings that might have established how far the misconduct went.[^18]
+
+I can save Hawaiʻi the trouble of hunting through months of proceedings. December 2, 2022. Start with my question about Stonefish Grill.
 
 I could identify the hearing, the people looking at Loo and the words I spoke. The Commission had powers I did not have as a complainant. In 2023 Rule 8.2(d) gave its chairperson subpoena and record-inspection powers, subject to the rule’s procedures and good-cause requirement.[^5]
 
 The microphone could never capture the headshake. It could capture me saying “Let the record show that the judge just—” and Loo shouting, “Nah ah ah enough out of you!!” **That interruption was itself conduct the Commission could investigate.**
 
 Did the Commission obtain the recording? **Who listened to it?** Produce the request, the response and the reviewer’s notes for authorized review. A delivery receipt alone cannot answer that question. Who interviewed the people facing the bench? Who checked the denial against the complete text-message exhibit? [My questions for the Commission cover each step](/record/#commission-decision).
+
+### What survived Loo’s departure?
+
+Veronica Root Martinez documents federal judicial complaints dismissed without investigation after judges passed out of a judicial council’s jurisdiction, including through retirement. Put that finding beside California’s audit. A reviewer can leave a question unanswered while the judge is in office. By the time somebody asks why, who still has the power to get an answer?[^19]
+
+Hawaiʻi wrote a safeguard into its rules. Rule 8.2(b) gives a deadline for reporting conduct, 90 days after the judge leaves office. Under 8.2(c)(3), resignation or retirement before final Supreme Court action preserves jurisdiction even if the investigation has yet to begin. Loo’s disclosure gives a term end date. **Which provision did you apply to expiration of a per diem appointment?** The [May 2025 listing and the appointment records](/hawaii-courts/wilson-loo-judicial-signaling/#the-departure-and-jurisdictional-window) matter precisely because the Commission relied on his departure.[^4][^17]
+
+Rule 8.6(h)(2) lets the Commission consult a closed file in later proceedings. It gives me no express right to [reopen mine](/record/#commission-renewed-review). So show me how you classified my request for renewed review. Which allegation did you consider new? Which had I already reported? Who compared the two submissions before you invoked the 90 days?[^4]
+
+**You gave me a deadline for reporting a judge who had left office. I beat it by reporting him while he was still sitting.** What evidence did you examine before you closed that first file?
 
 ## Who appoints the reviewers?
 
@@ -346,7 +362,7 @@ Start with mine. I identified the hearing, the people facing the bench and the w
 
 [^3]: Hawaiʻi Commission on Judicial Conduct, [33rd Annual Report, 2022–2023](https://www.courts.state.hi.us/wp-content/uploads/2025/07/AR-22-23.pdf#page=2), PDF pp. 2 and 5, “Complaints & Related Inquiries,” “Formal Proceedings” and “Commission Operations,” covering July 1, 2022 through June 30, 2023. ([archival copy](/sources/commission-reporting/COJC_Annual_Report_2022_2023.pdf#page=2))
 
-[^4]: Hawaiʻi State Judiciary, [Rules of the Supreme Court of Hawaiʻi](https://www.courts.state.hi.us/wp-content/uploads/2025/10/rsch.htm), Rules 8.1(a)–(b), (d), (f)–(g), 8.4–8.7 and 8.9. Rule 8.1’s amendment history lists April 26, 1993 as its last amendment. The [September 13, 2022 order](https://www.courts.state.hi.us/wp-content/uploads/2022/09/2022_rsch8am_ada.pdf), effective January 1, 2023, amended confidentiality and formal proceedings. Its only change to Rule 8.6 was a wording change in (b) on privilege. ([archival copy — rules](/sources/reporting-duty-rule-83/Hawaii_RSCH_2025.html)) ([archival copy — order](/sources/commission-reporting/Rule8-2022.pdf#page=3))
+[^4]: Hawaiʻi State Judiciary, [Rules of the Supreme Court of Hawaiʻi](https://www.courts.state.hi.us/wp-content/uploads/2025/10/rsch.htm), Rules 8.1(a)–(b), (d), (f)–(g), 8.2(b)–(c), 8.4–8.7 and 8.9. Rule 8.1’s amendment history lists April 26, 1993 as its last amendment. The [September 13, 2022 order](https://www.courts.state.hi.us/wp-content/uploads/2022/09/2022_rsch8am_ada.pdf), effective January 1, 2023, amended confidentiality and formal proceedings. Its only change to Rule 8.6 was a wording change in (b) on privilege. ([archival copy — rules](/sources/reporting-duty-rule-83/Hawaii_RSCH_2025.html)) ([archival copy — order](/sources/commission-reporting/Rule8-2022.pdf#page=3))
 
 [^5]: Supreme Court of Hawaiʻi, [Order amending Rules of the Supreme Court of the State of Hawaiʻi](https://www.courts.state.hi.us/wp-content/uploads/2025/03/2025_rsch_various_rule8and_rule15_ada.pdf), March 12, 2025, SCRU-11-0000068, docket 168, pp. 1–4. Rule 8.2(d) became 8.2(e) when the administrator provision was inserted. The [amendment to Rule 8.6(f), p. 4](https://www.courts.state.hi.us/wp-content/uploads/2025/03/2025_rsch_various_rule8and_rule15_ada.pdf#page=4) added the administrator to the existing provision for delegation to a commissioner. Compare the [September 2022 order, p. 2](https://www.courts.state.hi.us/wp-content/uploads/2022/09/2022_rsch8am_ada.pdf#page=2). ([archival copy](/sources/commission-reporting/Rule8-2025.pdf))
 
@@ -373,3 +389,7 @@ Start with mine. I identified the hearing, the people facing the bench and the w
 [^16]: Hawaiʻi State Judiciary, Wilson M.N. Loo, [2023 financial disclosure](https://www.courts.state.hi.us/wp-content/uploads/2024/06/LooWilson2023FDS.pdf#page=1), PDF p. 1, and [supplement to Item 7](https://www.courts.state.hi.us/wp-content/uploads/2024/06/LooWilson2023FDSattch.pdf#page=2), PDF p. 2, filed April 23, 2024, SCFD-11-0000237, dockets 33 and 35. The filing names Janice Luke Loo as his spouse. The supplement marks the Commission position “(W)” and lists “Commissioner – 3 year term.” ([archival copy — filing](/sources/commission-reporting/LooWilson2023FDS.pdf#page=1)) ([archival copy — supplement](/sources/commission-reporting/LooWilson2023FDSattch.pdf#page=2))
 
 [^17]: Hawaiʻi State Judiciary, Wilson M.N. Loo, [2024 financial disclosure statement, short form](https://www.courts.state.hi.us/wp-content/uploads/2025/04/LooWilson2024FDS.pdf#page=1), filed April 10, 2025, SCFD-11-0000237, docket 37, PDF p. 1, “Term of Office.” ([archival copy](/sources/commission-reporting/LooWilson2024FDS.pdf#page=1))
+
+[^18]: California State Auditor, [Report 2016-137](https://information.auditor.ca.gov/reports/2016-137/chapters.html), April 2019, ch. 1, figure 8 and discussion of court reporters’ audio recordings. The 11 cases come from the 30 investigations audited.
+
+[^19]: Veronica Root Martinez, [*Avoiding Judicial Discipline*](https://scholarlycommons.law.northwestern.edu/nulr/vol115/iss3/5/), 115 Northwestern University Law Review 953 (2020), abstract, on Article III judges and federal judicial councils.

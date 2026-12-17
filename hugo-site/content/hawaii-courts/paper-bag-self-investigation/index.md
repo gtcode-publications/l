@@ -7,14 +7,14 @@ seo_title: "Hawaii AG, SB2107, and SIPD: The Paper Bag Inquiry"
 subtitle: "Closed Loop Part II on special counsel authority and executive self-investigation limits"
 description: "Public records compare AG testimony on SB2107 with later statements in the $35,000 paper bag inquiry and map executive-branch self-investigation limits."
 date: 2026-02-20
-lastmod: "2026-12-14"
+lastmod: "2026-12-16"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "February 20, 2026"
-modified_display: "December 14, 2026"
+modified_display: "December 16, 2026"
 
 # SEO & Indexing
 canonical: "https://gtcode.com/hawaii-courts/paper-bag-self-investigation/"
@@ -106,7 +106,7 @@ structured_data_graph:
       url: "https://gtcode.com/hawaii-courts/paper-bag-self-investigation/"
       image: "https://gtcode.com/img/ou-paper-bag-og-1200x630.jpg"
       datePublished: "2026-02-20T00:00:00Z"
-      dateModified: "2026-12-14T00:00:00-10:00"
+      dateModified: "2026-12-16T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -234,17 +234,17 @@ This is the closed-loop problem in practical form. The legal justification can c
 
 ### III. The Disqualification Precedent {#iii-the-precedent-shes-ignoring}
 
-Lopez's position—that a declaration of independence resolves the conflict of interest—conflicts with forty-five years of Hawaii Supreme Court jurisprudence that the Court itself has recently reaffirmed.
+Who gets to decide whether a prosecutor can investigate the people who put him in office? In Honolulu, an attorney general once took that question to court.
 
-[*Amemiya v. Sapienza*, 63 Haw. 424, 629 P.2d 1126 (1981)](https://law.justia.com/cases/hawaii/supreme-court/1981/6463-2.html). The Kukui Plaza public-corruption matter. Developer Hal Hansen allegedly funneled approximately $500,000 to Honolulu Mayor Frank Fasi through campaign contributions in exchange for a redevelopment contract. City Prosecutor Maurice Sapienza — appointed by the Mayor — was asked to present the matter to the grand jury. Attorney General Ronald Amemiya looked at that arrangement and saw what it was: a man investigating his patron. Amemiya moved to disqualify Sapienza and his entire office. Sapienza refused to step aside. Amemiya obtained a circuit court injunction. A special prosecutor was appointed — Grant B. Cooper, a prominent California trial lawyer [recommended by former Watergate special prosecutor Leon Jaworski](https://www.washingtonpost.com/archive/politics/1977/12/05/hawaiis-political-wars/e637dbfb-7c6a-4f25-a48a-cbe881c22990/).
+In October **1976**, Attorney General Ronald Amemiya moved to take over the Kukui Plaza matter. City Prosecutor Maurice Sapienza intended to disregard the order. Amemiya obtained an injunction. In **1981**, the Hawaiʻi Supreme Court upheld the disqualification of Sapienza and his deputies. The mayor had appointed Sapienza and was a close personal and political associate. The court considered those ties in light of the particular investigation. It also recorded that the mayor denied the accusation of receiving skim money and that it was never proved.[^1]
 
-The Hawaii Supreme Court affirmed. The holding:
+The mayor was Frank Fasi. Harry Chung was his former campaign treasurer. The prosecution alleged an agreement for $500,000 in campaign contributions. Contemporary reporting put the estimated amount actually paid at $80,000. Governor Ariyoshi appointed Grant B. Cooper special prosecutor on Amemiya’s recommendation.[^2]
 
-> **"Because public trust in the scrupulous administration of justice and in the integrity of the judicial process is paramount, any serious doubt will be resolved in favor of disqualification."**
+**The court could decide who was fit to investigate before anybody proved the accusation against the mayor.** That is why the conflict question belongs at the beginning.
 
-The Court added: "Where the public prosecutor has refused to act and such refusal amounts to a serious dereliction of duty on his part, or where, in the unusual case, it would be highly improper for the public prosecutor and his deputies to act, the attorney general may [supersede]."
+The power to take over a county prosecution is narrow. *Amemiya* gives examples including serious dereliction through refusal to act and circumstances making action by the prosecutor and deputies highly improper. Compelling public interests must clearly require intervention. In *McGuire*, the court reaffirmed the county’s primary authority and the attorney general’s limited residual power.[^1][^3]
 
-The precedent remains current. The Hawaii Supreme Court cited *Amemiya* extensively in [*McGuire v. County of Hawaiʻi* (2025)](https://www.naag.org/attorney-general-journal/recent-attorney-general-powers-and-duties-cases-in-brief-late-2024-2/), confirming it remains active, authoritative, governing law.
+Taking over a county case, disqualifying a prosecutor and appointing outside counsel are three different decisions. Which conflict standard did Lopez apply to her own office, and who could overrule her?
 
 The appointment relationships differ:
 
@@ -256,9 +256,7 @@ The appointment relationships differ:
 | **Conflict** | Prosecutor investigating his appointing authority | AG investigating another senior official in the same administration |
 | **Resolution** | Disqualification + special prosecutor | AG refuses disqualification |
 
-In 1981, the Attorney General demanded that a prosecutor investigating his appointing authority step aside. In 2026, the Attorney General retained an investigation involving another senior official in her administration. The relationships are different. The public-trust question remains whether the particular circumstances warrant disqualification or outside review.
-
-The precedent leaves modern facts for modern review while setting the public-trust standard: serious doubt should favor disqualification.
+Fasi appointed Sapienza. Green appointed Lopez. **Who outside the administration examined the case for keeping the investigation inside it?** Identify the reviewer, the relationships disclosed and the written decision.
 
 ---
 
@@ -394,7 +392,7 @@ The July charges demonstrate that this arrangement can produce a prosecution of 
 
 The [Clean Elections Hawaii Coalition](https://www.hawaiipublicradio.org/local-news/2026-02-13/hawaii-ag-says-no-conflict-her-investigation-of-alleged-35k-lawmaker-exchange) — 40 organizations — stated it: "The Executive Branch cannot investigate itself. Public trust in government has been severely impacted by recent revelations. Restoring public trust requires an appropriate arm's length distance from the interested parties in the Executive Branch."
 
-The Hawaii Supreme Court stated the same principle in 1981: **"Any serious doubt will be resolved in favor of disqualification."**
+The coalition proposes a categorical rule. In *Amemiya*, the court asked how to resolve serious doubt about these particular prosecutors and answered **“in favor of disqualification.”**[^1]
 
 The public record establishes the following:
 
@@ -435,3 +433,9 @@ Data compiled from [AG news releases](https://ag.hawaii.gov/), federal court fil
 The July case changes the earlier comparison: the list now includes a prosecution of a sitting elected official. An indictment states accusations, not guilt. The earlier claim that SIPD’s visible output had not reached senior political officials is withdrawn.
 
 [^july-case]: [Indictment, State v. Solidum et al., 1CPC-26-0000936, filed July 24, 2026](https://www.hawaiifreepress.com/Portals/0/Article%20Attachments/Article%20Attachments%202026/INDICTMENT%20Luke%20Fuchigami%20Solidum%20Yamane%20Asuncion%20July%2024%202026.pdf) (court document hosted by Hawaiʻi Free Press), including Luke’s bribery and candidate-report charges and the campaign-contribution allegations. [Civil Beat’s July 24 report](https://www.civilbeat.org/2026/07/bribery-charges-sylvia-luke-ex-state-rep-and-others-indicted-in-corruption-case/) identifies the AG/SIPD investigation and explains that the indictment does not directly allege a $35,000 cash handover. The allegations remain unadjudicated.
+
+[^1]: [*Amemiya v. Sapienza*](https://law.justia.com/cases/hawaii/supreme-court/1981/6463-2.html), 63 Haw. 424, 629 P.2d 1126, 1128–30 (1981), injunction, residual authority and disqualification.
+
+[^2]: [“Hawaii’s Political Wars,” *Washington Post*](https://www.washingtonpost.com/archive/politics/1977/12/05/hawaiis-political-wars/e637dbfb-7c6a-4f25-a48a-cbe881c22990/), December 1977, account of the allegations and Cooper’s appointment.
+
+[^3]: [*McGuire v. County of Hawaiʻi*](https://caselaw.findlaw.com/court/hi-supreme-court/117139059.html), SCCQ-24-0000165 (Apr. 8, 2025), part V.

@@ -8826,6 +8826,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-30T14:16:08.329491+00:00"
   },
+  "news/ai-security/etherscan-says-attackers-exploited-asp-net-and-iis-flaws-to-breach-some-servers": {
+    "slug": "news/ai-security/etherscan-says-attackers-exploited-asp-net-and-iis-flaws-to-breach-some-servers",
+    "meta_description": "Ravie Lakshmanan Dec 14, 2026 Web Security / Blockchain Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers\",\n  \"description\": \"Ravie Lakshmanan Dec 14, 2026 Web Security / Blockchain Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of...\",\n  \"datePublished\": \"2026-12-17T01:10:05.543254+00:00\",\n  \"dateModified\": \"2026-12-17T01:10:05.543254+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T01:10:39.668793+00:00"
+  },
   "news/ai-security/european-commission-confirms-ai-assisted-cyberattack-disrupted-services": {
     "slug": "news/ai-security/european-commission-confirms-ai-assisted-cyberattack-disrupted-services",
     "meta_description": "The European Commission has confirmed falling victim to an AI-assisted cyberattack that disrupted several of its services.",
@@ -13432,6 +13439,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:29.303239+00:00"
   },
+  "news/ai-security/malware-found-in-official-mailbird-email-client-installers-and-in-app-updates-for-windows": {
+    "slug": "news/ai-security/malware-found-in-official-mailbird-email-client-installers-and-in-app-updates-for-windows",
+    "meta_description": "Swati Khandelwal Dec 14, 2026 Endpoint Security / Malware Some official Windows installers and in-app updates for Mailbird Next , the rebuilt...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows\",\n  \"description\": \"Swati Khandelwal Dec 14, 2026 Endpoint Security / Malware Some official Windows installers and in-app updates for Mailbird Next , the rebuilt...\",\n  \"datePublished\": \"2026-12-17T01:10:05.120851+00:00\",\n  \"dateModified\": \"2026-12-17T01:10:05.120851+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T01:10:38.341904+00:00"
+  },
   "news/ai-security/mandiant-finds-shinyhunters-style-vishing-attacks-stealing-mfa-to-breach-saas-platforms": {
     "slug": "news/ai-security/mandiant-finds-shinyhunters-style-vishing-attacks-stealing-mfa-to-breach-saas-platforms",
     "meta_description": "Ravie Lakshmanan Jan 31, 2026 Social Engineering / SaaS Security Google-owned Mandiant on Friday said it identified an \"expansion in threat...",
@@ -15153,6 +15167,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Official MCP Python SDK Flaw Can Let Malicious Servers Steal OAuth Credentials\",\n  \"description\": \"Swati Khandelwal Sep 29, 2026 Identity Security / Artificial Intelligence A malicious MCP server could trick an application built on the official...\",\n  \"datePublished\": \"2026-10-07T01:16:10.107372+00:00\",\n  \"dateModified\": \"2026-10-07T01:16:10.107372+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/09/official-mcp-python-sdk-flaw-can-let.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/09/official-mcp-python-sdk-flaw-can-let.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-07T01:17:22.835235+00:00"
+  },
+  "news/ai-security/official-zotero-mcp-server-release-hijacked-to-deliver-malware-for-windows-and-macos": {
+    "slug": "news/ai-security/official-zotero-mcp-server-release-hijacked-to-deliver-malware-for-windows-and-macos",
+    "meta_description": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS\",\n  \"description\": \"Threat actors compromised \\\"zotero-mcp-server,\\\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver...\",\n  \"datePublished\": \"2026-12-17T01:10:04.151833+00:00\",\n  \"dateModified\": \"2026-12-17T01:10:04.151833+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T01:10:38.802263+00:00"
   },
   "news/ai-security/ollama-out-of-bounds-read-vulnerability-allows-remote-process-memory-leak": {
     "slug": "news/ai-security/ollama-out-of-bounds-read-vulnerability-allows-remote-process-memory-leak",
@@ -18983,6 +19004,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-14T16:16:06.206484+00:00"
   },
+  "news/ai-security/upcoming-speaking-engagements-58079d": {
+    "slug": "news/ai-security/upcoming-speaking-engagements-58079d",
+    "meta_description": "This is a current list of where and when I am scheduled to speak: * I’m speaking at Capricon 47 in Chicago, Illinois, USA.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Upcoming Speaking Engagements\",\n  \"description\": \"This is a current list of where and when I am scheduled to speak: * I’m speaking at Capricon 47 in Chicago, Illinois, USA.\",\n  \"datePublished\": \"2026-12-17T01:10:05.891160+00:00\",\n  \"dateModified\": \"2026-12-17T01:10:05.891160+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T01:10:39.215693+00:00"
+  },
   "news/ai-security/upcoming-speaking-engagements-82b732": {
     "slug": "news/ai-security/upcoming-speaking-engagements-82b732",
     "meta_description": "This is a current list of where and when I am scheduled to speak: I’m giving a virtual talk on “The Security of Trust in the Age of AI,” hosted by...",
@@ -20277,6 +20305,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?\",\n  \"description\": \"Many board members can tell you how much their organizations spend on cybersecurity. Fewer can tell you how long the business can keep operating...\",\n  \"datePublished\": \"2026-12-16T19:34:58.540922+00:00\",\n  \"dateModified\": \"2026-12-16T19:34:58.540922+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time\"\n  },\n  \"url\": \"https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-16T19:35:40.539820+00:00"
+  },
+  "news/ai-security/your-ci-cd-pipeline-has-production-access-who-controls-it": {
+    "slug": "news/ai-security/your-ci-cd-pipeline-has-production-access-who-controls-it",
+    "meta_description": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Your CI/CD Pipeline Has Production Access. Who Controls It?\",\n  \"description\": \"CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are...\",\n  \"datePublished\": \"2026-12-17T01:10:04.640076+00:00\",\n  \"dateModified\": \"2026-12-17T01:10:04.640076+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-17T01:10:40.103995+00:00"
   },
   "news/ai-security/your-digital-footprint-can-lead-right-to-your-front-door": {
     "slug": "news/ai-security/your-digital-footprint-can-lead-right-to-your-front-door",
