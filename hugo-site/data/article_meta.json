@@ -4108,6 +4108,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:18:58.522690+00:00"
   },
+  "news/ai-research/smolswarm-learning-to-collaborate-through-self-distillation": {
+    "slug": "news/ai-research/smolswarm-learning-to-collaborate-through-self-distillation",
+    "meta_description": "&gt; We show how a simple training recipe can turn open models into effective teammates, matching the performance of larger swarms with a fraction...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"SmolSwarm: learning to collaborate through self-distillation\",\n  \"description\": \"&gt; We show how a simple training recipe can turn open models into effective teammates, matching the performance of larger swarms with a fraction...\",\n  \"datePublished\": \"2026-12-18T01:00:42.158103+00:00\",\n  \"dateModified\": \"2026-12-18T01:00:42.158103+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/smolswarm\"\n  },\n  \"url\": \"https://huggingface.co/blog/smolswarm\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-18T01:01:05.103420+00:00"
+  },
   "news/ai-research/solving-the-solvent-problem": {
     "slug": "news/ai-research/solving-the-solvent-problem",
     "meta_description": "Lithium-ion batteries are the leading choice in today’s electric vehicle and battery energy storage system industries, but they contain a number...",
@@ -6873,6 +6880,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-12T23:18:42.562401+00:00"
   },
+  "news/ai-security/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june": {
+    "slug": "news/ai-security/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june",
+    "meta_description": "Russia’s security service was behind a cyberattack on the U.K. energy sector in June, British Prime Minister Andy Burnham said Monday.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June\",\n  \"description\": \"Russia’s security service was behind a cyberattack on the U.K. energy sector in June, British Prime Minister Andy Burnham said Monday.\",\n  \"datePublished\": \"2026-12-18T01:00:18.190504+00:00\",\n  \"dateModified\": \"2026-12-18T01:00:18.190504+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june\"\n  },\n  \"url\": \"https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-18T01:01:04.642333+00:00"
+  },
   "news/ai-security/britons-set-to-spend-ps4bn-more-this-black-friday-despite-scam-fears": {
     "slug": "news/ai-security/britons-set-to-spend-ps4bn-more-this-black-friday-despite-scam-fears",
     "meta_description": "Spending is set to reach almost £14 billion over the sales event, with consumers holding off on major purchases beforehand and planning to buy for...",
@@ -8538,6 +8552,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Dell RecoverPoint for VMs Zero-Day CVE-2026-22769 Exploited Since Mid-2024\",\n  \"description\": \"A maximum severity security vulnerability in Dell RecoverPoint for Virtual Machines has been exploited as a zero-day by a suspected China-nexus...\",\n  \"datePublished\": \"2026-02-27T06:25:17.178358+00:00\",\n  \"dateModified\": \"2026-02-27T06:25:17.178358+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/02/dell-recoverpoint-for-vms-zero-day-cve.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/02/dell-recoverpoint-for-vms-zero-day-cve.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-09T04:46:17.222086+00:00"
+  },
+  "news/ai-security/deloitte-notifies-us-employees-of-payroll-data-breach": {
+    "slug": "news/ai-security/deloitte-notifies-us-employees-of-payroll-data-breach",
+    "meta_description": "Professional services giant Deloitte is notifying employees in the US that their personal information might have been compromised in a data breach.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Deloitte Notifies US Employees of Payroll Data Breach\",\n  \"description\": \"Professional services giant Deloitte is notifying employees in the US that their personal information might have been compromised in a data breach.\",\n  \"datePublished\": \"2026-12-18T01:00:17.546777+00:00\",\n  \"dateModified\": \"2026-12-18T01:00:17.546777+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach\"\n  },\n  \"url\": \"https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-18T01:01:02.875411+00:00"
   },
   "news/ai-security/denmark-accuses-russia-of-conducting-two-cyberattacks": {
     "slug": "news/ai-security/denmark-accuses-russia-of-conducting-two-cyberattacks",
@@ -13579,6 +13600,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-22T20:29:49.152795+00:00"
   },
+  "news/ai-security/medcom-solutions-data-breach-affects-500000-people": {
+    "slug": "news/ai-security/medcom-solutions-data-breach-affects-500000-people",
+    "meta_description": "Healthcare software and services provider MedCom Solutions has notified the US Department of Health and Human Services (HHS) that a data breach...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"MedCom Solutions Data Breach Affects 500,000 People\",\n  \"description\": \"Healthcare software and services provider MedCom Solutions has notified the US Department of Health and Human Services (HHS) that a data breach...\",\n  \"datePublished\": \"2026-12-18T01:00:17.113023+00:00\",\n  \"dateModified\": \"2026-12-18T01:00:17.113023+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people\"\n  },\n  \"url\": \"https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-18T01:01:03.800844+00:00"
+  },
   "news/ai-security/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents": {
     "slug": "news/ai-security/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents",
     "meta_description": "US medical imaging giant RadNet on Friday disclosed a series of cybersecurity incidents involving possible patient data exposure and disruptions...",
@@ -14362,6 +14390,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Multi-Stage VOID#GEIST Malware Delivering XWorm, AsyncRAT, and Xeno RAT\",\n  \"description\": \"Cybersecurity researchers have disclosed details of a multi-stage malware campaign that uses batch scripts as a pathway to deliver various...\",\n  \"datePublished\": \"2026-03-09T23:27:03.422843+00:00\",\n  \"dateModified\": \"2026-03-09T23:27:03.422843+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/03/multi-stage-voidgeist-malware.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/03/multi-stage-voidgeist-malware.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-09T23:27:46.066615+00:00"
+  },
+  "news/ai-security/multiple-stages-phishing-with-lure-stored-in-an-html-div-mon-dec-14th": {
+    "slug": "news/ai-security/multiple-stages-phishing-with-lure-stored-in-an-html-div-mon-dec-14th",
+    "meta_description": "High database load. try again later.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Multiple Stages Phishing with Lure Stored in an HTML , (Mon, Dec 14th)\",\n  \"description\": \"High database load. try again later.\",\n  \"datePublished\": \"2026-12-18T01:00:24.686905+00:00\",\n  \"dateModified\": \"2026-12-18T01:00:24.686905+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33622\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33622\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-18T01:01:04.212601+00:00"
   },
   "news/ai-security/mustang-panda-deploys-updated-coolclient-backdoor-in-government-cyber-attacks": {
     "slug": "news/ai-security/mustang-panda-deploys-updated-coolclient-backdoor-in-government-cyber-attacks",
@@ -19144,6 +19179,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-10T20:21:27.447603+00:00"
   },
+  "news/ai-security/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks": {
+    "slug": "news/ai-security/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks",
+    "meta_description": "At least 80 US government servers have been hacked as the exploitation of the new Microsoft .NET Framework vulnerability dubbed NemesIIS is...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks\",\n  \"description\": \"At least 80 US government servers have been hacked as the exploitation of the new Microsoft .NET Framework vulnerability dubbed NemesIIS is...\",\n  \"datePublished\": \"2026-12-18T01:00:17.930611+00:00\",\n  \"dateModified\": \"2026-12-18T01:00:17.930611+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks\"\n  },\n  \"url\": \"https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-18T01:01:03.368836+00:00"
+  },
   "news/ai-security/usable-security-at-luxury-hotels": {
     "slug": "news/ai-security/usable-security-at-luxury-hotels",
     "meta_description": "Interesting case study from luxury hotels. Attackers used a fake booking request to gain access to a reservations inbox, where they copied genuine...",
@@ -21713,6 +21755,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:07.818798+00:00"
   },
+  "news/comp-journalism/europe-will-keep-funding-the-newsrooms-that-used-to-reach-everybody": {
+    "slug": "news/comp-journalism/europe-will-keep-funding-the-newsrooms-that-used-to-reach-everybody",
+    "meta_description": "By the fifth time someone said “All eyes on Hungary,” I was getting a little self-conscious. We were at an international conference on the future...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Europe will keep funding the newsrooms that used to reach everybody\",\n  \"description\": \"By the fifth time someone said “All eyes on Hungary,” I was getting a little self-conscious. We were at an international conference on the future...\",\n  \"datePublished\": \"2026-12-18T01:00:54.292820+00:00\",\n  \"dateModified\": \"2026-12-18T01:00:54.292820+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/europe-will-keep-funding-the-newsrooms-that-used-to-reach-everybody\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/europe-will-keep-funding-the-newsrooms-that-used-to-reach-everybody\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-18T01:01:05.499533+00:00"
+  },
   "news/comp-journalism/european-publishers-seek-ps552m-from-google-claiming-ad-market-abuse": {
     "slug": "news/comp-journalism/european-publishers-seek-ps552m-from-google-claiming-ad-market-abuse",
     "meta_description": "Google Ad Manager. Picture: Shutterstock/IB Photography More than 20 European news publishers are taking legal action against Google seeking...",
@@ -24261,6 +24310,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-15T23:31:58.385199+00:00"
   },
+  "news/comp-journalism/newsrooms-will-learn-to-sunset-with-dignity": {
+    "slug": "news/comp-journalism/newsrooms-will-learn-to-sunset-with-dignity",
+    "meta_description": "The sun is setting on journalism as we know it. The finished article, the highly produced 90-second broadcast package for the mass audience and...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Newsrooms will learn to sunset with dignity\",\n  \"description\": \"The sun is setting on journalism as we know it. The finished article, the highly produced 90-second broadcast package for the mass audience and...\",\n  \"datePublished\": \"2026-12-18T01:00:55.272048+00:00\",\n  \"dateModified\": \"2026-12-18T01:00:55.272048+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/newsrooms-will-learn-to-sunset-with-dignity\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/newsrooms-will-learn-to-sunset-with-dignity\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-18T01:01:06.022104+00:00"
+  },
   "news/comp-journalism/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior": {
     "slug": "news/comp-journalism/newsrooms-will-use-simulation-intelligence-to-predict-audience-behavior",
     "meta_description": "Humans have had a perpetual fascination with predicting the future. From Minority Report in 2002 to Black Mirror in 2025, we’ve continued to...",
@@ -25668,6 +25724,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-14T00:36:14.403611+00:00"
   },
+  "news/comp-journalism/the-news-will-struggle-to-explain-ai-to-a-divided-public": {
+    "slug": "news/comp-journalism/the-news-will-struggle-to-explain-ai-to-a-divided-public",
+    "meta_description": "To say it’s been an eventful year for AI would be an understatement. AI capabilities are advancing rapidly, as the U.K.’s AI Security Institute...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The news will struggle to explain AI to a divided public\",\n  \"description\": \"To say it’s been an eventful year for AI would be an understatement. AI capabilities are advancing rapidly, as the U.K.’s AI Security Institute...\",\n  \"datePublished\": \"2026-12-18T01:00:55.907994+00:00\",\n  \"dateModified\": \"2026-12-18T01:00:55.907994+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-news-will-struggle-to-explain-ai-to-a-divided-public\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-news-will-struggle-to-explain-ai-to-a-divided-public\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-18T01:01:06.398375+00:00"
+  },
   "news/comp-journalism/the-nieman-lab-news-about-news-quiz-november-13-2026": {
     "slug": "news/comp-journalism/the-nieman-lab-news-about-news-quiz-november-13-2026",
     "meta_description": "It’s been another busy week. Recap it with the second edition of the Nieman Lab News-About-News Quiz, your weekly incentive to keep up with the...",
@@ -25738,6 +25801,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-02T04:22:28.913455+00:00"
   },
+  "news/comp-journalism/the-solo-newsletter-stops-being-a-solo-job": {
+    "slug": "news/comp-journalism/the-solo-newsletter-stops-being-a-solo-job",
+    "meta_description": "In late November, The Wall Street Journal reported that “ the newsletter boom is losing steam ,” and pointed to Substack, where revenue isn’t...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The solo newsletter stops being a solo job\",\n  \"description\": \"In late November, The Wall Street Journal reported that “ the newsletter boom is losing steam ,” and pointed to Substack, where revenue isn’t...\",\n  \"datePublished\": \"2026-12-18T01:00:54.814419+00:00\",\n  \"dateModified\": \"2026-12-18T01:00:54.814419+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-solo-newsletter-stops-being-a-solo-job\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-solo-newsletter-stops-being-a-solo-job\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-18T01:01:06.791798+00:00"
+  },
   "news/comp-journalism/the-technology-news-website-hiring-not-firing-with-ps11m-turnover": {
     "slug": "news/comp-journalism/the-technology-news-website-hiring-not-firing-with-ps11m-turnover",
     "meta_description": "B2B media brand Data Center Dynamics has seen its turnover increase by 175% to more than £11m a year since 2020 helped by the AI boom.",
@@ -25800,6 +25870,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The year newsrooms lawyer up or get lawyered\",\n  \"description\": \"The most important decisions impacting how we experience American journalism next year may not be made by reporters and editors, but by lawyers...\",\n  \"datePublished\": \"2026-12-17T23:49:54.958837+00:00\",\n  \"dateModified\": \"2026-12-17T23:49:54.958837+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-year-newsrooms-lawyer-up-or-get-lawyered\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-year-newsrooms-lawyer-up-or-get-lawyered\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-17T23:50:09.089237+00:00"
+  },
+  "news/comp-journalism/the-year-to-build-a-connected-audience": {
+    "slug": "news/comp-journalism/the-year-to-build-a-connected-audience",
+    "meta_description": "It’s hardly been a quiet year for audience teams. It was the year that bots started to outnumber humans on the internet , the year Google claimed...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The year to build a connected audience\",\n  \"description\": \"It’s hardly been a quiet year for audience teams. It was the year that bots started to outnumber humans on the internet , the year Google claimed...\",\n  \"datePublished\": \"2026-12-18T01:00:55.494998+00:00\",\n  \"dateModified\": \"2026-12-18T01:00:55.494998+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-year-to-build-a-connected-audience\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-year-to-build-a-connected-audience\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-18T01:01:07.257639+00:00"
   },
   "news/comp-journalism/the-year-vulture-capital-gets-bored-with-journalism": {
     "slug": "news/comp-journalism/the-year-vulture-capital-gets-bored-with-journalism",
