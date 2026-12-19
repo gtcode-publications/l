@@ -566,6 +566,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:18:09.902553+00:00"
   },
+  "news/ai-research/arabic-asr-with-nvidia-nemotron-3-5-transcribe-why-the-prompt-language-matters": {
+    "slug": "news/ai-research/arabic-asr-with-nvidia-nemotron-3-5-transcribe-why-the-prompt-language-matters",
+    "meta_description": "If the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic? For Arabic transcription, it’s...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters\",\n  \"description\": \"If the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic? For Arabic transcription, it’s...\",\n  \"datePublished\": \"2026-12-19T02:32:55.131148+00:00\",\n  \"dateModified\": \"2026-12-19T02:32:55.131148+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts\"\n  },\n  \"url\": \"https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T02:33:24.575612+00:00"
+  },
   "news/ai-research/architectural-choices-in-china-s-open-source-ai-ecosystem-building-beyond-deepseek": {
     "slug": "news/ai-research/architectural-choices-in-china-s-open-source-ai-ecosystem-building-beyond-deepseek",
     "meta_description": "--- This is the second blog in a three-part series on China's open source community's historical advancements since January 2025's \"DeepSeek...",
@@ -901,6 +908,13 @@
     "json_ld": "{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Computer-aided diagnosis for lung cancer screening\",\n  \"description\": \"Google researchers investigate how machine learning models can effectively communicate findings to radiologists for improved lung cancer screening using CT imaging.\",\n  \"datePublished\": \"2025-11-12T22:51:26Z\",\n  \"dateModified\": \"2025-11-12T22:51:26Z\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"\"\n    }\n  },\n  \"mainEntityOfPage\": \"http://blog.research.google/2024/03/computer-aided-diagnosis-for-lung.html\",\n  \"sameAs\": \"http://blog.research.google/2024/03/computer-aided-diagnosis-for-lung.html\"\n}",
     "agent_callout": "",
     "generated_at": "2025-11-13T00:30:04.798087+00:00"
+  },
+  "news/ai-research/concerto-biosciences-is-tapping-into-the-power-of-microbial-communities": {
+    "slug": "news/ai-research/concerto-biosciences-is-tapping-into-the-power-of-microbial-communities",
+    "meta_description": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Concerto Biosciences is tapping into the power of microbial communities\",\n  \"description\": \"The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other...\",\n  \"datePublished\": \"2026-12-19T02:32:54.214089+00:00\",\n  \"dateModified\": \"2026-12-19T02:32:54.214089+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218\"\n  },\n  \"url\": \"https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T02:33:25.517451+00:00"
   },
   "news/ai-research/connecting-research-to-policy-on-capitol-hill": {
     "slug": "news/ai-research/connecting-research-to-policy-on-capitol-hill",
@@ -4360,6 +4374,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-07T03:18:15.510748+00:00"
   },
+  "news/ai-research/the-finest-qwen4-harness-adapters-a-single-lora-adapter-for-efficient-agentic-coding-at-every-reasoning-level": {
+    "slug": "news/ai-research/the-finest-qwen4-harness-adapters-a-single-lora-adapter-for-efficient-agentic-coding-at-every-reasoning-level",
+    "meta_description": "Think like `high` , spend like `low` . On SWE-bench Pro Hard, our Qwen4-35B-A3B harness adapter at `high` reasoning effort uses 21% fewer output...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level\",\n  \"description\": \"Think like `high` , spend like `low` . On SWE-bench Pro Hard, our Qwen4-35B-A3B harness adapter at `high` reasoning effort uses 21% fewer output...\",\n  \"datePublished\": \"2026-12-19T02:32:56.054690+00:00\",\n  \"dateModified\": \"2026-12-19T02:32:56.054690+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/qwen4-harness-adapters\"\n  },\n  \"url\": \"https://huggingface.co/blog/qwen4-harness-adapters\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T02:33:25.125174+00:00"
+  },
   "news/ai-research/the-future-of-the-global-open-source-ai-ecosystem-from-deepseek-to-ai": {
     "slug": "news/ai-research/the-future-of-the-global-open-source-ai-ecosystem-from-deepseek-to-ai",
     "meta_description": "--- This is the third and final blog in a three-part series on China's open source community's historical advancements since January 2025's...",
@@ -5066,6 +5087,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"2026 64-Bits Malware Trend, (Mon, Feb 16th)\",\n  \"description\": \"In 2022 (time flies!), I wrote a diary about the 32-bits VS. 64-bits malware landscape [1 ]. It demonstrated that, despite the growing number of...\",\n  \"datePublished\": \"2026-02-27T04:26:05.935206+00:00\",\n  \"dateModified\": \"2026-02-27T04:26:05.935206+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/32718\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/32718\"\n}",
     "agent_callout": "",
     "generated_at": "2026-02-27T04:26:54.603314+00:00"
+  },
+  "news/ai-security/2026-cyber-threat-trends-no-soc-can-afford-to-ignore-in-2027": {
+    "slug": "news/ai-security/2026-cyber-threat-trends-no-soc-can-afford-to-ignore-in-2027",
+    "meta_description": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027\",\n  \"description\": \"By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the...\",\n  \"datePublished\": \"2026-12-19T02:32:37.784491+00:00\",\n  \"dateModified\": \"2026-12-19T02:32:37.784491+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T02:33:23.726224+00:00"
   },
   "news/ai-security/2026-the-year-of-ai-assisted-attacks": {
     "slug": "news/ai-security/2026-the-year-of-ai-assisted-attacks",
@@ -6138,6 +6166,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-23T05:48:41.287455+00:00"
   },
+  "news/ai-security/apple-ios-27-3-brings-back-icloud-private-relay-bug-exposing-real-ip-addresses": {
+    "slug": "news/ai-security/apple-ios-27-3-brings-back-icloud-private-relay-bug-exposing-real-ip-addresses",
+    "meta_description": "Ravie Lakshmanan Dec 15, 2026 Vulnerability / Privacy Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses\",\n  \"description\": \"Ravie Lakshmanan Dec 15, 2026 Vulnerability / Privacy Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release...\",\n  \"datePublished\": \"2026-12-19T02:32:37.077892+00:00\",\n  \"dateModified\": \"2026-12-19T02:32:37.077892+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T02:33:24.200255+00:00"
+  },
   "news/ai-security/apple-issues-security-updates-after-two-webkit-flaws-found-exploited-in-the-wild": {
     "slug": "news/ai-security/apple-issues-security-updates-after-two-webkit-flaws-found-exploited-in-the-wild",
     "meta_description": "Dec 13, 2025 Ravie Lakshmanan Zero-Day / Vulnerability Apple on Friday released security updates for iOS, iPadOS, macOS, tvOS, watchOS, visionOS,...",
@@ -6697,6 +6732,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Bernie Sanders’ AI Sovereign Wealth Fund Plan\",\n  \"description\": \"Let no one accuse Bernie Sanders of ducking the big questions. Writing in the New York Times last week, the senator asked : “Will the future of...\",\n  \"datePublished\": \"2026-06-12T21:48:18.185502+00:00\",\n  \"dateModified\": \"2026-06-12T21:48:18.185502+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/06/bernie-sanders-ai-sovereign-wealth-fund-plan.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/06/bernie-sanders-ai-sovereign-wealth-fund-plan.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-06-12T21:49:06.034187+00:00"
+  },
+  "news/ai-security/bex-supply-chain-attack-dumps-production-secrets-into-public-github-actions-logs": {
+    "slug": "news/ai-security/bex-supply-chain-attack-dumps-production-secrets-into-public-github-actions-logs",
+    "meta_description": "Ravie Lakshmanan Dec 15, 2026 Supply Chain Security / DevSecOps Cybersecurity researchers have identified a software supply chain attack targeting...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs\",\n  \"description\": \"Ravie Lakshmanan Dec 15, 2026 Supply Chain Security / DevSecOps Cybersecurity researchers have identified a software supply chain attack targeting...\",\n  \"datePublished\": \"2026-12-19T02:32:36.247454+00:00\",\n  \"dateModified\": \"2026-12-19T02:32:36.247454+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T02:33:22.731052+00:00"
   },
   "news/ai-security/beyond-iam-silos-why-the-identity-security-fabric-is-essential-for-securing-ai-and-non-human-identities": {
     "slug": "news/ai-security/beyond-iam-silos-why-the-identity-security-fabric-is-essential-for-securing-ai-and-non-human-identities",
@@ -9406,6 +9448,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Fix SOC Blind Spots: See Threats to Your Industry & Country in Real Time\",\n  \"description\": \"Modern security teams often feel like they're driving through fog with failing headlights. Threats accelerate, alerts multiply, and SOCs struggle...\",\n  \"datePublished\": \"2025-12-19T00:03:16.311365+00:00\",\n  \"dateModified\": \"2025-12-19T00:03:16.311365+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2025/12/fix-soc-blind-spots-see-threats-to-your.html\"\n  },\n  \"url\": \"https://thehackernews.com/2025/12/fix-soc-blind-spots-see-threats-to-your.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:47.400899+00:00"
+  },
+  "news/ai-security/flawed-signatures-let-researchers-recover-678-bitcoin-taproot-private-keys-that-held-103-btc": {
+    "slug": "news/ai-security/flawed-signatures-let-researchers-recover-678-bitcoin-taproot-private-keys-that-held-103-btc",
+    "meta_description": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC\",\n  \"description\": \"Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private...\",\n  \"datePublished\": \"2026-12-19T02:32:36.671744+00:00\",\n  \"dateModified\": \"2026-12-19T02:32:36.671744+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T02:33:23.140605+00:00"
   },
   "news/ai-security/flax-typhoon-exploits-five-flaws-as-cisa-sets-october-11-deadline-for-federal-agencies": {
     "slug": "news/ai-security/flax-typhoon-exploits-five-flaws-as-cisa-sets-october-11-deadline-for-federal-agencies",
@@ -12262,6 +12311,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Tuesday, August 4th, 2026 https://isc.sans.edu/podcastdetail/10036, (Tue, Aug 4th)\",\n  \"description\": \"ISC Stormcast For Tuesday, August 4th, 2026 &lt;https://isc.sans.edu/podcastdetail/10036&gt;\",\n  \"datePublished\": \"2026-09-10T00:59:21.538065+00:00\",\n  \"dateModified\": \"2026-09-10T00:59:21.538065+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33212\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33212\"\n}",
     "agent_callout": "",
     "generated_at": "2026-09-10T01:00:59.884446+00:00"
+  },
+  "news/ai-security/isc-stormcast-for-tuesday-december-15th-2026-https-isc-sans-edu-podcastdetail-10218-tue-dec-15th": {
+    "slug": "news/ai-security/isc-stormcast-for-tuesday-december-15th-2026-https-isc-sans-edu-podcastdetail-10218-tue-dec-15th",
+    "meta_description": "ISC Stormcast For Tuesday, December 15th, 2026 &lt;https://isc.sans.edu/podcastdetail/10218&gt;",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)\",\n  \"description\": \"ISC Stormcast For Tuesday, December 15th, 2026 &lt;https://isc.sans.edu/podcastdetail/10218&gt;\",\n  \"datePublished\": \"2026-12-19T02:32:35.808138+00:00\",\n  \"dateModified\": \"2026-12-19T02:32:35.808138+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33624\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33624\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T02:33:22.275905+00:00"
   },
   "news/ai-security/isc-stormcast-for-tuesday-december-16th-2025-https-isc-sans-edu-podcastdetail-9740": {
     "slug": "news/ai-security/isc-stormcast-for-tuesday-december-16th-2025-https-isc-sans-edu-podcastdetail-9740",
@@ -20481,6 +20537,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:07.346327+00:00"
   },
+  "news/comp-journalism/2027-will-see-a-slew-of-young-audience-strategies-and-many-may-fail": {
+    "slug": "news/comp-journalism/2027-will-see-a-slew-of-young-audience-strategies-and-many-may-fail",
+    "meta_description": "If journalism were to triage its problems for 2027, it would be hard-pressed to pick the most urgent challenge. Generative AI has seen search...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"2027 will see a slew of young audience strategies — and many may fail\",\n  \"description\": \"If journalism were to triage its problems for 2027, it would be hard-pressed to pick the most urgent challenge. Generative AI has seen search...\",\n  \"datePublished\": \"2026-12-19T02:33:14.310321+00:00\",\n  \"dateModified\": \"2026-12-19T02:33:14.310321+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/2027-will-see-a-slew-of-young-audience-strategies-and-many-may-fail\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/2027-will-see-a-slew-of-young-audience-strategies-and-many-may-fail\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T02:33:28.132508+00:00"
+  },
   "news/comp-journalism/27th-international-symposium-on-journalism-isoj": {
     "slug": "news/comp-journalism/27th-international-symposium-on-journalism-isoj",
     "meta_description": "January 17, 2026 Tweet @gijn&url=https://gijn.org/event/27th-international-symposium-on-journalism-isoj/) Facebook Print LinkedIn WhatsApp...",
@@ -21355,6 +21418,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Cision investigates and MyJobQuote maintains silence over fake experts network\",\n  \"description\": \"Stories featuring dubious experts US PR services giant Cision is now investigating the press releases it hosts for the site MyJobQuote which...\",\n  \"datePublished\": \"2025-12-27T12:03:47.273706+00:00\",\n  \"dateModified\": \"2025-12-27T12:03:47.273706+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news/cision-investigates-and-myjobquote-maintains-silence-over-fake-experts-network\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news/cision-investigates-and-myjobquote-maintains-silence-over-fake-experts-network\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:07.667312+00:00"
+  },
+  "news/comp-journalism/city-am-heads-for-second-year-in-profit-as-two-thirds-of-revenue-now-non-print": {
+    "slug": "news/comp-journalism/city-am-heads-for-second-year-in-profit-as-two-thirds-of-revenue-now-non-print",
+    "meta_description": "City AM CEO Harry Owen, and latest City AM Budget front page from 29 October 2026. Pictures: City AM City AM is set to mark a second consecutive...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"City AM heads for second year in profit as two-thirds of revenue now non-print\",\n  \"description\": \"City AM CEO Harry Owen, and latest City AM Budget front page from 29 October 2026. Pictures: City AM City AM is set to mark a second consecutive...\",\n  \"datePublished\": \"2026-12-19T02:33:13.482274+00:00\",\n  \"dateModified\": \"2026-12-19T02:33:13.482274+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news-leaders/city-am-heads-for-second-year-in-profit-as-two-thirds-of-revenue-now-non-print\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news-leaders/city-am-heads-for-second-year-in-profit-as-two-thirds-of-revenue-now-non-print\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T02:33:26.313742+00:00"
   },
   "news/comp-journalism/city-university-ends-newspaper-journalism-post-grad-after-44-years": {
     "slug": "news/comp-journalism/city-university-ends-newspaper-journalism-post-grad-after-44-years",
@@ -25535,6 +25605,13 @@
     "agent_callout": "",
     "generated_at": "2026-06-11T19:52:56.404352+00:00"
   },
+  "news/comp-journalism/the-boss-has-to-use-the-bot": {
+    "slug": "news/comp-journalism/the-boss-has-to-use-the-bot",
+    "meta_description": "If you’ve worked in a news org, you’ve likely seen a boss eager to praise new technology in public while barely touching it in private.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The boss has to use the bot\",\n  \"description\": \"If you’ve worked in a news org, you’ve likely seen a boss eager to praise new technology in public while barely touching it in private.\",\n  \"datePublished\": \"2026-12-19T02:33:14.042116+00:00\",\n  \"dateModified\": \"2026-12-19T02:33:14.042116+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-boss-has-to-use-the-bot\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-boss-has-to-use-the-bot\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T02:33:26.737494+00:00"
+  },
   "news/comp-journalism/the-boston-globes-western-mass-lesbian-bar-story-pulled-in-several-thousand-new-subscribers-in-about-72-hours": {
     "slug": "news/comp-journalism/the-boston-globes-western-mass-lesbian-bar-story-pulled-in-several-thousand-new-subscribers-in-about-72-hours",
     "meta_description": "Annalisa Quinn’s story published Tuesday in The Boston Globe Magazine — “ A Western Mass. lesbian bar required KN-95 masks.",
@@ -26305,6 +26382,13 @@
     "agent_callout": "",
     "generated_at": "2026-06-11T01:37:10.367763+00:00"
   },
+  "news/comp-journalism/video-creators-ai-and-quality-uk-and-us-media-leaders-share-plans-for-2027": {
+    "slug": "news/comp-journalism/video-creators-ai-and-quality-uk-and-us-media-leaders-share-plans-for-2027",
+    "meta_description": "Image verified as human made News leaders, left to right. Top: Politico CEO Goli Sheikholeslami, Reuters president Paul Bascobert, People Inc...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Video, creators, AI and quality: UK and US media leaders share plans for 2027\",\n  \"description\": \"Image verified as human made News leaders, left to right. Top: Politico CEO Goli Sheikholeslami, Reuters president Paul Bascobert, People Inc...\",\n  \"datePublished\": \"2026-12-19T02:33:12.277597+00:00\",\n  \"dateModified\": \"2026-12-19T02:33:12.277597+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news-leaders/news-industry-trends-2027\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news-leaders/news-industry-trends-2027\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T02:33:27.677724+00:00"
+  },
   "news/comp-journalism/video-is-now-literally-at-the-heart-of-the-sun-newsroom": {
     "slug": "news/comp-journalism/video-is-now-literally-at-the-heart-of-the-sun-newsroom",
     "meta_description": "The Sun’s From The Newsroom host Sam Homewood with data journalist Thomas Godfrey on the newsroom studio set. Picture: The Sun The Sun has made...",
@@ -26423,6 +26507,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"We’ll see a for-profit boom in local news\",\n  \"description\": \"Local news remains in crisis, as it has been now for decades. In 2027, I think we’ll see more local outlets experimenting with for-profit and...\",\n  \"datePublished\": \"2026-12-13T23:05:43.331489+00:00\",\n  \"dateModified\": \"2026-12-13T23:05:43.331489+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/well-see-a-for-profit-boom-in-local-news\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-13T23:05:53.876312+00:00"
+  },
+  "news/comp-journalism/well-see-if-local-tv-news-can-work-independent-and-online": {
+    "slug": "news/comp-journalism/well-see-if-local-tv-news-can-work-independent-and-online",
+    "meta_description": "If anyone can find out whether the local TV news format can thrive independently on a platform like Substack, YouTube, or something else in a...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"We’ll see if local TV news can work independent and online\",\n  \"description\": \"If anyone can find out whether the local TV news format can thrive independently on a platform like Substack, YouTube, or something else in a...\",\n  \"datePublished\": \"2026-12-19T02:33:14.643567+00:00\",\n  \"dateModified\": \"2026-12-19T02:33:14.643567+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/well-see-if-local-tv-news-can-work-independent-and-online\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/well-see-if-local-tv-news-can-work-independent-and-online\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T02:33:27.252502+00:00"
   },
   "news/comp-journalism/were-in-their-shit-theyre-not-in-ours-usa-today-co-execs-defend-palantir-deal": {
     "slug": "news/comp-journalism/were-in-their-shit-theyre-not-in-ours-usa-today-co-execs-defend-palantir-deal",
