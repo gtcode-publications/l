@@ -5067,6 +5067,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-15T04:11:16.025215+00:00"
   },
+  "news/ai-security/19-malicious-firefox-extensions-target-corporate-banking-passwords-cookies-and-one-time-codes": {
+    "slug": "news/ai-security/19-malicious-firefox-extensions-target-corporate-banking-passwords-cookies-and-one-time-codes",
+    "meta_description": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes\",\n  \"description\": \"Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from...\",\n  \"datePublished\": \"2026-12-19T18:31:57.342199+00:00\",\n  \"dateModified\": \"2026-12-19T18:31:57.342199+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T18:32:33.542424+00:00"
+  },
   "news/ai-security/1980s-hacker-manifesto": {
     "slug": "news/ai-security/1980s-hacker-manifesto",
     "meta_description": "Forty years ago, The Mentor— Loyd Blankenship —published “ The Conscience of a Hacker ” in Phrack . > You bet your ass we’re all alike… we’ve been...",
@@ -5717,6 +5724,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI-Powered Surveillance in Schools\",\n  \"description\": \"It all sounds pretty dystopian : > Inside a white stucco building in Southern California, video cameras compare faces of passersby against a...\",\n  \"datePublished\": \"2026-01-19T12:15:12.920843+00:00\",\n  \"dateModified\": \"2026-01-19T12:15:12.920843+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/01/ai-powered-surveillance-in-schools.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/01/ai-powered-surveillance-in-schools.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:57.752866+00:00"
+  },
+  "news/ai-security/ai-recovers-typing-from-audio": {
+    "slug": "news/ai-security/ai-recovers-typing-from-audio",
+    "meta_description": "Here’s someone who asked GPT Astra 6.3 to recover typing from a video. This isn’t new—we already know this is possible—but now it is easy and...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI Recovers Typing from Audio\",\n  \"description\": \"Here’s someone who asked GPT Astra 6.3 to recover typing from a video. This isn’t new—we already know this is possible—but now it is easy and...\",\n  \"datePublished\": \"2026-12-19T18:31:57.875460+00:00\",\n  \"dateModified\": \"2026-12-19T18:31:57.875460+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T18:32:33.919392+00:00"
   },
   "news/ai-security/ai-security": {
     "slug": "news/ai-security/ai-security",
@@ -7775,6 +7789,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"CISO's Expert Guide To AI Supply Chain Attacks\",\n  \"description\": \"AI-enabled supply chain attacks jumped 156% last year. Discover why traditional defenses are failing and what CISOs must do now to protect their organizations.\",\n  \"datePublished\": \"2025-11-13T00:50:00.604510+00:00\",\n  \"dateModified\": \"2025-11-13T00:50:00.604510+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"\"\n    }\n  },\n  \"mainEntityOfPage\": \"https://thehackernews.com/2025/11/cisos-expert-guide-to-ai-supply-chain.html\",\n  \"sameAs\": \"https://thehackernews.com/2025/11/cisos-expert-guide-to-ai-supply-chain.html\",\n  \"url\": \"https://thehackernews.com/2025/11/cisos-expert-guide-to-ai-supply-chain.html\"\n}",
     "agent_callout": "",
     "generated_at": "2025-11-13T00:50:37.982594+00:00"
+  },
+  "news/ai-security/citizen-developer-security-why-every-developer-needs-guardrails-as-the-credential-layer-expands": {
+    "slug": "news/ai-security/citizen-developer-security-why-every-developer-needs-guardrails-as-the-credential-layer-expands",
+    "meta_description": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands\",\n  \"description\": \"TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it...\",\n  \"datePublished\": \"2026-12-19T18:31:56.701212+00:00\",\n  \"dateModified\": \"2026-12-19T18:31:56.701212+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/citizen-developer-security-why-every.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/citizen-developer-security-why-every.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T18:32:35.068040+00:00"
   },
   "news/ai-security/citizen-lab-finds-cellebrite-tool-used-on-kenyan-activists-phone-in-police-custody": {
     "slug": "news/ai-security/citizen-lab-finds-cellebrite-tool-used-on-kenyan-activists-phone-in-police-custody",
@@ -17121,6 +17142,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-22T18:16:03.337661+00:00"
   },
+  "news/ai-security/self-spreading-worm-exploits-critical-asp-net-rce-flaw-to-infect-microsoft-iis-servers": {
+    "slug": "news/ai-security/self-spreading-worm-exploits-critical-asp-net-rce-flaw-to-infect-microsoft-iis-servers",
+    "meta_description": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers\",\n  \"description\": \"Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.\",\n  \"datePublished\": \"2026-12-19T18:31:57.000397+00:00\",\n  \"dateModified\": \"2026-12-19T18:31:57.000397+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T18:32:34.576010+00:00"
+  },
   "news/ai-security/sen-sanders-talks-to-claude-about-ai-and-privacy": {
     "slug": "news/ai-security/sen-sanders-talks-to-claude-about-ai-and-privacy",
     "meta_description": "Claude is actually pretty good on the issues. Tags: AI , privacy , video Posted on April 10, 2026 at 6:41 AM • 0 Comments",
@@ -17645,6 +17673,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Survey of 100+ Energy Systems Reveals Critical OT Cybersecurity Gaps\",\n  \"description\": \"A study by OMICRON has revealed widespread cybersecurity gaps in the operational technology (OT) networks of substations, power plants, and...\",\n  \"datePublished\": \"2026-01-29T12:15:13.383667+00:00\",\n  \"dateModified\": \"2026-01-29T12:15:13.383667+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/01/survey-of-100-energy-systems-reveals.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/01/survey-of-100-energy-systems-reveals.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:00.908778+00:00"
+  },
+  "news/ai-security/suspected-ai-agent-exploits-critical-citrix-netscaler-flaw-steals-configs-in-six-hour-attack": {
+    "slug": "news/ai-security/suspected-ai-agent-exploits-critical-citrix-netscaler-flaw-steals-configs-in-six-hour-attack",
+    "meta_description": "Ravie Lakshmanan Dec 15, 2026 Vulnerability / Artificial Intelligence An agentic threat actor is exploiting a newly patched critical security flaw...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack\",\n  \"description\": \"Ravie Lakshmanan Dec 15, 2026 Vulnerability / Artificial Intelligence An agentic threat actor is exploiting a newly patched critical security flaw...\",\n  \"datePublished\": \"2026-12-19T18:31:56.241511+00:00\",\n  \"dateModified\": \"2026-12-19T18:31:56.241511+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T18:32:33.083812+00:00"
   },
   "news/ai-security/suspected-kazu-ransomware-operator-arrested-in-morocco": {
     "slug": "news/ai-security/suspected-kazu-ransomware-operator-arrested-in-morocco",
@@ -21902,6 +21937,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:07.190621+00:00"
   },
+  "news/comp-journalism/exiled-media-will-test-whether-news-can-travel-home-as-a-remittance": {
+    "slug": "news/comp-journalism/exiled-media-will-test-whether-news-can-travel-home-as-a-remittance",
+    "meta_description": "Last year in this space , I argued that exiled media would have to leave grant dependency behind. Near the end of that piece, almost in passing, I...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Exiled media will test whether news can travel home as a remittance\",\n  \"description\": \"Last year in this space , I argued that exiled media would have to leave grant dependency behind. Near the end of that piece, almost in passing, I...\",\n  \"datePublished\": \"2026-12-19T18:32:25.366343+00:00\",\n  \"dateModified\": \"2026-12-19T18:32:25.366343+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/exiled-media-will-test-whether-news-can-travel-home-as-a-remittance\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/exiled-media-will-test-whether-news-can-travel-home-as-a-remittance\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T18:32:36.620301+00:00"
+  },
   "news/comp-journalism/explosive-misinformation-a-guide-to-mushroom-clouds-sonic-weapons-and-disintegration": {
     "slug": "news/comp-journalism/explosive-misinformation-a-guide-to-mushroom-clouds-sonic-weapons-and-disintegration",
     "meta_description": "Since launching the military campaign against Iran on Feb. 28, the US and Israel have dropped thousands of bombs on the country.",
@@ -23274,6 +23316,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-13T00:16:12.425865+00:00"
   },
+  "news/comp-journalism/journalism-will-begin-to-review-its-ethics": {
+    "slug": "news/comp-journalism/journalism-will-begin-to-review-its-ethics",
+    "meta_description": "“A nation’s journalism cannot exceed the limits permitted by the society; on the other hand, it cannot lag very far behind.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Journalism will begin to review its ethics\",\n  \"description\": \"“A nation’s journalism cannot exceed the limits permitted by the society; on the other hand, it cannot lag very far behind.\",\n  \"datePublished\": \"2026-12-19T18:32:26.090356+00:00\",\n  \"dateModified\": \"2026-12-19T18:32:26.090356+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/journalism-will-begin-to-review-its-ethics\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/journalism-will-begin-to-review-its-ethics\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T18:32:35.413140+00:00"
+  },
   "news/comp-journalism/journalisms-class-divides-will-become-harder-to-ignore": {
     "slug": "news/comp-journalism/journalisms-class-divides-will-become-harder-to-ignore",
     "meta_description": "As Americans look ahead to a new Congress in 2027 and the 2028 presidential election, the economy is likely to be front and center in their minds.",
@@ -23735,6 +23784,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Media companies move past “storytelling” to the next level: closeness\",\n  \"description\": \"In 2004, tech journalist Tom Foremski left the Financial Times to start Silicon Valley Watcher . He describes himself as the “first journalist to...\",\n  \"datePublished\": \"2026-12-13T23:44:19.593269+00:00\",\n  \"dateModified\": \"2026-12-13T23:44:19.593269+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/media-companies-move-past-storytelling-to-the-next-level-closeness\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-13T23:44:30.645751+00:00"
+  },
+  "news/comp-journalism/media-organizations-will-begin-treating-everyone-as-fully-deserving-of-their-personhood": {
+    "slug": "news/comp-journalism/media-organizations-will-begin-treating-everyone-as-fully-deserving-of-their-personhood",
+    "meta_description": "A Black British professor died this year. Many people reading this have probably forgotten his name. He was called Jason Atta Kwei Arday, and he...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Media organizations will begin treating everyone as fully deserving of their personhood\",\n  \"description\": \"A Black British professor died this year. Many people reading this have probably forgotten his name. He was called Jason Atta Kwei Arday, and he...\",\n  \"datePublished\": \"2026-12-19T18:32:25.693588+00:00\",\n  \"dateModified\": \"2026-12-19T18:32:25.693588+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/media-organizations-will-begin-treating-everyone-as-fully-deserving-of-their-personhood\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/media-organizations-will-begin-treating-everyone-as-fully-deserving-of-their-personhood\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T18:32:35.819441+00:00"
   },
   "news/comp-journalism/media-wins-fight-to-name-suspected-syrian-war-criminal-charged-with-murder": {
     "slug": "news/comp-journalism/media-wins-fight-to-name-suspected-syrian-war-criminal-charged-with-murder",
@@ -24295,6 +24351,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"News diary February 16-22: Covid inquiry enters final stage, Baftas, Chinese New Year\",\n  \"description\": \"Pamela Anderson at the Baftas in February 2025. Picture: Loredana Sangiuliano/Shutterstock The tenth and final part of the ongoing UK Covid‑19...\",\n  \"datePublished\": \"2026-03-03T19:23:32.639704+00:00\",\n  \"dateModified\": \"2026-03-03T19:23:32.639704+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news/news-diary-february-16-22-covid-inquiry-enters-final-stage-baftas-chinese-new-year\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news/news-diary-february-16-22-covid-inquiry-enters-final-stage-baftas-chinese-new-year\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-09T04:46:40.498305+00:00"
+  },
+  "news/comp-journalism/news-orgs-cybersecurity-gets-tested": {
+    "slug": "news/comp-journalism/news-orgs-cybersecurity-gets-tested",
+    "meta_description": "It’s a nightmare scenario. An email from an anonymous address, threatening to leak sensitive newsroom communications unless you pay up.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"News orgs’ cybersecurity gets tested\",\n  \"description\": \"It’s a nightmare scenario. An email from an anonymous address, threatening to leak sensitive newsroom communications unless you pay up.\",\n  \"datePublished\": \"2026-12-19T18:32:24.485325+00:00\",\n  \"dateModified\": \"2026-12-19T18:32:24.485325+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/news-orgs-cybersecurity-gets-tested\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/news-orgs-cybersecurity-gets-tested\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T18:32:36.208692+00:00"
   },
   "news/comp-journalism/news-podcasts-are-increasingly-something-you-watch-but-the-daily-still-works-best-as-audio": {
     "slug": "news/comp-journalism/news-podcasts-are-increasingly-something-you-watch-but-the-daily-still-works-best-as-audio",
@@ -26640,6 +26703,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"When disaster strikes, newsrooms scramble. A new website aims to help tame the chaos.\",\n  \"description\": \"On the day Hurricane Helene hit Western North Carolina in September 2024, Laura Lee was thousands of miles away on vacation in Peru.\",\n  \"datePublished\": \"2026-10-07T21:16:01.577509+00:00\",\n  \"dateModified\": \"2026-10-07T21:16:01.577509+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/09/when-disaster-strikes-newsrooms-scramble-a-new-website-aims-to-help-tame-the-chaos\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/09/when-disaster-strikes-newsrooms-scramble-a-new-website-aims-to-help-tame-the-chaos\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-07T21:16:15.570302+00:00"
+  },
+  "news/comp-journalism/when-fake-can-be-true-and-real-can-be-false-fact-checkers-must-evolve": {
+    "slug": "news/comp-journalism/when-fake-can-be-true-and-real-can-be-false-fact-checkers-must-evolve",
+    "meta_description": "Over the last 20 years, fact-checkers around the world have put in a huge amount of time and effort into developing methodologies, establishing...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"When fake can be true and real can be false, fact-checkers must evolve\",\n  \"description\": \"Over the last 20 years, fact-checkers around the world have put in a huge amount of time and effort into developing methodologies, establishing...\",\n  \"datePublished\": \"2026-12-19T18:32:25.033773+00:00\",\n  \"dateModified\": \"2026-12-19T18:32:25.033773+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/when-fake-can-be-true-and-real-can-be-false-fact-checkers-must-evolve\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/when-fake-can-be-true-and-real-can-be-false-fact-checkers-must-evolve\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-19T18:32:36.992933+00:00"
   },
   "news/comp-journalism/when-hackers-become-sources-inside-the-new-craft-of-reporting-on-hacked-data": {
     "slug": "news/comp-journalism/when-hackers-become-sources-inside-the-new-craft-of-reporting-on-hacked-data",

@@ -1,0 +1,62 @@
+---
+ai_commentary: []
+ai_commentary_meta:
+  content_digest: ''
+  generated_at: ''
+  model: ''
+  prompt_version: ''
+  provider: ''
+category: comp-journalism
+date: '2026-12-19T18:32:26.090356+00:00'
+exported_at: '2026-12-19T18:32:26.859357+00:00'
+feed: http://feeds.feedburner.com/NiemanJournalismLab
+language: en
+source_url: https://www.niemanlab.org/2026/12/journalism-will-begin-to-review-its-ethics
+structured_data:
+  about: []
+  author: ''
+  description: '"While it is true that many journalists have failed to live up to
+    their professional ethics, the more fundamental problem may be that those ethics
+    are…'
+  headline: Journalism will begin to review its ethics
+  inLanguage: en
+  keywords: []
+  main_image: ''
+  original_source: https://www.niemanlab.org/2026/12/journalism-will-begin-to-review-its-ethics
+  publisher:
+    logo: /favicon.ico
+    name: GTCode
+title: Journalism will begin to review its ethics
+updated_at: '2026-12-19T18:32:26.090356+00:00'
+url_hash: a6027ff1899ffef43a4ec35cc939911c512604f9
+---
+
+“A nation’s journalism cannot exceed the limits permitted by the society; on the other hand, it cannot lag very far behind.” So wrote American media ethicist and journalism scholar John Calhoun Merrill in 1976. The second half of that quote is particularly important today, as trust in traditional media sources continues to erode.
+
+The explanations for this are familiar — political polarization, populism, misinformation, technological disruption, declining media literacy, and the fragmentation of audiences. Most remedies have involved doubling down on existing professional values and practices: more fact-checking, greater transparency, better verification, and renewed commitments to impartiality and independence.
+
+Yet the decline stubbornly persists. It points to a deeper issue. Increasingly, journalism is losing its ethical connection to the societies it is meant to serve. While it is true that many journalists have failed to live up to their professional ethics, the more fundamental problem may be that those ethics are themselves increasingly inadequate.
+
+That distinction matters. A journalist can faithfully observe the conventions of the profession and still produce journalism that is deeply problematic. A story can be composed entirely of verified facts and yet convey a profoundly misleading impression. A newsroom can be scrupulously independent of government while reproducing and validating the same government’s propaganda.
+
+Media ethics may be the creation of journalists, but they are also reflections of society-wide expectations of how the media system should operate. And when those expectations cease to be met, then the journalism loses its relevance.
+
+The controversy over the media framing of the genocide in Gaza demonstrates this. It was not so long ago that public demands for Western journalists to be let into the Strip were ubiquitous. Today, not so much, as Palestinians have proven more than capable of telling their own story. In fact, the lens has been turned on the Western media itself, with critiques of its performance coming from within its ranks and from the wider society.
+
+As public attitudes in the West have shifted away from an embrace of Israel, horrified by its behavior, the media’s failure to reflect the expectation of greater scrutiny and skepticism of official statements has deepened public mistrust. Appeals to the same media ethics that enabled the production of such journalism no longer hold weight.
+
+When journalists are no longer seen as standing up to power and for the little guy, when they are viewed as being complicit in oppression, no amount of fact-checking is going to fix it. In the end, journalism ethics are more than a set of obligations governing professional conduct; they represent a bargain with society which underpins the relationships through which journalism is produced, circulated, and consumed.
+
+I suspect that 2027 will see the beginnings of a foundational rethinking of media ethics. This has happened before, most notably in the mid 1940s with the publication of “
+[A Free and Responsible Press](https://archive.org/details/freeandresponsib029216mbp)
+,” the summary report of the Hutchins Commission in the United States. And the search for alternative ethical foundations matters beyond Western journalism. In 1996, Zambian journalism scholar Francis Kasoma invoked Merrill’s observation in questioning the ethical foundations of African journalism, his concern being that African journalists looked to the West for models of professional practice and resisted “suggestions that journalism can have African ethical roots and still maintain its global validity and appeal.” A review of media ethics today would open up possibilities for the inclusion of a wider range of ethical traditions, potentially revolutionizing how journalism is understood.
+
+Such a recalibration is already underway in humanitarian reporting. Relatively small, nonprofit outlets, including The New Humanitarian, where I work, have been experimenting with ethical frameworks that borrow from both journalism and humanitarianism. They question concepts like objectivity and the detached observer, and they show that purposeful reporting need not conflict with truth-telling. Debates about consent, dignity, representation, and the distribution of narrative power are raising questions that existing professional frameworks cannot easily accommodate. At TNH, we are now bringing together communities, journalists, and scholars to examine how crises are communicated. That means looking beyond newsrooms to the wider ecosystem of institutions, incentives, and pressures that shape those accounts.
+
+There is no reason why this should be confined to humanitarian crises. The questions raised by the reporting of famine in Somalia are not fundamentally different from those raised by the reporting of poverty in Britain or homelessness in the United States. The relationships between journalists and the people they report on, the distribution of narrative authority, and the responsibilities that accompany the power to describe other people’s lives are concerns that cut across the profession.
+
+None of this is to suggest that accuracy, independence, or verification should be abandoned, or that journalism should accommodate itself to whatever happens to be popular with its audiences. The capacity to tell uncomfortable truths remains indispensable. Neither does purposeful reporting mean surrendering to partisan bias. It simply requires transparency about a newsroom’s values and a commitment to interrogating power rather than amplifying it. The challenge is to recognize that these principles, however necessary, may not be sufficient to sustain journalism’s legitimacy.
+
+The search for a new media ethics will be messy. It will involve disagreements about the nature and purpose of journalism, its relationship with society, the limits of professional autonomy, and the distribution of the power to tell stories.
+
+I do not expect those disagreements to be resolved in 2027. But I do expect them to become increasingly difficult for the profession to avoid.
