@@ -6600,6 +6600,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-03T22:20:33.435905+00:00"
   },
+  "news/ai-security/aurascape-raises-55-million-in-series-b-funding": {
+    "slug": "news/ai-security/aurascape-raises-55-million-in-series-b-funding",
+    "meta_description": "Cybersecurity startup Aurascape today announced raising $55 million in a Series B funding round that brings the total raised by the company to...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Aurascape Raises $55 Million in Series B Funding\",\n  \"description\": \"Cybersecurity startup Aurascape today announced raising $55 million in a Series B funding round that brings the total raised by the company to...\",\n  \"datePublished\": \"2026-12-20T21:28:44.615921+00:00\",\n  \"dateModified\": \"2026-12-20T21:28:44.615921+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding\"\n  },\n  \"url\": \"https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-20T21:29:38.409963+00:00"
+  },
   "news/ai-security/authorities-dismantle-chaos-ransomware-infrastructure": {
     "slug": "news/ai-security/authorities-dismantle-chaos-ransomware-infrastructure",
     "meta_description": "German police this week announced that they have dismantled the infrastructure behind the Chaos ransomware operation. Likely active since February...",
@@ -8434,6 +8441,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-16T18:22:21.140662+00:00"
   },
+  "news/ai-security/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores": {
+    "slug": "news/ai-security/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores",
+    "meta_description": "Australian shoppers are facing empty shelves at the country’s biggest grocery store chain a week after cyberattacks targeting Woolworths exposed...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores\",\n  \"description\": \"Australian shoppers are facing empty shelves at the country’s biggest grocery store chain a week after cyberattacks targeting Woolworths exposed...\",\n  \"datePublished\": \"2026-12-20T21:28:44.917846+00:00\",\n  \"dateModified\": \"2026-12-20T21:28:44.917846+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores\"\n  },\n  \"url\": \"https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-20T21:29:37.608329+00:00"
+  },
   "news/ai-security/cyberattack-on-connected-fridges-in-france": {
     "slug": "news/ai-security/cyberattack-on-connected-fridges-in-france",
     "meta_description": "Another IoT cyberattack , this one in France: &gt; Hackers gained control of the software that regulates the temperatures of the refrigeration...",
@@ -8756,6 +8770,13 @@
     "agent_callout": "",
     "generated_at": "2026-09-10T01:00:59.445898+00:00"
   },
+  "news/ai-security/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round": {
+    "slug": "news/ai-security/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round",
+    "meta_description": "AI-native social engineering defense company Doppel today announced raising $150 million in Series D funding at a $1.25 billion valuation.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round\",\n  \"description\": \"AI-native social engineering defense company Doppel today announced raising $150 million in Series D funding at a $1.25 billion valuation.\",\n  \"datePublished\": \"2026-12-20T21:28:44.056592+00:00\",\n  \"dateModified\": \"2026-12-20T21:28:44.056592+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round\"\n  },\n  \"url\": \"https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-20T21:29:38.025850+00:00"
+  },
   "news/ai-security/doublecup-s-png-payload-mon-aug-24th": {
     "slug": "news/ai-security/doublecup-s-png-payload-mon-aug-24th",
     "meta_description": "New malware that uses steganography always gets my attention, but I was disappointed when I looked at the latest DOUBLECUP write-up .",
@@ -8965,6 +8986,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers\",\n  \"description\": \"Ravie Lakshmanan Dec 14, 2026 Web Security / Blockchain Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of...\",\n  \"datePublished\": \"2026-12-17T01:10:05.543254+00:00\",\n  \"dateModified\": \"2026-12-17T01:10:05.543254+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-17T01:10:39.668793+00:00"
+  },
+  "news/ai-security/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks": {
+    "slug": "news/ai-security/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks",
+    "meta_description": "The Council for the European Union on Monday announced sanctions against three Iranians believed to have been involved in the recent cyberattacks...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks\",\n  \"description\": \"The Council for the European Union on Monday announced sanctions against three Iranians believed to have been involved in the recent cyberattacks...\",\n  \"datePublished\": \"2026-12-20T21:28:45.229116+00:00\",\n  \"dateModified\": \"2026-12-20T21:28:45.229116+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks\"\n  },\n  \"url\": \"https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-20T21:29:37.187733+00:00"
   },
   "news/ai-security/european-commission-confirms-ai-assisted-cyberattack-disrupted-services": {
     "slug": "news/ai-security/european-commission-confirms-ai-assisted-cyberattack-disrupted-services",
@@ -17667,6 +17695,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:43.581222+00:00"
   },
+  "news/ai-security/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations": {
+    "slug": "news/ai-security/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations",
+    "meta_description": "Hundreds of organizations were targeted with credential-stealing malware in a software supply chain attack on Deutz AG, Microsoft reports.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations\",\n  \"description\": \"Hundreds of organizations were targeted with credential-stealing malware in a software supply chain attack on Deutz AG, Microsoft reports.\",\n  \"datePublished\": \"2026-12-20T21:28:45.489917+00:00\",\n  \"dateModified\": \"2026-12-20T21:28:45.489917+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations\"\n  },\n  \"url\": \"https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-20T21:29:36.707010+00:00"
+  },
   "news/ai-security/survey-of-100-energy-systems-reveals-critical-ot-cybersecurity-gaps": {
     "slug": "news/ai-security/survey-of-100-energy-systems-reveals-critical-ot-cybersecurity-gaps",
     "meta_description": "A study by OMICRON has revealed widespread cybersecurity gaps in the operational technology (OT) networks of substations, power plants, and...",
@@ -23043,6 +23078,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-14T00:16:56.193167+00:00"
   },
+  "news/comp-journalism/immigrant-newsrooms-become-civic-infrastructure": {
+    "slug": "news/comp-journalism/immigrant-newsrooms-become-civic-infrastructure",
+    "meta_description": "When I was forced to flee Afghanistan in 2021, as a journalist, I thought the most urgent information crisis I would face in exile would be...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Immigrant newsrooms become civic infrastructure\",\n  \"description\": \"When I was forced to flee Afghanistan in 2021, as a journalist, I thought the most urgent information crisis I would face in exile would be...\",\n  \"datePublished\": \"2026-12-20T21:29:28.435217+00:00\",\n  \"dateModified\": \"2026-12-20T21:29:28.435217+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/immigrant-newsrooms-become-civic-infrastructure\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/immigrant-newsrooms-become-civic-infrastructure\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-20T21:29:40.205992+00:00"
+  },
   "news/comp-journalism/in-atlanta-the-push-for-digital-subscriptions-hasnt-taken-off-as-much-as-hoped": {
     "slug": "news/comp-journalism/in-atlanta-the-push-for-digital-subscriptions-hasnt-taken-off-as-much-as-hoped",
     "meta_description": "For American newspapers, the past decade-plus has been all about seeking digital subscribers. The print business is shot .",
@@ -23252,6 +23294,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Japanese publishers are fighting imposter news sites with a cryptographic signature\",\n  \"description\": \"On January 1, 2024, a 7.5 magnitude earthquake struck Japan’s Noto Peninsula, killing more than 700 people. In the days that followed,...\",\n  \"datePublished\": \"2026-09-26T03:03:04.954128+00:00\",\n  \"dateModified\": \"2026-09-26T03:03:04.954128+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/08/japanese-publishers-are-fighting-imposter-news-sites-with-a-cryptographic-signature\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/08/japanese-publishers-are-fighting-imposter-news-sites-with-a-cryptographic-signature\"\n}",
     "agent_callout": "",
     "generated_at": "2026-09-26T03:03:20.926560+00:00"
+  },
+  "news/comp-journalism/jason-arday-ipso-tells-editors-to-consider-welfare-concerns-when-pursuing-stories": {
+    "slug": "news/comp-journalism/jason-arday-ipso-tells-editors-to-consider-welfare-concerns-when-pursuing-stories",
+    "meta_description": "UK press regulator IPSO has said editors must take welfare concerns about vulnerable individuals into account when weighing up the public interest...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Jason Arday: IPSO tells editors to consider welfare concerns when pursuing stories\",\n  \"description\": \"UK press regulator IPSO has said editors must take welfare concerns about vulnerable individuals into account when weighing up the public interest...\",\n  \"datePublished\": \"2026-12-20T21:29:29.394914+00:00\",\n  \"dateModified\": \"2026-12-20T21:29:29.394914+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news/jason-arday-ipso-tells-editors-to-consider-welfare-concerns-when-pursuing-stories\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news/jason-arday-ipso-tells-editors-to-consider-welfare-concerns-when-pursuing-stories\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-20T21:29:39.814657+00:00"
   },
   "news/comp-journalism/jeremy-clarkson-meghan-prince-harry-and-the-secret-of-oxford-mails-traffic-success": {
     "slug": "news/comp-journalism/jeremy-clarkson-meghan-prince-harry-and-the-secret-of-oxford-mails-traffic-success",
@@ -23917,6 +23966,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Mirror accepts hacking took place but says new claims brought too late\",\n  \"description\": \"Mirror front page on 28 January 2026 Dozens of people’s claims against the publisher of the Mirror over allegations of unlawful information...\",\n  \"datePublished\": \"2026-01-28T10:15:41.332891+00:00\",\n  \"dateModified\": \"2026-01-28T10:15:41.332891+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/media_law/mirror-accepts-hacking-took-place-but-says-new-claims-brought-too-late\"\n  },\n  \"url\": \"https://pressgazette.co.uk/media_law/mirror-accepts-hacking-took-place-but-says-new-claims-brought-too-late\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:23.152757+00:00"
+  },
+  "news/comp-journalism/mirror-editor-chloe-hubbard-rejoins-independent-as-chief-content-officer": {
+    "slug": "news/comp-journalism/mirror-editor-chloe-hubbard-rejoins-independent-as-chief-content-officer",
+    "meta_description": "Mirror editor-in-chief Chloe Hubbard is leaving the title after a year in the job to rejoin Independent Media in the new role of chief content...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Mirror editor Chloe Hubbard rejoins Independent as chief content officer\",\n  \"description\": \"Mirror editor-in-chief Chloe Hubbard is leaving the title after a year in the job to rejoin Independent Media in the new role of chief content...\",\n  \"datePublished\": \"2026-12-20T21:29:30.216647+00:00\",\n  \"dateModified\": \"2026-12-20T21:29:30.216647+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news/mirror-editor-chloe-hubbard-rejoins-independent-as-chief-content-officer\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news/mirror-editor-chloe-hubbard-rejoins-independent-as-chief-content-officer\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-20T21:29:39.293621+00:00"
   },
   "news/comp-journalism/mirror-express-and-star-newspaper-circulations-no-longer-public": {
     "slug": "news/comp-journalism/mirror-express-and-star-newspaper-circulations-no-longer-public",
@@ -25653,6 +25709,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The attention economy will break\",\n  \"description\": \"There are all kinds of warning signs that the platforms, tools, and metrics we use to measure culture don’t really work anymore.\",\n  \"datePublished\": \"2026-12-15T23:25:44.744789+00:00\",\n  \"dateModified\": \"2026-12-15T23:25:44.744789+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-attention-economy-will-break\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-attention-economy-will-break\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-15T23:25:58.529567+00:00"
+  },
+  "news/comp-journalism/the-barbell-effect-is-catching-up-with-your-journalism-career-dont-get-stuck-in-the-middle": {
+    "slug": "news/comp-journalism/the-barbell-effect-is-catching-up-with-your-journalism-career-dont-get-stuck-in-the-middle",
+    "meta_description": "In the 1970s, Sears sold everything to everybody from more than 3,500 department stores in the U.S. and worldwide. Today, five are left.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"The barbell effect is catching up with your journalism career. Don’t get stuck in the middle.\",\n  \"description\": \"In the 1970s, Sears sold everything to everybody from more than 3,500 department stores in the U.S. and worldwide. Today, five are left.\",\n  \"datePublished\": \"2026-12-20T21:29:27.990037+00:00\",\n  \"dateModified\": \"2026-12-20T21:29:27.990037+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/12/the-barbell-effect-is-catching-up-with-your-journalism-career-dont-get-stuck-in-the-middle\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/12/the-barbell-effect-is-catching-up-with-your-journalism-career-dont-get-stuck-in-the-middle\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-20T21:29:38.830899+00:00"
   },
   "news/comp-journalism/the-best-things-cant-be-summarized": {
     "slug": "news/comp-journalism/the-best-things-cant-be-summarized",
