@@ -1413,6 +1413,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-02T01:13:01.996223+00:00"
   },
+  "news/ai-research/from-prompt-to-action-agentic-control-of-microduck-in-isaac-sim-and-jetson-orin-nano": {
+    "slug": "news/ai-research/from-prompt-to-action-agentic-control-of-microduck-in-isaac-sim-and-jetson-orin-nano",
+    "meta_description": "[](https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/13zFdu-sLghkHGdT8c4rB.gif) NVIDIA Isaac Sim now supports...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano\",\n  \"description\": \"[](https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/13zFdu-sLghkHGdT8c4rB.gif) NVIDIA Isaac Sim now supports...\",\n  \"datePublished\": \"2026-12-21T21:49:40.244559+00:00\",\n  \"dateModified\": \"2026-12-21T21:49:40.244559+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck\"\n  },\n  \"url\": \"https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-21T21:50:04.218826+00:00"
+  },
   "news/ai-research/from-spectrum-to-structure-identifying-molecules-with-mass-spec-skills-for-google-antigravity": {
     "slug": "news/ai-research/from-spectrum-to-structure-identifying-molecules-with-mass-spec-skills-for-google-antigravity",
     "meta_description": "November 25, 2026 Science Robert Brunck, Stefan Ganscha, Swaroop Guntupalli, Dariusz Lasecki, Gabriella Marfani, Jack Mason, Hussain Masoom, Rose...",
@@ -4688,6 +4695,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Up to 3.2x Faster Inference with LFM2.5-DSpark\",\n  \"description\": \"Today, we release DSpark draft model checkpoints for three models from our LFM2.5 family: LFM2.5-1.2B-Instruct, LFM2.5-2.6B, and LFM2.5-8B-A1B.\",\n  \"datePublished\": \"2026-09-27T18:35:51.837089+00:00\",\n  \"dateModified\": \"2026-09-27T18:35:51.837089+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/LiquidAI/lfm25-dspark\"\n  },\n  \"url\": \"https://huggingface.co/blog/LiquidAI/lfm25-dspark\"\n}",
     "agent_callout": "",
     "generated_at": "2026-09-27T18:36:39.367901+00:00"
+  },
+  "news/ai-research/up-to-4-5x-faster-lfm3-on-laptops-and-phones-with-dflash2-drafters": {
+    "slug": "news/ai-research/up-to-4-5x-faster-lfm3-on-laptops-and-phones-with-dflash2-drafters",
+    "meta_description": "Today, we release the LFM3-DFlash2 drafter family : LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2 , speculative-decoding draft models for LFM3-1.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters\",\n  \"description\": \"Today, we release the LFM3-DFlash2 drafter family : LFM3-1.7B-DFlash2 and LFM3-VL-2B-DFlash2 , speculative-decoding draft models for LFM3-1.\",\n  \"datePublished\": \"2026-12-21T21:49:39.546177+00:00\",\n  \"dateModified\": \"2026-12-21T21:49:39.546177+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/LiquidAI/lfm3-dflash2\"\n  },\n  \"url\": \"https://huggingface.co/blog/LiquidAI/lfm3-dflash2\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-21T21:50:04.596108+00:00"
   },
   "news/ai-research/use-lyria-3-to-create-music-tracks-in-the-gemini-app": {
     "slug": "news/ai-research/use-lyria-3-to-create-music-tracks-in-the-gemini-app",
@@ -10072,6 +10086,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-08T02:16:07.986079+00:00"
   },
+  "news/ai-security/germany-sends-security-alerts-to-keenadu-infected-android-devices-using-the-backdoor-itself": {
+    "slug": "news/ai-security/germany-sends-security-alerts-to-keenadu-infected-android-devices-using-the-backdoor-itself",
+    "meta_description": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu , a...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself\",\n  \"description\": \"Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu , a...\",\n  \"datePublished\": \"2026-12-21T21:49:23.331192+00:00\",\n  \"dateModified\": \"2026-12-21T21:49:23.331192+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-21T21:50:02.968889+00:00"
+  },
   "news/ai-security/ghostposter-malware-found-in-17-firefox-add-ons-with-50000-downloads": {
     "slug": "news/ai-security/ghostposter-malware-found-in-17-firefox-add-ons-with-50000-downloads",
     "meta_description": "Dec 17, 2025 Ravie Lakshmanan Ad Fraud / Browser Security A new campaign named GhostPoster has leveraged logo files associated with 17 Mozilla...",
@@ -10610,6 +10631,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers\",\n  \"description\": \"Ravie Lakshmanan Dec 11, 2026 Vulnerability / Windows Security Threat actors have been observed probing for a newly patched Microsoft HTTP.\",\n  \"datePublished\": \"2026-12-16T06:21:27.540557+00:00\",\n  \"dateModified\": \"2026-12-16T06:21:27.540557+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-16T06:22:01.029557+00:00"
+  },
+  "news/ai-security/hackers-breach-julia-programming-language-ci-systems-steal-aws-keys-and-pypi-tokens": {
+    "slug": "news/ai-security/hackers-breach-julia-programming-language-ci-systems-steal-aws-keys-and-pypi-tokens",
+    "meta_description": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language , including 4 AWS...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens\",\n  \"description\": \"Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language , including 4 AWS...\",\n  \"datePublished\": \"2026-12-21T21:49:23.743576+00:00\",\n  \"dateModified\": \"2026-12-21T21:49:23.743576+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/hackers-breach-julia-programming.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/hackers-breach-julia-programming.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-21T21:50:02.550778+00:00"
   },
   "news/ai-security/hackers-deploy-malware-in-fresh-screenconnect-campaign": {
     "slug": "news/ai-security/hackers-deploy-malware-in-fresh-screenconnect-campaign",
@@ -12668,6 +12696,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Wednesday, December 10th, 2025 https://isc.sans.edu/podcastdetail/9732, (Wed, Dec 10th)\",\n  \"description\": \"ISC Stormcast For Wednesday, December 10th, 2025\",\n  \"datePublished\": \"2025-12-14T12:03:13.091889+00:00\",\n  \"dateModified\": \"2025-12-14T12:03:13.091889+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/32552\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/32552\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:30.510181+00:00"
+  },
+  "news/ai-security/isc-stormcast-for-wednesday-december-16th-2026-https-isc-sans-edu-podcastdetail-10220-wed-dec-16th": {
+    "slug": "news/ai-security/isc-stormcast-for-wednesday-december-16th-2026-https-isc-sans-edu-podcastdetail-10220-wed-dec-16th",
+    "meta_description": "ISC Stormcast For Wednesday, December 16th, 2026 &lt;https://isc.sans.edu/podcastdetail/10220&gt;",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)\",\n  \"description\": \"ISC Stormcast For Wednesday, December 16th, 2026 &lt;https://isc.sans.edu/podcastdetail/10220&gt;\",\n  \"datePublished\": \"2026-12-21T21:49:22.009252+00:00\",\n  \"dateModified\": \"2026-12-21T21:49:22.009252+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33630\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33630\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-21T21:50:01.916816+00:00"
   },
   "news/ai-security/isc-stormcast-for-wednesday-december-17th-2025-https-isc-sans-edu-podcastdetail-9742": {
     "slug": "news/ai-security/isc-stormcast-for-wednesday-december-17th-2025-https-isc-sans-edu-podcastdetail-9742",
@@ -14964,6 +14999,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"New Osiris Ransomware Emerges as New Strain Using POORTRY Driver in BYOVD Attack\",\n  \"description\": \"Cybersecurity researchers have disclosed details of a new ransomware family called Osiris that targeted a major food service franchisee operator...\",\n  \"datePublished\": \"2026-01-22T20:15:12.803720+00:00\",\n  \"dateModified\": \"2026-01-22T20:15:12.803720+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/01/new-osiris-ransomware-emerges-as-new.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/01/new-osiris-ransomware-emerges-as-new.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:43.244545+00:00"
+  },
+  "news/ai-security/new-pendlock-rust-backdoor-runs-only-on-attacker-approved-computers-to-evade-detection": {
+    "slug": "news/ai-security/new-pendlock-rust-backdoor-runs-only-on-attacker-approved-computers-to-evade-detection",
+    "meta_description": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection\",\n  \"description\": \"Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved.\",\n  \"datePublished\": \"2026-12-21T21:49:24.149254+00:00\",\n  \"dateModified\": \"2026-12-21T21:49:24.149254+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-21T21:50:03.827565+00:00"
   },
   "news/ai-security/new-php-composer-flaws-enable-arbitrary-command-execution-patches-released": {
     "slug": "news/ai-security/new-php-composer-flaws-enable-arbitrary-command-execution-patches-released",
@@ -20187,6 +20229,13 @@
     "agent_callout": "",
     "generated_at": "2026-02-16T04:38:53.478386+00:00"
   },
+  "news/ai-security/who-can-pull-the-plug-on-december-24-wed-dec-16th": {
+    "slug": "news/ai-security/who-can-pull-the-plug-on-december-24-wed-dec-16th",
+    "meta_description": "It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Who Can Pull the Plug on December 24&#x3f;, (Wed, Dec 16th)\",\n  \"description\": \"It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports.\",\n  \"datePublished\": \"2026-12-21T21:49:22.908813+00:00\",\n  \"dateModified\": \"2026-12-21T21:49:22.908813+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33628\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33628\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-21T21:50:03.403284+00:00"
+  },
   "news/ai-security/who-got-missed-in-the-mfa-rollout-more-powershell-graph-entra-scripting-fri-aug-21st": {
     "slug": "news/ai-security/who-got-missed-in-the-mfa-rollout-more-powershell-graph-entra-scripting-fri-aug-21st",
     "meta_description": "In every MFA rollout, there will come a time where you think you are closing in on \"done\", and some automation to list what's left would be handy.",
@@ -21719,6 +21768,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"David Ellison will get control of CNN after all (and don’t pretend an “independent editorial board” will mean otherwise)\",\n  \"description\": \"Eighteen months ago, David Ellison was mostly known as an ATM for Hollywood producers seeking to pencil out budgets for quarter-zip dadcore flicks...\",\n  \"datePublished\": \"2026-10-07T04:42:37.800694+00:00\",\n  \"dateModified\": \"2026-10-07T04:42:37.800694+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/09/david-ellison-will-get-control-of-cnn-after-all-and-dont-pretend-an-independent-editorial-board-will-mean-otherwise\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/09/david-ellison-will-get-control-of-cnn-after-all-and-dont-pretend-an-independent-editorial-board-will-mean-otherwise\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-07T04:42:53.177962+00:00"
+  },
+  "news/comp-journalism/dc-thomson-profit-up-and-revenue-flat-in-year-to-march-2026": {
+    "slug": "news/comp-journalism/dc-thomson-profit-up-and-revenue-flat-in-year-to-march-2026",
+    "meta_description": "B2B and digital subscriptions were growth areas at Scottish publisher DC Thomson last year. But overall like-for-like trading revenue for the year...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"DC Thomson profit up and revenue flat in year to March 2026\",\n  \"description\": \"B2B and digital subscriptions were growth areas at Scottish publisher DC Thomson last year. But overall like-for-like trading revenue for the year...\",\n  \"datePublished\": \"2026-12-21T21:49:53.487717+00:00\",\n  \"dateModified\": \"2026-12-21T21:49:53.487717+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/media_business/dc-thomson-profit-up-and-revenue-flat-in-year-to-march-2026\"\n  },\n  \"url\": \"https://pressgazette.co.uk/media_business/dc-thomson-profit-up-and-revenue-flat-in-year-to-march-2026\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-21T21:50:06.292304+00:00"
   },
   "news/comp-journalism/dc-thomson-reports-flat-revenue-but-growing-profit": {
     "slug": "news/comp-journalism/dc-thomson-reports-flat-revenue-but-growing-profit",
@@ -24338,6 +24394,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-07T21:16:17.559972+00:00"
   },
+  "news/comp-journalism/news-diary-21-december-3-january-harry-potter-tv-series-premieres-russia-ukraine-ceasefires-employment-rights-act-update": {
+    "slug": "news/comp-journalism/news-diary-21-december-3-january-harry-potter-tv-series-premieres-russia-ukraine-ceasefires-employment-rights-act-update",
+    "meta_description": "Kyiv, Ukraine. Picture: TimePRO.TV / Shutterstock.com Have you picked up your 2027 calendar yet? We’ve highlighted over 600 key events to help you...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"News diary 21 December – 3 January: Harry Potter TV series premieres, Russia-Ukraine ceasefires, Employment Rights Act update\",\n  \"description\": \"Kyiv, Ukraine. Picture: TimePRO.TV / Shutterstock.com Have you picked up your 2027 calendar yet? We’ve highlighted over 600 key events to help you...\",\n  \"datePublished\": \"2026-12-21T21:49:55.326237+00:00\",\n  \"dateModified\": \"2026-12-21T21:49:55.326237+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news/news-diary-21-december-3-january-harry-potter-tv-series-premieres-russia-ukraine-ceasefires-employment-rights-act-update\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news/news-diary-21-december-3-january-harry-potter-tv-series-premieres-russia-ukraine-ceasefires-employment-rights-act-update\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-21T21:50:05.499578+00:00"
+  },
   "news/comp-journalism/news-diary-22-december-4-january-mamdani-becomes-new-york-mayor-elections-in-kosovo-and-myanmar-and-stranger-things-ends": {
     "slug": "news/comp-journalism/news-diary-22-december-4-january-mamdani-becomes-new-york-mayor-elections-in-kosovo-and-myanmar-and-stranger-things-ends",
     "meta_description": "Zohran Mamdani canvassing in October 2025 for the mayoral election. Picture: Shutterstock/Lev Radin It’s a quiet festive period, and most of you...",
@@ -25150,6 +25213,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-07T01:17:27.698099+00:00"
   },
+  "news/comp-journalism/reach-to-focus-on-refining-digital-subs-strategy-in-2027-after-meeting-75000-target": {
+    "slug": "news/comp-journalism/reach-to-focus-on-refining-digital-subs-strategy-in-2027-after-meeting-75000-target",
+    "meta_description": "Image verified as human made Subscription sign-up pages for Reach digital subs on Express, Wales Online and Manchester Evening News websites.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Reach to focus on ‘refining’ digital subs strategy in 2027 after meeting 75,000 target\",\n  \"description\": \"Image verified as human made Subscription sign-up pages for Reach digital subs on Express, Wales Online and Manchester Evening News websites.\",\n  \"datePublished\": \"2026-12-21T21:49:54.502307+00:00\",\n  \"dateModified\": \"2026-12-21T21:49:54.502307+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/paywalls/reach-to-focus-on-refining-digital-subs-strategy-in-2027-after-meeting-75000-target\"\n  },\n  \"url\": \"https://pressgazette.co.uk/paywalls/reach-to-focus-on-refining-digital-subs-strategy-in-2027-after-meeting-75000-target\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-21T21:50:05.005894+00:00"
+  },
   "news/comp-journalism/reader-funded-cardiff-newsletter-launches-as-part-of-local-news-network-covering-missed-stories": {
     "slug": "news/comp-journalism/reader-funded-cardiff-newsletter-launches-as-part-of-local-news-network-covering-missed-stories",
     "meta_description": "Team behind Proper Cardiff News. Left to right: Co-founder Will Hayward, editor Marcus Hughes, co-founder Catrin Pascoe and investigative...",
@@ -25331,6 +25401,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Sam Altman backs “micropayment” model for AI agents to compensate publishers\",\n  \"description\": \"Late last month, Sam Altman sat down with Nicholas Thompson, the CEO of The Atlantic, for a podcast episode of “The Most Interesting Thing in AI.\",\n  \"datePublished\": \"2026-05-23T03:19:34.710278+00:00\",\n  \"dateModified\": \"2026-05-23T03:19:34.710278+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.niemanlab.org/2026/05/sam-altman-backs-micropayment-model-for-ai-agents-to-compensate-publishers\"\n  },\n  \"url\": \"https://www.niemanlab.org/2026/05/sam-altman-backs-micropayment-model-for-ai-agents-to-compensate-publishers\"\n}",
     "agent_callout": "",
     "generated_at": "2026-05-23T03:19:52.916037+00:00"
+  },
+  "news/comp-journalism/samsung-closes-default-news-app-and-directs-users-to-google-discover": {
+    "slug": "news/comp-journalism/samsung-closes-default-news-app-and-directs-users-to-google-discover",
+    "meta_description": "Two screenshots from the Samsung News app when it launched in the UK in April 2025 – ‘You might like’ and ‘Top stories’ sections The free Samsung...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Samsung closes default news app and directs users to Google Discover\",\n  \"description\": \"Two screenshots from the Samsung News app when it launched in the UK in April 2025 – ‘You might like’ and ‘Top stories’ sections The free Samsung...\",\n  \"datePublished\": \"2026-12-21T21:49:52.743934+00:00\",\n  \"dateModified\": \"2026-12-21T21:49:52.743934+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news/samsung-closes-default-news-app-and-directs-users-to-google-discover\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news/samsung-closes-default-news-app-and-directs-users-to-google-discover\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-21T21:50:05.928721+00:00"
   },
   "news/comp-journalism/sanctions-evasion-army-executions-and-a-royal-flying-palace-2025s-best-investigative-stories-from-eastern-europe-central-asia-and-the-caucasus-global-investigative-journalism-network": {
     "slug": "news/comp-journalism/sanctions-evasion-army-executions-and-a-royal-flying-palace-2025s-best-investigative-stories-from-eastern-europe-central-asia-and-the-caucasus-global-investigative-journalism-network",
