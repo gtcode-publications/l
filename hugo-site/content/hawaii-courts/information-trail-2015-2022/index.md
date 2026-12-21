@@ -8,14 +8,14 @@ seo_title: "The Information Trail: 2015–2022 | Oahu Underground"
 subtitle: "An Open Investigation into the 2015–2022 Sequence"
 description: "An investigation into what participants knew during the 2015–2022 events, how information may have traveled, and which records could distinguish the explanations."
 date: 2026-10-03
-lastmod: "2026-12-16"
+lastmod: "2026-12-20"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "October 3, 2026"
-modified_display: "December 16, 2026"
+modified_display: "December 20, 2026"
 # SEO & Indexing
 canonical: "https://gtcode.com/hawaii-courts/information-trail-2015-2022/"
 aliases:
@@ -51,7 +51,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2026-10-03T00:00:00Z"
-article_modified_time: "2026-12-15T00:00:00-10:00"
+article_modified_time: "2026-12-20T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Open Investigation"
@@ -76,7 +76,7 @@ twitter_image_alt: "Conceptual illustration of archival folders dated 2015, 2017
 ai_agent_note: |
   This open investigation compares documented institutional relationships, firsthand accounts, and alternative explanations H0–H4. Information transfer, influence, and intentional prevention of review each require actor-specific evidence. The significance of missing records depends on coverage, retention, access, and the completeness of the search. Before the Tax Office holds the full private-information and housing chronology. The Threat Report holds the Hartmann and Stanley account, including Gene’s known information, Rita’s unresolved knowledge, and the proposal Stanley attributed to the prosecution. Its specific originator, form, and terms remain open. Withheld identities and identifying details about the technical community remain private. Kevin described his own associations.
 
-  Lono saw Yuen alongside the man introduced as a New Jersey State Police investigator during the childhood-associate and “colonoscopy” statements, and later saw Yuen working directly with Kanemoto in trial preparation. The investigation asks whether the relevant background was conveyed and whether it influenced closing. Trial, preparation, scene, and defense records could establish the origin and wording of the disputed form testimony, the basis for the booth diagram, and counsel’s response to Lono’s objection and photograph request.
+  Lono saw Yuen alongside the man introduced as a New Jersey State Police investigator during the childhood-associate and “colonoscopy” statements, and later saw Yuen working directly with Kanemoto in trial preparation. Lono told both men about his housing during the November 2015 encounter. The chronology includes the Aiea warning shortly before the Hartmann threat. The investigation asks whether the relevant background was conveyed and whether it influenced closing. Trial, preparation, scene, and defense records could establish the origin and wording of the disputed form testimony, the basis for the booth diagram, and counsel’s response to Lono’s objection and photograph request.
 
   Lono denied Kwak’s charging-stage accusation to counsel and says his words concerned exposing what was happening and telling everyone. At trial, the State omitted the accusation and did not play the separate recordings of Lono’s distress. Whether those recordings reached the grand jury remains a question for its transcript and exhibits. The July 2017 trial ended in a hung jury, the State did not retry, and the case was later expunged. The analysis concerns the accusation’s procedural role and the accuracy of reported conduct, with no need to republish expunged details or speculate about participants’ character. The Hypothetical Gun holds the charging-to-trial comparison. The Defense Table Went Quiet examines counsel’s investigation and choices.
 
@@ -98,7 +98,7 @@ structured_data_graph:
       description: "An investigation into what participants knew during the 2015–2022 events, how information may have traveled, and which records could distinguish the explanations."
       image: "https://gtcode.com/img/ou-information-trail-chronology-og-1200x630.jpg"
       datePublished: "2026-10-03T00:00:00Z"
-      dateModified: "2026-12-16T00:00:00-10:00"
+      dateModified: "2026-12-20T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -143,7 +143,8 @@ The chronology below separates what I witnessed from the explanations I am testi
 | Period / event | Source and evidence state | Question to test |
 | --- | --- | --- |
 | November 2015 tax-office dispute and Kwak accusation | My account; earliest complaint and grand-jury records to obtain or authenticate | When was the accusation first recorded, and how did it change? |
-| Investigator encounter with Yuen present | My firsthand account; agency identity and assignment unconfirmed | What information did each participant possess, and what, if anything, was passed on? |
+| November 2015 investigator encounter with Yuen present | My firsthand account; agency identity and assignment unconfirmed | What information did each participant possess, what did they record about my housing, and what, if anything, was passed on? |
+| Aiea warning shortly before the Hartmann threat | My firsthand account | Why did he give me that instruction, and who, if anyone, asked him to do so? |
 | Hartmann threat and report to Stanley | My firsthand account; counsel notes and other corroboration to seek | What did each speaker know, and how did counsel handle the report? |
 | Leave-Hawaiʻi concept relayed by Stanley | My firsthand account; specific prosecution originator and terms unresolved | What was proposed, by whom, and for what reason? |
 | May or June 2017 career warning | My firsthand account; no recording produced | What was said, and what independent evidence exists? |
@@ -173,7 +174,7 @@ P_I(A\mid B_{\text{adverse}})>P_I(A)
 
 Here, \(P_I\) denotes the investigator’s subjective probability assignment, \(A\) the later allegation, and \(B_{\text{adverse}}\) an adverse prior characterization. The inequality expresses the hypothesis, not a calculated result. The present record does not establish what background information he possessed, whether he credited it, or whether it changed his assessment.
 
-**What background information did the investigator have before meeting me, where did it come from, and what did he pass on?**
+**What background information did the investigator have before meeting me, where did it come from, and what did he pass on?** What did he and Yuen record about my housing? [Before the Tax Office](/disclosures/before-the-tax-office/#november-2015-yuen-and-the-colonoscopy-threat) describes what I told them.
 
 The timing of Kwak’s accusation matters separately. The present record does not establish when Kwak first made the accusation later presented to the grand jury. If the same accusation predates the investigator encounter, that encounter cannot explain the allegation's origin; it could still matter to later adoption, reinforcement, escalation, or framing. **What is the earliest timestamped version of Kwak’s accusation, and did it precede or follow the investigator encounter?** The same question applies to any later institutional summary derived from that encounter.
 
@@ -311,14 +312,15 @@ The table below separates established knowledge, possible access routes, evidenc
 
 | Actor | Established role / context | Knowledge established by the present account or record | Possible access route | Evidence of actual transmission | Record that decides it |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Man introduced as a New Jersey State Police investigator** | Man whom I understood and identify as a New Jersey State Police investigator; status unconfirmed | Demonstrated prior knowledge of my North Jersey background during our conversation | Law-enforcement, task-force, private-client, or informal background source | Identity/status and onward transmission unconfirmed | Assignment, travel, task-force, interview, background-material, and liaison records |
-| **James Yuen** | Hawaiʻi tax investigator; present at the November 2015 encounter and later trial preparation with Kanemoto | Stood beside the man introduced as a New Jersey State Police investigator during the childhood-associate and “colonoscopy” statements; later observed working directly with Kanemoto | Direct investigator–prosecutor trial preparation | I observed contact at both points; whether the particular North Jersey background was transmitted remains unresolved | Yuen’s investigator file and notes; communications with Kanemoto; briefing and trial-preparation materials; testimony from participants |
+| **Man introduced as a New Jersey State Police investigator** | Man whom I understood and identify as a New Jersey State Police investigator; status unconfirmed | Demonstrated prior knowledge of my North Jersey background during our conversation; heard what I told both men about my housing | Law-enforcement, task-force, private-client, or informal background source | Identity/status and onward transmission unconfirmed | Assignment, travel, task-force, interview, background-material, and liaison records |
+| **James Yuen** | Hawaiʻi tax investigator; present at the November 2015 encounter and later trial preparation with Kanemoto | Stood beside the man introduced as a New Jersey State Police investigator during the childhood-associate and “colonoscopy” statements; heard what I told both men about my housing; later observed working directly with Kanemoto | Direct investigator–prosecutor trial preparation | I observed contact at both points; whether the particular North Jersey background was transmitted remains unresolved | Yuen’s investigator file and notes; communications with Kanemoto; briefing and trial-preparation materials; testimony from participants |
 | **Young Kwak** | Tax clerk and complaining witness | Made the charging accusation and later testified, in substance, that he merely told me which form to complete; both accounts were false | Tax-office reporting; Yuen interviews; trial preparation with Yuen and Kanemoto | Earliest accusation and first appearance of the form detail require a timestamped comparison of accounts | Earliest complaint; grand-jury recording/transcript; Yuen investigation/interview notes; prosecution witness-preparation material; complete trial testimony; prior statements containing or omitting the form detail |
 | **Audrey Stanley** | Deputy Public Defender during pretrial period | Received my threat report; later relayed the leave-Hawaiʻi concept she said came from the prosecution | Public Defender and prosecution channels | Specific originator within the prosecution, form, and any terms unresolved | Defense file, supervisor notes, plea communications |
 | **Vincent Kanemoto** | Trial prosecutor | Knew trial evidence; used the mock-pistol closing; later denied the gesture when confronted; I observed him preparing the case with Yuen | Prosecutor file, investigator briefings, witness preparation, and direct preparation with James Yuen | Whether Yuen conveyed the particular North Jersey background, and whether it influenced closing, remain unresolved | Yuen–Kanemoto communications, briefings and preparation materials; internal notes; emails; supervisory review |
 | **Retained Trial Counsel** | Privately retained trial lawyer | I reported the Hartmann threat to him; he did not take it seriously and advised against including it in my testimony. He also knew the trial and chambers sequence, plea discussions, my refusal, and expected retrial | Direct client report; chambers, prosecutor communications, own file | My direct report and counsel's response and advice are firsthand accounts; the basis for his assessment and other communications remain unresolved | Counsel file, client-advice notes, plea communications, chambers reconstruction |
 | **Bosko Petricevic** | Hawaiʻi Deputy AG 2013–2019; opposing counsel in 2022 | AG employment during prosecution period; represented adverse witness in 2022 | State employment and later representation | Earlier-case exposure unestablished | AG correspondence, case access, conflict logs, 2022 preparation file |
 | **Wilson M.N. Loo** | Former organized-crime prosecutor; per diem judge in 2022 | Presided over the hearing documented in [The Nod](/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) | Court file, pre-hearing submissions, chambers/staff channels | Earlier-case exposure unestablished | Chambers communications, staff correspondence, pre-hearing notes |
+| **The man in Aiea** | Told me to stay away from the withheld person | Gave that instruction shortly before the Hartmann threat | Private/social channels | Source of the instruction unresolved | Communications and witness testimony; who told him about my inquiries, and when |
 | **Gene Hartmann** | Haleʻiwa neighbor | Knew of the indictment and investigation; said “Stay away from [name withheld]” | Private/social channels | Source of information and understanding of expected testimony unresolved | Prior conversations, communications, witnesses, contemporaneous records |
 | **Rita Hartmann** | Haleʻiwa neighbor | Said “Or you will get whacked” | Private/social channels | Knowledge of the prosecution, investigation, and expected testimony requires separate evidence | Prior conversations, communications, witnesses, contemporaneous records |
 | **“Kevin”** | Described himself as an associate of the withheld public figure and spouse | Demonstrated knowledge of the Hartmann matter during our conversation | Private/social channels | Source unresolved | Communications and witness testimony |

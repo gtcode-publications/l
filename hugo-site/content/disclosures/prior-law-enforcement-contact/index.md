@@ -7,14 +7,14 @@ seo_title: "Prior Law Enforcement Contact and Civic Overlap"
 subtitle: "My law-enforcement contacts, prosecution, and the events behind my reporting"
 description: "My firsthand account of law-enforcement contacts, prosecution, and threats, with links to sources and the records that could answer what remains open."
 date: 2026-05-13
-lastmod: "2026-12-13"
+lastmod: "2026-12-20"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "disclosures"
 portfolio_label: "Disclosures"
 portfolio_index: "/disclosures/"
 published_display: "May 13, 2026"
-modified_display: "December 13, 2026"
+modified_display: "December 20, 2026"
 homepage_exclude: true
 
 # SEO & Indexing
@@ -49,7 +49,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2026-05-13T00:00:00Z"
-article_modified_time: "2026-12-13T00:00:00-10:00"
+article_modified_time: "2026-12-20T00:00:00-10:00"
 article_section: "Disclosures"
 article_tags:
   - "Reporter Disclosures"
@@ -88,7 +88,7 @@ structured_data_graph:
       description: "My firsthand account of law-enforcement contacts, prosecution, and threats, with links to sources and the records that could answer what remains open."
       url: "https://gtcode.com/disclosures/prior-law-enforcement-contact/"
       datePublished: "2026-05-13T00:00:00Z"
-      dateModified: "2026-12-13T00:00:00-10:00"
+      dateModified: "2026-12-20T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -134,7 +134,7 @@ The official's accusation reached the grand jury through a proceeding governed b
 
 ## Out-of-State Investigator Encounter
 
-In November 2015, James Yuen stood beside the man identified to me as a New Jersey State Police investigator during questioning that invoked my childhood associates. I understood his warning as a threat of invasive investigation. [Before the Tax Office](/disclosures/before-the-tax-office/#november-2015-yuen-and-the-colonoscopy-threat) records the words, setting, and unresolved agency identity and assignment.
+In November 2015, James Yuen stood beside the man identified to me as a New Jersey State Police investigator during questioning that invoked my childhood associates. I understood his warning as a threat of invasive investigation. [Before the Tax Office](/disclosures/before-the-tax-office/#november-2015-yuen-and-the-colonoscopy-threat) records the warning, my disclosure to both men about my housing, and the questions about the investigator’s identity and assignment.
 
 Names, private background details, and identifying public-record references remain withheld for safety and third-party privacy. Whether later Hawaiʻi actors received or used that background requires evidence of what reached them.
 
@@ -227,10 +227,10 @@ The table brings together the events, their sources, and the records needed to e
 | Early life | I was violently assaulted in the presence of a law-enforcement officer who did not intervene | Firsthand account | Any contemporaneous records if located | Officer conduct, available duty record, third-party witnesses | Police records, school records, witness interviews |
 | Early life / withheld context | Prior law-enforcement and reputational context involving withheld background | Firsthand account plus withheld context | Specific details are withheld for privacy and third-party safety | Whether any background affected later official treatment | FOIA/Privacy Act records, agency correspondence, attorney files |
 | Tax-office and prosecution period | Tax-office booth encounter, coercive payment demand, verbal attack, grand-jury accusation, denial to counsel, and omission of the accusation at trial | Firsthand account plus trial/accounting records if obtained | Trial, accounting, and court records where reviewed | Whether the encounter was fairly characterized by the prosecution and why the charging accusation was not tested at trial | Trial transcript, exhibits, accounting records, attorney files, indictment materials, grand-jury material where available |
-| Before trial | Yuen stood beside the out-of-state investigator during the childhood-associate references and “colonoscopy” statement | Firsthand account | Investigator role if records exist | Motive, scope, and formal basis for investigator involvement | Agency records, interview notes, witness testimony, FOIA/Privacy Act responses |
+| Before trial | Yuen stood beside the out-of-state investigator during the childhood-associate references and “colonoscopy” statement; I told both men about my housing | Firsthand account | Investigator role if records exist | Motive, scope, and formal basis for investigator involvement | Agency records, interview notes, witness testimony, FOIA/Privacy Act responses |
 | Pretrial / North Shore-Haleiwa | Quoted Hartmann threat and career-destruction warning before trial | Firsthand account | Reports and attorney records concerning the Hartmann threat; messages or witness statements about either encounter, if obtained | Motive, connection, and institutional response | Police records for the Hartmann reporting; attorney files, witnesses, contemporaneous communications |
 | Pretrial representation period | I told assigned counsel about the quoted threat sequence; counsel later relayed a possible leave-Hawaiʻi resolution concept she said came from the prosecution | Firsthand account plus attorney-file question | Representation records if obtained | Whether counsel documented the threat, who within the prosecution originated the concept, its form and any terms, and whether the overlap was reviewed | Attorney file, supervisor consultations, prosecutor communications, written terms, court records, client-advice notes |
-| Trial | I observed Yuen working directly with Kanemoto in trial preparation; the prosecutor later acknowledged there was no gun in the case, formed both hands into a mock pistol, pointed it at all twelve jurors, asked them to imagine a gun anyway, urged conviction, and rested his case | Firsthand account | Preparation and trial/chambers records if obtained | What, if anything, Yuen conveyed about the North Jersey background; whether any such information influenced closing; who saw the gesture, what it communicated to jurors, how the court and counsel responded, and what counsel preserved | Yuen–Kanemoto communications, investigator notes, briefing accounts and preparation materials; court records, attorney notes, courtroom witnesses, juror testimony where lawful |
+| Trial | I observed Yuen working directly with Kanemoto in trial preparation; the prosecutor later acknowledged there was no gun in the case, formed both hands into a mock pistol, pointed it at all twelve jurors, asked them to imagine a gun anyway, urged conviction, and rested his case | Firsthand account | Preparation and trial/chambers records if obtained | What, if anything, Yuen conveyed about the North Jersey background and what I told both men about my housing; whether any such information influenced closing; who saw the gesture, what it communicated to jurors, how the court and counsel responded, and what counsel preserved | Yuen–Kanemoto communications, investigator notes, briefing accounts and preparation materials; court records, attorney notes, courtroom witnesses, juror testimony where lawful |
 | Summer 2019 | I asked Kanemoto at Glazers in Haleiwa why he had made the two-handed mock-pistol argument to the jury; he denied it | Firsthand account | Contemporaneous notes, messages, or witnesses if obtained | What the exchange establishes about the courtroom sequence | Witnesses, messages, date/time/location records, contemporaneous notes |
 | Spring 2021 | FBI online report and later in-person FBI contact in Mokuleia regarding earlier threats I had reported, what I described as witness-tampering concerns, and law-enforcement integrity context; an HPD officer was later "cycled out" or replaced; just after the FBI contact, an officer in one HPD cruiser repeatedly pinned parking tickets on my truck at Malama Market in Haleʻiwa, and another HPD cruiser accelerated up to me in the parking lot; I experienced the repeated ticketing and the other cruiser’s approach as intimidation | Firsthand account plus federal/HPD record-locator question | FBI contact records, intake or agent notes, correspondence, case or referral records, HPD CAD/dispatch logs, event numbers, unit IDs, officer assignment records, citation records, bodycam, or in-car video if obtained | What was reported, what federal intake occurred, what "cycled out" meant operationally, what explains the repeated ticketing and the other cruiser’s approach just after the FBI contact, whether those incidents were routine or connected, and whether any later actor knew of the contact | FBI records, FOIA/Privacy Act responses, HPD CAD/dispatch logs, shift or assignment records, event and citation records, bodycam or in-car video, contemporaneous notes, witness records |
 | 2021-2022 | Stonefish Grill drug-distribution reports, Starbucks assault, truck attacks at Malama and Breakers, cutting across my bicycle’s path on Waialua Beach Road, July 24 demand to stop, September 12 attempt to run me down, [protective-order service](/hawaii-courts/the-report-numbers/#september-16-service) and harassment after filing | Firsthand account and identified HPD reports | 22-353421, 22-365099, service records, emails and assault referral | Who approached whom, what each officer established about the vehicle maneuvers, what evidence they obtained and why each case was closed | Dispatch logs, 911 audio, officer notes, service returns, retained video, interviews and closure decisions |

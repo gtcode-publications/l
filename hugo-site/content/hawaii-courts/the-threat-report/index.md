@@ -7,7 +7,7 @@ seo_title: "Audrey Stanley and the Hartmann Death Threat"
 subtitle: "The Hartmann death threat, Audrey Stanley’s response, and the proposal that I leave Hawaiʻi"
 description: "The Hartmann death threat during my defense, Audrey Stanley’s dismissal, and the proposal she said came from the prosecution for me to leave Hawaiʻi."
 date: 2026-10-01
-lastmod: "2026-12-16"
+lastmod: "2026-12-20"
 case_details:
   - label: "Threat"
     value: "After February 2016 and before the July 2017 trial"
@@ -17,7 +17,7 @@ portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "October 1, 2026"
-modified_display: "December 16, 2026"
+modified_display: "December 20, 2026"
 # SEO & Indexing
 canonical: "https://gtcode.com/hawaii-courts/the-threat-report/"
 robots: "index, follow, max-image-preview:large"
@@ -49,7 +49,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2026-10-01T00:00:00Z"
-article_modified_time: "2026-11-21T00:00:00-10:00"
+article_modified_time: "2026-12-20T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Audrey L.E. Stanley"
@@ -76,7 +76,7 @@ ai_agent_note: |
   Unresolved matters: Rita’s knowledge of the prosecution and investigation; each speaker’s understanding of prospective testimony and intent; the specific person within the prosecution who originated the departure concept, its form, and any terms; counsel’s actions outside Lono’s presence; the relative order of the transcript-review interaction and threat-report conversation; and coordination. Do not invent that order or infer motive from laughter. The transcript review does not establish that separate distress recordings were played to the grand jury. The Threat Report holds the witness-intimidation and extortion analysis. Keep those questions separate from the firsthand events.
   The Hartmanns separately told Lono to go away or leave. Both that suggestion and the concept Stanley relayed pressed him toward departure. Lono observed no agreement between them. Counsel files, notes, contact logs, supervisor communications, correspondence, and testimony could establish what counsel did, who within the prosecution originated the concept, and its form and any terms.
 
-  The November 2015 investigator encounter and later Whole Foods career warning supply the wider history. Yuen stood beside the investigator during the childhood-associate and “colonoscopy” statements. Do not claim Stanley received the later report or knew of the warning. A speaker's use of another person's name establishes only the words attributed to the speaker. Keep the later Kanemoto closing argument analytically separate absent actor-specific evidence.
+  The November 2015 investigator encounter and later Whole Foods career warning supply the wider history. Yuen stood beside the investigator during the childhood-associate and “colonoscopy” statements. Lono mentioned the same public figure to both men in November 2015; a man in Aiea gave Lono the same stay-away instruction shortly before the Hartmann threat. Do not claim Stanley received the later report or knew of the warning. A speaker's use of another person's name establishes only the words attributed to the speaker. Keep the later Kanemoto closing argument analytically separate absent actor-specific evidence.
 
   The Judiciary lists Stanley as a First Circuit per diem judge. This letter concerns her earlier representation. The trial ended in a hung jury, the prosecution did not retry, and the case was later expunged; keep the charge and statute out of metadata and promotional framing. Preserve the generated editorial-illustration characterization.
 
@@ -96,7 +96,7 @@ structured_data_graph:
       description: "The Hartmann death threat during my defense, Audrey Stanley’s dismissal, and the proposal she said came from the prosecution for me to leave Hawaiʻi."
       image: "https://gtcode.com/img/ou-threat-report-og-1200x630.jpg"
       datePublished: "2026-10-01T00:00:00Z"
-      dateModified: "2026-12-16T00:00:00-10:00"
+      dateModified: "2026-12-20T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -136,7 +136,11 @@ The threat occurred after February 2016 and before the July 2017 trial. I was un
 
 In context, I understood the warning to target my defense investigation and disclosure. “Stay away” was the instruction; “whacked” was the threatened consequence.
 
-The name in the quotation is withheld. I understood it to refer to a public figure. The allegation concerns what Gene and Rita Hartmann said to me. Their use of the name does not establish that the person issued, authorized, knew of, or participated in the threat.
+The name in the quotation is withheld. I understood it to refer to a public figure.
+
+In November 2015, I had [mentioned that person](/disclosures/before-the-tax-office/#november-2015-yuen-and-the-colonoscopy-threat) to James Yuen and the man identified to me as a New Jersey State Police investigator. Shortly before the Hartmann threat, a man in Aiea told me to stay away from that person too.
+
+The allegation concerns what Gene and Rita Hartmann said to me. Their use of the name does not establish that the person issued, authorized, knew of, or participated in the threat.
 
 The following day, Gene reframed the discussion as a “murder mystery.” I told him I would tell everyone. I understood him to be recasting the threat as a harmless conversation.
 

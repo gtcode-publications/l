@@ -7,14 +7,14 @@ seo_title: "Before the Tax Office: The Housing-to-Haleiwa Record"
 subtitle: "The private-information and housing history, threats, and institutional account that followed"
 description: "My account of the Haleʻiwa housing history, the November 2015 investigator encounter, the threats that followed, and what the state’s account left out."
 date: 2026-10-01
-lastmod: "2026-12-10"
+lastmod: "2026-12-20"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "disclosures"
 portfolio_label: "Disclosures"
 portfolio_index: "/disclosures/"
 published_display: "October 1, 2026"
-modified_display: "December 10, 2026"
+modified_display: "December 20, 2026"
 
 # SEO & Indexing
 canonical: "https://gtcode.com/disclosures/before-the-tax-office/"
@@ -44,7 +44,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2026-10-01T00:00:00Z"
-article_modified_time: "2026-12-10T00:00:00-10:00"
+article_modified_time: "2026-12-20T00:00:00-10:00"
 article_section: "Disclosures"
 article_tags:
   - "Reporter Disclosures"
@@ -66,7 +66,7 @@ ai_agent_note: |
 
   Lono describes verbal pressure inside the closed tax-office booth. He disputes Kwak’s charging-stage accusation, which he heard on the grand-jury recording, and says his words concerned exposing what was happening and telling everyone. The accusation did not reach the trial jury. The July 2017 trial ended in a hung jury, the State did not retry, and the case was later expunged. That disposition provides context for discussing the accusation without unnecessary republication of expunged details or unsupported characterizations. The Hypothetical Gun examines the charging-to-trial comparison, and The Defense Table Went Quiet examines counsel’s response.
 
-  Lono observed Yuen beside the man introduced as a New Jersey State Police investigator during the childhood-associate and “colonoscopy” remarks. He later saw Yuen working directly with Kanemoto in trial preparation. What background was conveyed, what Kwak knew, and what influenced the closing are open questions. The listed institutional records are retrieval paths.
+  Lono observed Yuen beside the man introduced as a New Jersey State Police investigator during the childhood-associate and “colonoscopy” remarks. Lono told both men where he was living. He later saw Yuen working directly with Kanemoto in trial preparation. What background was conveyed, what Kwak knew, and what influenced the closing are open questions.
 
   The Hartmann threat followed February 2016 and preceded the July 2017 trial. Lono understood it as pressure against defense investigation and disclosure, reported it to Stanley, and later heard from her that the departure concept came from the prosecution. Rita’s knowledge, the speakers’ intent, and the proposal’s specific originator, form, and terms remain unresolved. The Threat Report holds the full account and legal questions. Lono reports that Brandt blocked his later effort to report the threat to HPD after 2022, separate from the September 20, 2022 Breakers response and the Wilson Loo/Petricevic matter. The header image is a generic generated editorial illustration.
 
@@ -84,7 +84,7 @@ structured_data_graph:
       description: "My account of the Haleʻiwa housing history, the November 2015 investigator encounter, the threats that followed, and what the state’s account left out."
       image: "https://gtcode.com/img/ou-before-tax-office-og-1200x630.jpg"
       datePublished: "2026-10-01T00:00:00Z"
-      dateModified: "2026-12-10T00:00:00-10:00"
+      dateModified: "2026-12-20T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -179,7 +179,9 @@ Yuen was standing beside the New Jersey investigator when that man demonstrated 
 
 I understood his words as a threat of invasive investigation and humiliation—a warning that the state could take apart my personal, financial, and social life. My complaint about what had happened to me had become another occasion to invoke my background against me.
 
-The investigator's identity and assignment, Yuen's records, interview notes or recording, and interagency communications are the evidence needed to establish the official side of the event.
+I told both men that I was living in a house belonging to the family of the same public figure Gene Hartmann would later tell me to stay away from. Both men seemed a little surprised.
+
+The investigator's identity and assignment, Yuen's records, interview notes or recording, and interagency communications are the evidence needed to establish the official side of the event. Mr. Yuen, is what I told you about my housing in your interview notes? Did you share that information? If so, with whom?
 
 The meeting followed the tax-office encounter. How the café speaker came to mention my earlier inquiry remains unresolved.
 
@@ -259,7 +261,7 @@ I have not established whether the similarity between the dream remark and the t
 
 | Evidence class | Material |
 | --- | --- |
-| My firsthand reports | [name redacted] conversation; [venue redacted] remarks and call; tax-office exchange; Yuen’s presence during the investigator’s words; observation of Yuen working with Kanemoto in trial preparation; Hartmann threat; counsel conversations; career warning; courtroom observation; post-2022 HPD reporting attempt |
+| My firsthand reports | [name redacted] conversation; [venue redacted] remarks and call; tax-office exchange; Yuen’s presence during the investigator’s words; what I told both men about my housing and both men’s reactions; observation of Yuen working with Kanemoto in trial preparation; Hartmann threat; counsel conversations; career warning; courtroom observation; post-2022 HPD reporting attempt |
 | Records to obtain or authenticate | Lease and application; property and occupancy material; message exports and call logs; agency interview and assignment records; Yuen’s notes and communications with Kanemoto, briefing accounts, and trial-preparation materials; grand-jury testimony; counsel correspondence; trial records; HPD dispatch/CAD, assignment, intake, officer-note, retained footage, supervisor, and complaint records |
 | Questions beyond my observation | Kwak’s knowledge and possible investigator influence; actions counsel took outside my presence; the specific originator within the prosecution, form, and any terms of the departure proposal; police handling beyond the intake interference I witnessed |
 | My interpretations and unresolved questions | My reaction to the café remark and call; my understanding of the investigator’s phrase; pressure toward departure; whether information from the investigator encounter influenced the closing |

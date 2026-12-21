@@ -7,8 +7,8 @@ linkTitle: "The Record"
 seo_title: "The Record: Threats, Attacks, and Official Misconduct"
 description: "Ekewaka Lono names the people involved in reported death threats, attacks, courtroom interference, blocked police reports, and failed oversight in Hawaiʻi."
 date: "2026-11-21"
-lastmod: "2026-12-15"
-account_lastmod: "2026-12-15"
+lastmod: "2026-12-20"
+account_lastmod: "2026-12-20"
 meta_description: "Ekewaka Lono names the people involved in reported death threats, attacks, courtroom interference, blocked police reports, and failed oversight in Hawaiʻi."
 og_image: "/img/ou-record-og-1200x630.jpg"
 og_image_width: 1200
@@ -72,7 +72,7 @@ structured_data_graph:
       description: >-
         Ekewaka Lono names the people involved in reported death threats, attacks, courtroom interference, blocked police reports, and failed oversight in Hawaiʻi.
       datePublished: "2026-11-21T00:00:00-10:00"
-      dateModified: "2026-12-15T00:00:00-10:00"
+      dateModified: "2026-12-20T00:00:00-10:00"
       inLanguage: en-US
       isPartOf:
         '@id': https://gtcode.com/#website
@@ -92,10 +92,10 @@ structured_data_graph:
           email: tips@gtcode.com
 
 published_display: "November 21, 2026"
-modified_display: "December 15, 2026"
+modified_display: "December 20, 2026"
 
 article_published_time: "2026-11-21T00:00:00-10:00"
-article_modified_time: "2026-12-15T00:00:00-10:00"
+article_modified_time: "2026-12-20T00:00:00-10:00"
 account_seo_title: "Threats, Attacks, and Official Misconduct"
 account_title: "Death Threats, Assault, an Attempt to Run Me Down, Perjury, and Deprivation of Rights Under Color of Law (18 U.S.C. § 242)"
 account_description: "A firsthand account of death threats, assault, the September 12, 2022 attempt to run me down on PaaLaa Road, knowing perjury in court, Judge Wilson M.N. Loo's visual signal and suppression of the audio-only record, my 18 U.S.C. § 242 accusation, and blocked police reports."
@@ -115,7 +115,7 @@ I name the people involved and describe what I saw and heard. The dates, report 
 
    I was investigating matters for my defense and intended to disclose what I learned at trial. Gene knew about my investigation. The following day, Gene recast the exchange as a “murder mystery.” I told him I would tell everyone. Gene also pressed me to leave Hawaiʻi.
 
-   Before that encounter, a man in Aiea had also told me to stay away from the same person. I can identify him by sight. I had been asking questions in a local technical community I helped establish. The repeated instruction and Gene and Rita’s delivery led me to believe their threat had been prepared in advance. I want each speaker asked who supplied information about my inquiries, whether anyone suggested or arranged the warning, what each discussed before and afterward—including through intermediaries—and what calls, messages, or witnesses can establish those contacts.
+   Shortly before that encounter, a man in Aiea had also told me to stay away from the same person. I can identify him by sight. I had been asking questions in a local technical community I helped establish. The repeated instruction and Gene and Rita’s delivery led me to believe their threat had been prepared in advance. I want each speaker asked who supplied information about my inquiries, whether anyone suggested or arranged the warning, what each discussed before and afterward—including through intermediaries—and what calls, messages, or witnesses can establish those contacts.
 
 2. <span id="account-4" class="home-account-anchor"></span><span id="entry-2" class="home-account-anchor"></span>**Rita Hartmann — “Or you will get whacked.”** Rita delivered the death threat that completed Gene’s instruction to stay away. She spoke calmly and quietly during the same encounter. Her words made the consequence explicit: death if I did not comply.
 
@@ -143,7 +143,7 @@ The 2015–2017 case began with the November 2015 tax-office encounter and was p
 
 5. <span id="account-2" class="home-account-anchor"></span><span id="entry-5" class="home-account-anchor"></span>**[A man introduced to me as a New Jersey State Police investigator](https://www.njsp.gov/) — The “colonoscopy” warning.** In an encounter I place in November 2015, after the tax-office dispute, a man introduced to me as a New Jersey State Police organized-crime-task-force investigator demonstrated knowledge of people I had known growing up and invoked what he described as their organized-crime associations. He told me he would give me a “colonoscopy.” James Yuen stood beside him.
 
-   He invoked my personal history while delivering that warning during questioning about the tax-office matter.
+   He invoked my personal history while delivering that warning during questioning about the tax-office matter. I also mentioned to both men the public figure later named in the Hartmann warning. See [Before the Tax Office](/disclosures/before-the-tax-office/#november-2015-yuen-and-the-colonoscopy-threat).
 
 6. <span id="account-9" class="home-account-anchor"></span><span id="entry-6" class="home-account-anchor"></span>**[James Yuen](https://openpayrolls.com/employee/james-yuen-9557) — Beside the investigator during the threat, then preparing the case with Kanemoto.** Yuen stood beside the man who invoked my childhood associates and delivered the “colonoscopy” warning. Yuen handled the tax investigation. I later personally observed him working directly with prosecutor Vincent Kanemoto in trial preparation; that preparation also involved Kwak.
 
@@ -410,7 +410,7 @@ Start with yes or no on each concrete act. Say what you knew, how you learned it
 - **Kwak, Yuen, and Kanemoto — the trial account and knowledge of falsity:** Who developed the routine-form account presented at trial, and when did it first appear? When and where did the exchange Kwak described supposedly occur? I state that the exchange never happened. Who checked that account against the grand-jury recording, contemporaneous notes, and other available evidence? Why were the earlier defamatory statements absent from Kwak’s trial testimony? When did each of you learn of discrepancies, and what did you do to investigate, disclose, or correct them? Kwak, do you maintain that your statements at each stage were true? Identify the records supporting your answers.
 - **Kwak and the people responsible for the booth diagram — creation, approval, and use:** Who measured the booth, prepared or revised the diagram, approved it, and presented it to the jury? What measurements supported the depiction? Did Kwak supply information about the booth’s actual size or layout, and to whom? Who reviewed the diagram and knew how the actual booth compared with it? Did anyone knowingly create or present a false depiction? Why was a photograph of the actual confined booth not presented? Identify the original drawing, measurements, revisions, instructions, and communications.
 - **Yuen, Kanemoto, and responsible supervisors — participation and decisions:** Identify the supervisors responsible for the investigation and prosecution. What did each of you know about Kwak’s demand, warning, grand-jury statements, and trial account while investigating or prosecuting me? Did anyone assess possible attempted extortion, perjury, or knowing presentation of false evidence? Who made those decisions, with what evidence and reasons? Did anyone direct that these matters not be investigated, documented, disclosed, or corrected? Who decided whether to present the grand-jury statements and recordings of my distress at trial? Identify every relevant instruction, referral, decision, and record.
-- **James Yuen and the man introduced as a New Jersey State Police investigator:** Identify the man by name, badge or other identifier, unit and assignment. Was he in fact an NJSP investigator? If so, who requested or authorized his involvement in questioning concerning a Hawaiʻi tax matter and under what authority? Who obtained the information he invoked about people I knew growing up, from which source or system, and who authorized its use? What did he mean by threatening a “colonoscopy”? Identify assignment, briefing, interview, and any database-access records.
+- **James Yuen and the man introduced as a New Jersey State Police investigator:** Identify the man by name, badge or other identifier, unit and assignment. Was he in fact an NJSP investigator? If so, who requested or authorized his involvement in questioning concerning a Hawaiʻi tax matter and under what authority? Who obtained the information he invoked about people I knew growing up, from which source or system, and who authorized its use? What did he mean by threatening a “colonoscopy”? What do your interview notes say about my housing? Did either of you share that information, and if so, with whom? Identify assignment, briefing, interview, and any database-access records.
 - **James Yuen and Vincent Kanemoto — background information and transmission:** What, if anything, did Yuen tell or send Kanemoto or Kwak about the November 2015 investigator encounter or people I knew growing up? Before trial, did Kanemoto receive information concerning the man introduced as an NJSP investigator, the “colonoscopy” warning, or my childhood acquaintances? From whom and when? Identify every briefing, communication, recipient, and supporting record.
 - **Vincent Kanemoto — the mock pistol aimed at jurors:** During closing, you acknowledged that no gun was involved, formed both hands into a pistol, pointed it at the jurors, asked them to imagine a gun, and urged conviction. Do you deny that physical gesture? What evidentiary basis supported inviting the jury to consider an imaginary gun? What did the judge say in the recess and chambers conference, which participants were present, what corrective action was discussed, and what record preserved the physical act? When I confronted you in Honolulu in 2019, why did you deny making that gesture?
 - **The prosecution and Department of the Attorney General — deliberations and later contacts:** Who originated and approved the reduced proposal first presented to me while the jury deliberated, and when was it offered to counsel? I refused it. What did the prosecutor and defense counsel discuss following the mock-pistol closing? Who decided not to retry the case, when, and what reasons were documented? Between 2015 and the December 2022 hearing, did Kanemoto, Yuen, or others communicate directly or indirectly with Petricevic, Loo, HPD, or the defendant concerning me or the earlier case? Identify any contacts and records.

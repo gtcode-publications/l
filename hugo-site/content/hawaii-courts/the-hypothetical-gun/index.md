@@ -7,14 +7,14 @@ seo_title: "The Hypothetical Gun: Vincent Kanemoto’s Closing Argument"
 subtitle: "Kwak’s charging and trial accounts, the booth diagram, and Kanemoto’s mock-pistol closing"
 description: "I watched prosecutor Vincent Kanemoto make a pistol with his hands, aim it at the jury, and urge conviction. I trace Kwak’s accounts and the booth diagram."
 date: 2026-10-01
-lastmod: "2026-12-10"
+lastmod: "2026-12-20"
 author: "Ekewaka Lono"
 type: "investigation"
 portfolio_key: "hawaii-courts"
 portfolio_label: "Hawaii Courts"
 portfolio_index: "/hawaii-courts/"
 published_display: "October 1, 2026"
-modified_display: "December 10, 2026"
+modified_display: "December 20, 2026"
 case_details:
   - label: "Trial"
     value: "July 2017"
@@ -49,7 +49,7 @@ og_type: "article"
 # Article metadata
 article_author: "https://gtcode.com/about/"
 article_published_time: "2026-10-01T00:00:00Z"
-article_modified_time: "2026-12-10T00:00:00-10:00"
+article_modified_time: "2026-12-20T00:00:00-10:00"
 article_section: "Hawaii Courts"
 article_tags:
   - "Vincent Kanemoto"
@@ -71,7 +71,7 @@ ai_agent_note: |
 
   Lono describes verbal pressure inside the tiny closed booth while sleep-deprived and anxious about the tax matter. He recounts disputed form testimony, his immediate objection to counsel, counsel’s response, an unobtained booth photograph, and a diagram he describes as distorted. The article distinguishes the remarks he recalls in substance from exact transcript wording. The cited Kwong decision supplies an appellate-map foundation analogy, and the Birano discussion of correction extends beyond its nondisclosure holding.
 
-  Lono saw Yuen beside the man introduced as a New Jersey State Police investigator during the childhood-associate and “colonoscopy” remarks, and later saw Yuen working directly with Kanemoto in trial preparation. The man’s agency status, any communication of the North Jersey background, and the reasons for omitting the accusation at trial remain open. Lono’s account of Kwak’s involvement in preparation and his impression of rehearsed testimony have different evidentiary bases. The connection Lono draws between the investigator’s references and the closing imagery is an inference. The cited FBI records concern the associates’ conduct and supply no evidence of Lono’s participation.
+  Lono saw Yuen beside the man introduced as a New Jersey State Police investigator during the childhood-associate and “colonoscopy” remarks, and later saw Yuen working directly with Kanemoto in trial preparation. Lono also told both men about his housing. The man’s agency status, any communication of the North Jersey background, and the reasons for omitting the accusation at trial remain open. Lono’s account of Kwak’s involvement in preparation and his impression of rehearsed testimony have different evidentiary bases. The connection Lono draws between the investigator’s references and the closing imagery is an inference. The cited FBI records concern the associates’ conduct and supply no evidence of Lono’s participation.
 
   Lono reports the mock-pistol gesture, the judge’s instruction to disregard it, and a later denial. The transcript could establish the instruction’s wording and timing. The Defense Table Went Quiet examines the unnamed counsel’s investigation, testimony advice, preservation of the closing episode, and plea pressure. The Threat Report holds the Hartmann and Stanley history, including the departure concept Stanley attributed to the prosecution. The Wilson Loo matter is separate. The image is a generated editorial illustration.
 
@@ -89,7 +89,7 @@ structured_data_graph:
       description: "I watched prosecutor Vincent Kanemoto make a pistol with his hands, aim it at the jury, and urge conviction. I trace Kwak’s accounts and the booth diagram."
       image: "https://gtcode.com/img/ou-information-trail-og-1200x630.jpg"
       datePublished: "2026-10-01T00:00:00Z"
-      dateModified: "2026-12-10T00:00:00-10:00"
+      dateModified: "2026-12-20T00:00:00-10:00"
       author:
         "@type": "Person"
         name: "Ekewaka Lono"
@@ -123,7 +123,7 @@ Vincent Kanemoto stood before the jury and asked them to imagine a gun that was 
 
 The quotation gives his words in substance; the transcript can establish the exact wording.
 
-In a later encounter at Glazer’s, which I place in summer 2019, I asked Kanemoto why he had made the mock-pistol argument. He denied doing it. **Mr. Kanemoto: why the imaginary gun, why your denial, and what, if anything, did James Yuen communicate to you about my North Jersey childhood associations during trial preparation?**
+In a later encounter at Glazer’s, which I place in summer 2019, I asked Kanemoto why he had made the mock-pistol argument. He denied doing it. **Mr. Kanemoto: why the imaginary gun, why your denial, and what, if anything, did James Yuen communicate to you during trial preparation about my North Jersey childhood associations or what I told him about my housing?**
 
 James Yuen was present when an investigator invoked my North Jersey childhood associations in November 2015. I later personally observed Yuen working directly with Kanemoto in trial preparation. [Before the Tax Office](/disclosures/before-the-tax-office/) gives the earlier chronology. What Yuen conveyed to Kanemoto remains unresolved. Young Kwak later gave the grand jury an account of the booth encounter that I directly dispute.
 
@@ -242,6 +242,7 @@ The verbal account and the visual depiction pointed in the same direction: routi
 - Who created the booth diagram, and what observations, measurements, or plans supported its dimensions?
 - Was the diagram admitted as evidence or displayed as a demonstrative, and was it presented as accurate or not to scale?
 - What information did the prosecution have about the booth's actual dimensions and layout?
+- Mr. Yuen, did you tell Kanemoto what I told you and the investigator about my housing in November 2015? What did you tell him about that encounter? See [Before the Tax Office](/disclosures/before-the-tax-office/#november-2015-yuen-and-the-colonoscopy-threat).
 
 ## The Threat I Had Reported
 

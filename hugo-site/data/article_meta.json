@@ -5606,6 +5606,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:39.468734+00:00"
   },
+  "news/ai-security/ai-attack-tools-are-making-margin-calls-on-tech-debt": {
+    "slug": "news/ai-security/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+    "meta_description": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI Attack Tools are Making Margin Calls on Tech Debt\",\n  \"description\": \"The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate...\",\n  \"datePublished\": \"2026-12-21T00:24:59.074772+00:00\",\n  \"dateModified\": \"2026-12-21T00:24:59.074772+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt\"\n  },\n  \"url\": \"https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-21T00:25:33.642539+00:00"
+  },
   "news/ai-security/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says": {
     "slug": "news/ai-security/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says",
     "meta_description": "Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals...",
@@ -6214,6 +6221,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Apple Patches CoreGraphics Flaw Possibly Exploited in Targeted Attacks\",\n  \"description\": \"Ravie Lakshmanan Sep 28, 2026 Vulnerability / Endpoint Security Apple has released security updates to address a vulnerability in older versions...\",\n  \"datePublished\": \"2026-10-06T21:50:20.300005+00:00\",\n  \"dateModified\": \"2026-10-06T21:50:20.300005+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/09/apple-patches-coregraphics-flaw.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/09/apple-patches-coregraphics-flaw.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-06T21:51:31.196903+00:00"
+  },
+  "news/ai-security/apple-patches-december-2026-tue-dec-15th": {
+    "slug": "news/ai-security/apple-patches-december-2026-tue-dec-15th",
+    "meta_description": "Sign In Sign Up Handler on Duty: Guy Bruneau Threat Level: green [](/j/research) Homepage Diaries Podcasts Jobs Data + TCP/UDP Port Activity +...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Apple Patches December 2026, (Tue, Dec 15th)\",\n  \"description\": \"Sign In Sign Up Handler on Duty: Guy Bruneau Threat Level: green [](/j/research) Homepage Diaries Podcasts Jobs Data + TCP/UDP Port Activity +...\",\n  \"datePublished\": \"2026-12-21T00:24:58.044113+00:00\",\n  \"dateModified\": \"2026-12-21T00:24:58.044113+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33626\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33626\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-21T00:25:33.304099+00:00"
   },
   "news/ai-security/apple-patches-everything-february-2026": {
     "slug": "news/ai-security/apple-patches-everything-february-2026",
@@ -19312,6 +19326,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-18T01:01:03.368836+00:00"
   },
+  "news/ai-security/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days": {
+    "slug": "news/ai-security/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days",
+    "meta_description": "Amnesty International and Lighthouse Reports have accused a US cybersecurity company of providing zero-day exploits to Intellexa, the surveillance...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days\",\n  \"description\": \"Amnesty International and Lighthouse Reports have accused a US cybersecurity company of providing zero-day exploits to Intellexa, the surveillance...\",\n  \"datePublished\": \"2026-12-21T00:24:48.669589+00:00\",\n  \"dateModified\": \"2026-12-21T00:24:48.669589+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days\"\n  },\n  \"url\": \"https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-21T00:25:32.912571+00:00"
+  },
   "news/ai-security/usable-security-at-luxury-hotels": {
     "slug": "news/ai-security/usable-security-at-luxury-hotels",
     "meta_description": "Interesting case study from luxury hotels. Attackers used a fake booking request to gain access to a reservations inbox, where they copied genuine...",
@@ -19486,6 +19507,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Vulnerability Disclosure in the Age of AI\",\n  \"description\": \"New article: “ Responsible Disclosure in the Age of AI: A Call for Urgent Action ,” by Melissa Hathaway. &gt; Abstract: &gt; Artificial...\",\n  \"datePublished\": \"2026-06-09T01:58:47.714697+00:00\",\n  \"dateModified\": \"2026-06-09T01:58:47.714697+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/06/vulnerability-disclosure-in-the-age-of-ai.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/06/vulnerability-disclosure-in-the-age-of-ai.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-06-09T01:59:53.979672+00:00"
+  },
+  "news/ai-security/vulnerability-exploited-in-chrome-among-347-fixed-by-apple": {
+    "slug": "news/ai-security/vulnerability-exploited-in-chrome-among-347-fixed-by-apple",
+    "meta_description": "Apple on Monday published 10 new security advisories covering 347 unique vulnerabilities, including one known to have been exploited against...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Vulnerability Exploited in Chrome Among 347 Fixed by Apple\",\n  \"description\": \"Apple on Monday published 10 new security advisories covering 347 unique vulnerabilities, including one known to have been exploited against...\",\n  \"datePublished\": \"2026-12-21T00:24:47.966143+00:00\",\n  \"dateModified\": \"2026-12-21T00:24:47.966143+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple\"\n  },\n  \"url\": \"https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-21T00:25:33.973104+00:00"
   },
   "news/ai-security/vulnerability-scans-for-older-cisco-ios-vulnerability-opt-out-headers-thu-nov-5th": {
     "slug": "news/ai-security/vulnerability-scans-for-older-cisco-ios-vulnerability-opt-out-headers-thu-nov-5th",
@@ -19710,6 +19738,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"[Webinar] The Smarter SOC Blueprint: Learn What to Build, Buy, and Automate\",\n  \"description\": \"The Hacker News Feb 03, 2026 Threat Detection / Enterprise Security Most security teams today are buried under tools. Too many dashboards.\",\n  \"datePublished\": \"2026-02-03T16:15:16.254472+00:00\",\n  \"dateModified\": \"2026-02-03T16:15:16.254472+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/02/webinar-smarter-soc-blueprint-learn.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/02/webinar-smarter-soc-blueprint-learn.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:53.726851+00:00"
+  },
+  "news/ai-security/webinar-today-testing-and-verifying-ai-agents": {
+    "slug": "news/ai-security/webinar-today-testing-and-verifying-ai-agents",
+    "meta_description": "[](https://event.on24.com/wcc/r/5587254/E257C73D6620E1226E25ACCEFB2A1470?partnerref=post) Live Webinar: Tuesday, December 15, 2026 at 2PM ET –...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Webinar Today: Testing and Verifying AI Agents\",\n  \"description\": \"[](https://event.on24.com/wcc/r/5587254/E257C73D6620E1226E25ACCEFB2A1470?partnerref=post) Live Webinar: Tuesday, December 15, 2026 at 2PM ET –...\",\n  \"datePublished\": \"2026-12-21T00:24:48.375805+00:00\",\n  \"dateModified\": \"2026-12-21T00:24:48.375805+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents\"\n  },\n  \"url\": \"https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-21T00:25:32.456936+00:00"
   },
   "news/ai-security/webinar-what-the-riskiest-soc-alerts-go-unanswered-and-how-radiant-security-can-help": {
     "slug": "news/ai-security/webinar-what-the-riskiest-soc-alerts-go-unanswered-and-how-radiant-security-can-help",
