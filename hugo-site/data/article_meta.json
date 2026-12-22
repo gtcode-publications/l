@@ -1749,6 +1749,13 @@
     "agent_callout": "",
     "generated_at": "2026-02-19T04:27:06.848866+00:00"
   },
+  "news/ai-research/hardening-neural-networks-for-space": {
+    "slug": "news/ai-research/hardening-neural-networks-for-space",
+    "meta_description": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hardening Neural Networks for Space\",\n  \"description\": \"With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in...\",\n  \"datePublished\": \"2026-12-22T00:56:48.715513+00:00\",\n  \"dateModified\": \"2026-12-22T00:56:48.715513+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence\"\n  },\n  \"url\": \"https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T00:57:09.878463+00:00"
+  },
   "news/ai-research/harness-engineering-through-configuration-what-vakra-taught-cuga": {
     "slug": "news/ai-research/harness-engineering-through-configuration-what-vakra-taught-cuga",
     "meta_description": "&gt; TL;DR: &gt; How much can we improve an AI agent without changing its model? We tested &gt; CUGA &gt; , our open-source agent, on the &gt;...",
@@ -2854,6 +2861,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Keep the Tokens Flowing: Lessons from 16 Open-Source RL Libraries\",\n  \"description\": \"> TL;DR > -- For those of you who don't have time to read 5,000 words about async RL plumbing (we get it, you have models to train): > > The...\",\n  \"datePublished\": \"2026-03-10T10:15:31.074923+00:00\",\n  \"dateModified\": \"2026-03-10T10:15:31.074923+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/async-rl-training-landscape\"\n  },\n  \"url\": \"https://huggingface.co/blog/async-rl-training-landscape\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T21:28:17.990899+00:00"
+  },
+  "news/ai-research/learning-continually-from-inference-compute": {
+    "slug": "news/ai-research/learning-continually-from-inference-compute",
+    "meta_description": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Learning Continually from Inference Compute\",\n  \"description\": \"Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused.\",\n  \"datePublished\": \"2026-12-22T00:56:49.263786+00:00\",\n  \"dateModified\": \"2026-12-22T00:56:49.263786+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://bair.berkeley.edu/blog/2026/12/21/population-serving\"\n  },\n  \"url\": \"https://bair.berkeley.edu/blog/2026/12/21/population-serving\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T00:57:10.251371+00:00"
   },
   "news/ai-research/learning-the-language-of-machine-learning": {
     "slug": "news/ai-research/learning-the-language-of-machine-learning",
@@ -10149,6 +10163,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-07T03:18:13.883363+00:00"
   },
+  "news/ai-security/gitlab-patches-critical-exiftool-flaw-that-could-enable-code-execution-via-crafted-images": {
+    "slug": "news/ai-security/gitlab-patches-critical-exiftool-flaw-that-could-enable-code-execution-via-crafted-images",
+    "meta_description": "Ravie Lakshmanan Dec 16, 2026 Vulnerability / DevSecOps GitLab has released security updates for Community Edition (CE) and Enterprise Edition...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images\",\n  \"description\": \"Ravie Lakshmanan Dec 16, 2026 Vulnerability / DevSecOps GitLab has released security updates for Community Edition (CE) and Enterprise Edition...\",\n  \"datePublished\": \"2026-12-22T00:56:33.809958+00:00\",\n  \"dateModified\": \"2026-12-22T00:56:33.809958+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T00:57:07.380483+00:00"
+  },
   "news/ai-security/glassworm-attack-uses-stolen-github-tokens-to-force-push-malware-into-python-repos": {
     "slug": "news/ai-security/glassworm-attack-uses-stolen-github-tokens-to-force-push-malware-into-python-repos",
     "meta_description": "Ravie Lakshmanan Mar 16, 2026 Malware / Cryptocurrency The GlassWorm malware campaign is being used to fuel an ongoing attack that leverages the...",
@@ -10694,6 +10715,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Exploit CVE-2025-55182 to Breach 766 Next.js Hosts, Steal Credentials\",\n  \"description\": \"Ravie Lakshmanan Apr 02, 2026 Vulnerability / Threat Intelligence A large-scale credential harvesting operation has been observed exploiting the...\",\n  \"datePublished\": \"2026-04-02T22:15:14.679129+00:00\",\n  \"dateModified\": \"2026-04-02T22:15:14.679129+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/04/hackers-exploit-cve-2025-55182-to.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/04/hackers-exploit-cve-2025-55182-to.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-04-02T22:16:05.045912+00:00"
+  },
+  "news/ai-security/hackers-exploit-cvss-10-0-sap-netweaver-flaw-to-target-privileged-accounts": {
+    "slug": "news/ai-security/hackers-exploit-cvss-10-0-sap-netweaver-flaw-to-target-privileged-accounts",
+    "meta_description": "Ravie Lakshmanan Dec 16, 2026 Vulnerability / Enterprise Security Threat actors are actively exploiting a now-patched, maximum-severity security...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts\",\n  \"description\": \"Ravie Lakshmanan Dec 16, 2026 Vulnerability / Enterprise Security Threat actors are actively exploiting a now-patched, maximum-severity security...\",\n  \"datePublished\": \"2026-12-22T00:56:34.158303+00:00\",\n  \"dateModified\": \"2026-12-22T00:56:34.158303+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T00:57:07.815368+00:00"
   },
   "news/ai-security/hackers-exploit-metro4shell-rce-flaw-in-react-native-cli-npm-package": {
     "slug": "news/ai-security/hackers-exploit-metro4shell-rce-flaw-in-react-native-cli-npm-package",
@@ -15028,6 +15056,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-30T14:16:08.046779+00:00"
   },
+  "news/ai-security/new-randreaper-uefi-wiper-targets-israeli-defense-linked-firm-to-destroy-disk-data": {
+    "slug": "news/ai-security/new-randreaper-uefi-wiper-targets-israeli-defense-linked-firm-to-destroy-disk-data",
+    "meta_description": "Ravie Lakshmanan Dec 16, 2026 Cyber Warfare / Threat Intelligence A newly identified Iran-aligned threat group has been observed targeting an...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data\",\n  \"description\": \"Ravie Lakshmanan Dec 16, 2026 Cyber Warfare / Threat Intelligence A newly identified Iran-aligned threat group has been observed targeting an...\",\n  \"datePublished\": \"2026-12-22T00:56:34.496679+00:00\",\n  \"dateModified\": \"2026-12-22T00:56:34.496679+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T00:57:09.446365+00:00"
+  },
   "news/ai-security/new-react-rsc-vulnerabilities-enable-dos-and-source-code-exposure": {
     "slug": "news/ai-security/new-react-rsc-vulnerabilities-enable-dos-and-source-code-exposure",
     "meta_description": "Dec 12, 2025 Ravie Lakshmanan Software Security / Vulnerability The React team has released fixes for two new types of flaws in React Server...",
@@ -16427,6 +16462,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Realtek Jungle SDK Exploit Attempts Deliver Cling Botnet With STUN-Based C2\",\n  \"description\": \"Threat actors have been observed attempting to exploit a now-patched critical security flaw impacting the Realtek Jungle software development kit...\",\n  \"datePublished\": \"2026-10-07T04:41:29.490697+00:00\",\n  \"dateModified\": \"2026-10-07T04:41:29.490697+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/10/realtek-jungle-sdk-exploit-attempts.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/10/realtek-jungle-sdk-exploit-attempts.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-07T04:42:49.975932+00:00"
+  },
+  "news/ai-security/rebuild-the-planet": {
+    "slug": "news/ai-security/rebuild-the-planet",
+    "meta_description": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Rebuild the planet\",\n  \"description\": \"For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it.\",\n  \"datePublished\": \"2026-12-22T00:56:33.461115+00:00\",\n  \"dateModified\": \"2026-12-22T00:56:33.461115+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/rebuild-planet.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/rebuild-planet.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T00:57:08.604645+00:00"
   },
   "news/ai-security/recap-microsoft-iis-0-day-iphone-spyware-crypto-wallet-implants-fake-ai-tools-and-more": {
     "slug": "news/ai-security/recap-microsoft-iis-0-day-iphone-spyware-crypto-wallet-implants-fake-ai-tools-and-more",
@@ -18954,6 +18996,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace\",\n  \"description\": \"Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim...\",\n  \"datePublished\": \"2026-12-15T00:01:29.537583+00:00\",\n  \"dateModified\": \"2026-12-15T00:01:29.537583+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-15T00:02:04.397063+00:00"
+  },
+  "news/ai-security/two-redis-engineers-github-accounts-hijacked-in-attack-targeting-linux-package-signing-key": {
+    "slug": "news/ai-security/two-redis-engineers-github-accounts-hijacked-in-attack-targeting-linux-package-signing-key",
+    "meta_description": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key\",\n  \"description\": \"An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according...\",\n  \"datePublished\": \"2026-12-22T00:56:32.965539+00:00\",\n  \"dateModified\": \"2026-12-22T00:56:32.965539+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T00:57:08.182956+00:00"
   },
   "news/ai-security/typo3-cms-vulnerability-exploited-in-attacks": {
     "slug": "news/ai-security/typo3-cms-vulnerability-exploited-in-attacks",
