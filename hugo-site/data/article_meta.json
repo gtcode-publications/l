@@ -748,6 +748,13 @@
     "agent_callout": "",
     "generated_at": "2026-09-18T19:22:24.017279+00:00"
   },
+  "news/ai-research/bringing-real-time-security-oversight-to-ai-agents": {
+    "slug": "news/ai-research/bringing-real-time-security-oversight-to-ai-agents",
+    "meta_description": "Securing agent actions by combining AI reasoning, classic security rules, and Google security ecosystem tools Unlike traditional chatbots,...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Bringing real-time security oversight to AI agents\",\n  \"description\": \"Securing agent actions by combining AI reasoning, classic security rules, and Google security ecosystem tools Unlike traditional chatbots,...\",\n  \"datePublished\": \"2026-12-22T17:46:21.911936+00:00\",\n  \"dateModified\": \"2026-12-22T17:46:21.911936+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents\"\n  },\n  \"url\": \"https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T17:46:47.840264+00:00"
+  },
   "news/ai-research/bringing-robotics-ai-to-embedded-platforms-dataset-recording-vla-fine-tuning-and-on-device-optimizations": {
     "slug": "news/ai-research/bringing-robotics-ai-to-embedded-platforms-dataset-recording-vla-fine-tuning-and-on-device-optimizations",
     "meta_description": "[](https://cdn-uploads.huggingface.co/production/uploads/652d3409a7275ea70302b30c/Ww9sOxL-id3EOkLVxKAZX.jpeg) Authors : Enzo Ruedas , Tess Boivin...",
@@ -3100,6 +3107,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-02T04:22:30.392912+00:00"
   },
+  "news/ai-research/mit-engineers-use-ai-to-reduce-wear-and-tear-in-green-hydrogen-production": {
+    "slug": "news/ai-research/mit-engineers-use-ai-to-reduce-wear-and-tear-in-green-hydrogen-production",
+    "meta_description": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"MIT engineers use AI to reduce wear and tear in green hydrogen production\",\n  \"description\": \"A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.\",\n  \"datePublished\": \"2026-12-22T17:46:20.944999+00:00\",\n  \"dateModified\": \"2026-12-22T17:46:20.944999+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222\"\n  },\n  \"url\": \"https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T17:46:47.300711+00:00"
+  },
   "news/ai-research/mit-hosts-first-annual-gathering-of-leinweber-physics-postdoctoral-fellows-to-discuss-the-future-of-physics": {
     "slug": "news/ai-research/mit-hosts-first-annual-gathering-of-leinweber-physics-postdoctoral-fellows-to-discuss-the-future-of-physics",
     "meta_description": "The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation.",
@@ -5031,6 +5045,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Your Experts Have Partners. There's HOPE for Keeping Them Together\",\n  \"description\": \"Mixture-of-Experts (MoE) models have enabled state-of-the-art LLMs to be scaled to hundreds of billions of parameters, but they come with a...\",\n  \"datePublished\": \"2026-11-13T03:11:05.739753+00:00\",\n  \"dateModified\": \"2026-11-13T03:11:05.739753+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/amazon/higher-order-pruning-experts\"\n  },\n  \"url\": \"https://huggingface.co/blog/amazon/higher-order-pruning-experts\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-13T03:11:33.992407+00:00"
+  },
+  "news/ai-security/1-billion-funding-round-lifts-cyera-valuation-to-20-billion": {
+    "slug": "news/ai-security/1-billion-funding-round-lifts-cyera-valuation-to-20-billion",
+    "meta_description": "Data security company Cyera announced Wednesday that it raised $1 billion in a Series H funding round, bringing the company’s valuation to $20...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion\",\n  \"description\": \"Data security company Cyera announced Wednesday that it raised $1 billion in a Series H funding round, bringing the company’s valuation to $20...\",\n  \"datePublished\": \"2026-12-22T17:46:04.957212+00:00\",\n  \"dateModified\": \"2026-12-22T17:46:04.957212+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion\"\n  },\n  \"url\": \"https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T17:46:45.629175+00:00"
   },
   "news/ai-security/10-year-old-nginx-http-2-flaw-lets-unauthenticated-attackers-execute-code-on-servers": {
     "slug": "news/ai-security/10-year-old-nginx-http-2-flaw-lets-unauthenticated-attackers-execute-code-on-servers",
@@ -10849,6 +10870,13 @@
     "agent_callout": "",
     "generated_at": "2026-05-04T10:16:20.817932+00:00"
   },
+  "news/ai-security/hacking-the-law": {
+    "slug": "news/ai-security/hacking-the-law",
+    "meta_description": "In 2021 I first wrote about AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general. Someone just compiled a...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hacking the Law\",\n  \"description\": \"In 2021 I first wrote about AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general. Someone just compiled a...\",\n  \"datePublished\": \"2026-12-22T17:46:04.027072+00:00\",\n  \"dateModified\": \"2026-12-22T17:46:04.027072+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T17:46:45.218036+00:00"
+  },
   "news/ai-security/hacking-wheelchairs-over-bluetooth": {
     "slug": "news/ai-security/hacking-wheelchairs-over-bluetooth",
     "meta_description": "Researchers have demonstrated remotely controlling a wheelchair over Bluetooth. CISA has issued an advisory . > CISA said the WHILL wheelchairs...",
@@ -15770,6 +15798,13 @@
     "agent_callout": "",
     "generated_at": "2026-09-17T06:20:24.112453+00:00"
   },
+  "news/ai-security/oracle-patches-797-vulnerabilities-with-december-2026-cspu": {
+    "slug": "news/ai-security/oracle-patches-797-vulnerabilities-with-december-2026-cspu",
+    "meta_description": "Oracle on Tuesday announced the release of 305 new security patches as part of its December 2026 Critical Security Patch Update (CSPU).",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Oracle Patches 797 Vulnerabilities With December 2026 CSPU\",\n  \"description\": \"Oracle on Tuesday announced the release of 305 new security patches as part of its December 2026 Critical Security Patch Update (CSPU).\",\n  \"datePublished\": \"2026-12-22T17:46:04.674346+00:00\",\n  \"dateModified\": \"2026-12-22T17:46:04.674346+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu\"\n  },\n  \"url\": \"https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T17:46:46.061546+00:00"
+  },
   "news/ai-security/oracle-patches-critical-cve-2026-21992-enabling-unauthenticated-rce-in-identity-manager": {
     "slug": "news/ai-security/oracle-patches-critical-cve-2026-21992-enabling-unauthenticated-rce-in-identity-manager",
     "meta_description": "Ravie Lakshmanan Mar 21, 2026 Vulnerability / Threat Intelligence Oracle has released security updates to address a critical security flaw...",
@@ -16490,6 +16525,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Recent UnrealIRCd Vulnerability Exploited in Attacks\",\n  \"description\": \"Threat actors started exploiting a high-severity vulnerability in the open source Internet Relay Chat (IRC) server UnrealIRCd one day after public...\",\n  \"datePublished\": \"2026-11-16T18:53:47.433683+00:00\",\n  \"dateModified\": \"2026-11-16T18:53:47.433683+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/recent-unrealircd-vulnerability-exploited-in-attacks\"\n  },\n  \"url\": \"https://www.securityweek.com/recent-unrealircd-vulnerability-exploited-in-attacks\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-16T18:54:16.906757+00:00"
+  },
+  "news/ai-security/recently-patched-fortiweb-vulnerability-comes-under-attack": {
+    "slug": "news/ai-security/recently-patched-fortiweb-vulnerability-comes-under-attack",
+    "meta_description": "Threat actors are exploiting a recently patched vulnerability in Fortinet’s FortiWeb web application firewall (WAF). Cybersecurity firm Lava...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Recently Patched FortiWeb Vulnerability Comes Under Attack\",\n  \"description\": \"Threat actors are exploiting a recently patched vulnerability in Fortinet’s FortiWeb web application firewall (WAF). Cybersecurity firm Lava...\",\n  \"datePublished\": \"2026-12-22T17:46:04.396708+00:00\",\n  \"dateModified\": \"2026-12-22T17:46:04.396708+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack\"\n  },\n  \"url\": \"https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T17:46:46.859742+00:00"
   },
   "news/ai-security/reclaiming-ai-for-the-public-good": {
     "slug": "news/ai-security/reclaiming-ai-for-the-public-good",
@@ -18807,6 +18849,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Trend Micro Apex Central RCE Flaw Scores 9.8 CVSS in On-Prem Windows Versions\",\n  \"description\": \"Jan 09, 2026 Ravie Lakshmanan Vulnerability / Endpoint Security Trend Micro has released security updates to address multiple security...\",\n  \"datePublished\": \"2026-01-09T10:15:14.643457+00:00\",\n  \"dateModified\": \"2026-01-09T10:15:14.643457+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/01/trend-micro-apex-central-rce-flaw.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/01/trend-micro-apex-central-rce-flaw.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:34.710336+00:00"
+  },
+  "news/ai-security/trend-micro-hacked-via-nemesiis-vulnerability": {
+    "slug": "news/ai-security/trend-micro-hacked-via-nemesiis-vulnerability",
+    "meta_description": "Trend Micro on Tuesday disclosed a data breach resulting from the exploitation of the recently patched vulnerability known as NemesIIS.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Trend Micro Hacked via NemesIIS Vulnerability\",\n  \"description\": \"Trend Micro on Tuesday disclosed a data breach resulting from the exploitation of the recently patched vulnerability known as NemesIIS.\",\n  \"datePublished\": \"2026-12-22T17:46:05.257701+00:00\",\n  \"dateModified\": \"2026-12-22T17:46:05.257701+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability\"\n  },\n  \"url\": \"https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T17:46:46.455897+00:00"
   },
   "news/ai-security/trezor-confirms-hidden-implants-in-cryptobilis-sold-wallets-that-can-steal-recovery-phrases": {
     "slug": "news/ai-security/trezor-confirms-hidden-implants-in-cryptobilis-sold-wallets-that-can-steal-recovery-phrases",
@@ -22798,6 +22847,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:09.928075+00:00"
   },
+  "news/comp-journalism/google-says-editorial-lapse-led-to-blog-stating-far-fewer-clickthroughs-because-of-ai": {
+    "slug": "news/comp-journalism/google-says-editorial-lapse-led-to-blog-stating-far-fewer-clickthroughs-because-of-ai",
+    "meta_description": "Google has blamed an “editorial lapse” for a now-deleted blog post stating “far fewer people click through to see the source” in AI answer engines...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Google says ‘editorial lapse’ led to blog stating ‘far fewer’ clickthroughs because of AI\",\n  \"description\": \"Google has blamed an “editorial lapse” for a now-deleted blog post stating “far fewer people click through to see the source” in AI answer engines...\",\n  \"datePublished\": \"2026-12-22T17:46:38.488169+00:00\",\n  \"dateModified\": \"2026-12-22T17:46:38.488169+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/news/google-says-editorial-lapse-led-to-blog-stating-far-fewer-clickthroughs-because-of-ai\"\n  },\n  \"url\": \"https://pressgazette.co.uk/news/google-says-editorial-lapse-led-to-blog-stating-far-fewer-clickthroughs-because-of-ai\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T17:46:48.761312+00:00"
+  },
   "news/comp-journalism/google-traffic-dropped-by-a-third-in-2025-new-chartbeat-data-show": {
     "slug": "news/comp-journalism/google-traffic-dropped-by-a-third-in-2025-new-chartbeat-data-show",
     "meta_description": "Chart showing Referral traffic change year on year. Data: Reuters Institute for the Study of Journalism Google search traffic declined globally by...",
@@ -25443,6 +25499,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Russia’s Smuggled Grain Finds New Market in Saudi Arabia\",\n  \"description\": \"A joint investigation by Bellingcat and Lloyd’s List has identified Saudi Arabia as the newest country to import grain directly from a...\",\n  \"datePublished\": \"2025-12-28T16:57:50.735647+00:00\",\n  \"dateModified\": \"2025-12-28T16:57:50.735647+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.bellingcat.com/news/2025/12/12/russia-ukraine-saudi-arabia-import-smuggled-grain-shadow-fleet-peace-deal-trump-occupied-crimea-petrokhleb-kuban\"\n  },\n  \"url\": \"https://www.bellingcat.com/news/2025/12/12/russia-ukraine-saudi-arabia-import-smuggled-grain-shadow-fleet-peace-deal-trump-occupied-crimea-petrokhleb-kuban\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:03.342031+00:00"
+  },
+  "news/comp-journalism/salt-lake-tribune-retains-90-of-subscribers-as-donors-after-taking-down-paywall": {
+    "slug": "news/comp-journalism/salt-lake-tribune-retains-90-of-subscribers-as-donors-after-taking-down-paywall",
+    "meta_description": "Picture: Pat Bagley/Salt Lake Tribune More than six months after ditching its paywall , The Salt Lake Tribune has retained 90% of its subscribers...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Salt Lake Tribune retains 90% of subscribers as donors after taking down paywall\",\n  \"description\": \"Picture: Pat Bagley/Salt Lake Tribune More than six months after ditching its paywall , The Salt Lake Tribune has retained 90% of its subscribers...\",\n  \"datePublished\": \"2026-12-22T17:46:37.095376+00:00\",\n  \"dateModified\": \"2026-12-22T17:46:37.095376+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/paywalls/salt-lake-tribune-subscribers-donors-paywall\"\n  },\n  \"url\": \"https://pressgazette.co.uk/paywalls/salt-lake-tribune-subscribers-donors-paywall\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T17:46:48.369357+00:00"
   },
   "news/comp-journalism/sam-altman-backs-micropayment-model-for-ai-agents-to-compensate-publishers": {
     "slug": "news/comp-journalism/sam-altman-backs-micropayment-model-for-ai-agents-to-compensate-publishers",
