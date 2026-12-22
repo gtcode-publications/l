@@ -3086,6 +3086,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-08T07:02:50.605615+00:00"
   },
+  "news/ai-research/mit-community-members-elected-to-the-national-academy-of-inventors-for-2026": {
+    "slug": "news/ai-research/mit-community-members-elected-to-the-national-academy-of-inventors-for-2026",
+    "meta_description": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions. The National Academy of...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"MIT community members elected to the National Academy of Inventors for 2026\",\n  \"description\": \"Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions. The National Academy of...\",\n  \"datePublished\": \"2026-12-22T21:52:31.334597+00:00\",\n  \"dateModified\": \"2026-12-22T21:52:31.334597+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222\"\n  },\n  \"url\": \"https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T21:52:51.516538+00:00"
+  },
   "news/ai-research/mit-energy-initiative-conference-spotlights-research-priorities-amidst-a-changing-energy-landscape": {
     "slug": "news/ai-research/mit-energy-initiative-conference-spotlights-research-priorities-amidst-a-changing-energy-landscape",
     "meta_description": "“We’re here to talk about really substantive changes, and we want you to be a participant in that,” said Desirée Plata, the School of Engineering...",
@@ -7741,6 +7748,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-15T04:03:29.729926+00:00"
   },
+  "news/ai-security/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day": {
+    "slug": "news/ai-security/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day",
+    "meta_description": "The US Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday urged federal civilian agencies to immediately patch a critical...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day\",\n  \"description\": \"The US Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday urged federal civilian agencies to immediately patch a critical...\",\n  \"datePublished\": \"2026-12-22T21:52:14.113070+00:00\",\n  \"dateModified\": \"2026-12-22T21:52:14.113070+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day\"\n  },\n  \"url\": \"https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T21:52:49.330420+00:00"
+  },
   "news/ai-security/cisa-warns-of-active-exploitation-of-gogs-vulnerability-enabling-code-execution": {
     "slug": "news/ai-security/cisa-warns-of-active-exploitation-of-gogs-vulnerability-enabling-code-execution",
     "meta_description": "Jan 13, 2026 Ravie Lakshmanan Vulnerability / Network Security The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has warned of...",
@@ -8517,6 +8531,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Cyberattack on Connected Fridges in France\",\n  \"description\": \"Another IoT cyberattack , this one in France: &gt; Hackers gained control of the software that regulates the temperatures of the refrigeration...\",\n  \"datePublished\": \"2026-11-08T04:59:30.953551+00:00\",\n  \"dateModified\": \"2026-11-08T04:59:30.953551+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/10/cyberattack-on-connected-fridges-in-france.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/10/cyberattack-on-connected-fridges-in-france.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-08T05:00:14.092072+00:00"
+  },
+  "news/ai-security/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-disclose-incidents": {
+    "slug": "news/ai-security/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-disclose-incidents",
+    "meta_description": "US insurance giants MetLife, Athene, and Allstate disclosed cybersecurity incidents this week, including potential data exposure and operational...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents\",\n  \"description\": \"US insurance giants MetLife, Athene, and Allstate disclosed cybersecurity incidents this week, including potential data exposure and operational...\",\n  \"datePublished\": \"2026-12-22T21:52:13.209045+00:00\",\n  \"dateModified\": \"2026-12-22T21:52:13.209045+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward\"\n  },\n  \"url\": \"https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T21:52:49.808263+00:00"
   },
   "news/ai-security/cybercrime-groups-using-vishing-and-sso-abuse-in-rapid-saas-extortion-attacks": {
     "slug": "news/ai-security/cybercrime-groups-using-vishing-and-sso-abuse-in-rapid-saas-extortion-attacks",
@@ -10526,6 +10547,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"GootLoader Malware Uses 500–1,000 Concatenated ZIP Archives to Evade Detection\",\n  \"description\": \"Jan 16, 2026 Ravie Lakshmanan Malvertising / Threat Intelligence The JavaScript (aka JScript) malware loader called GootLoader has been observed...\",\n  \"datePublished\": \"2026-01-16T20:15:12.854939+00:00\",\n  \"dateModified\": \"2026-01-16T20:15:12.854939+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/01/gootloader-malware-uses-5001000.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/01/gootloader-malware-uses-5001000.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:43.698483+00:00"
+  },
+  "news/ai-security/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems": {
+    "slug": "news/ai-security/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems",
+    "meta_description": "The governors of Missouri and Virginia announced actions Tuesday to address cybersecurity in their state governments following attacks that hit...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems\",\n  \"description\": \"The governors of Missouri and Virginia announced actions Tuesday to address cybersecurity in their state governments following attacks that hit...\",\n  \"datePublished\": \"2026-12-22T21:52:13.811885+00:00\",\n  \"dateModified\": \"2026-12-22T21:52:13.811885+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems\"\n  },\n  \"url\": \"https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T21:52:50.684295+00:00"
   },
   "news/ai-security/govt-draws-fire-over-allocation-of-rs-78-mn-to-power-sector-reform-secretariat": {
     "slug": "news/ai-security/govt-draws-fire-over-allocation-of-rs-78-mn-to-power-sector-reform-secretariat",
@@ -13795,6 +13823,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Matrix Push C2 Uses Browser Notifications for Fileless, Cross-Platform Phishing Attacks\",\n  \"description\": \"Bad actors are leveraging browser notifications as a vector for phishing attacks to distribute malicious links by means of a new...\",\n  \"datePublished\": \"2025-11-22T12:00:08.267886+00:00\",\n  \"dateModified\": \"2025-11-22T12:00:08.267886+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2025/11/matrix-push-c2-uses-browser.html\"\n  },\n  \"url\": \"https://thehackernews.com/2025/11/matrix-push-c2-uses-browser.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:30.670669+00:00"
+  },
+  "news/ai-security/max-severity-sap-netweaver-vulnerability-exploited-in-attacks": {
+    "slug": "news/ai-security/max-severity-sap-netweaver-vulnerability-exploited-in-attacks",
+    "meta_description": "Threat actors have started exploiting a max-severity vulnerability in SAP NetWeaver that could lead to full system compromise, application...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks\",\n  \"description\": \"Threat actors have started exploiting a max-severity vulnerability in SAP NetWeaver that could lead to full system compromise, application...\",\n  \"datePublished\": \"2026-12-22T21:52:13.505675+00:00\",\n  \"dateModified\": \"2026-12-22T21:52:13.505675+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks\"\n  },\n  \"url\": \"https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T21:52:51.097730+00:00"
   },
   "news/ai-security/maybe-a-little-bit-more-interesting-react2shell-exploit": {
     "slug": "news/ai-security/maybe-a-little-bit-more-interesting-react2shell-exploit",
@@ -18051,6 +18086,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Testing ubiquitous binary formats, Part 1: zlib(s)\",\n  \"description\": \"Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are...\",\n  \"datePublished\": \"2026-12-15T23:31:16.211509+00:00\",\n  \"dateModified\": \"2026-12-15T23:31:16.211509+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://projectzero.google/2026/12/ubiquitous-binary-zlib.html\"\n  },\n  \"url\": \"https://projectzero.google/2026/12/ubiquitous-binary-zlib.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-15T23:31:55.139118+00:00"
+  },
+  "news/ai-security/thank-you-johannes-twenty-five-years-of-isc-diaries-wed-dec-16th": {
+    "slug": "news/ai-security/thank-you-johannes-twenty-five-years-of-isc-diaries-wed-dec-16th",
+    "meta_description": "I’m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)\",\n  \"description\": \"I’m back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us...\",\n  \"datePublished\": \"2026-12-22T21:52:15.094877+00:00\",\n  \"dateModified\": \"2026-12-22T21:52:15.094877+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33632\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33632\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-22T21:52:50.248132+00:00"
   },
   "news/ai-security/the-ai-agent-nobody-owns-watch-expert-webinar-on-your-newest-insider-threat": {
     "slug": "news/ai-security/the-ai-agent-nobody-owns-watch-expert-webinar-on-your-newest-insider-threat",
