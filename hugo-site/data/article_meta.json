@@ -8371,6 +8371,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-24T04:49:42.525423+00:00"
   },
+  "news/ai-security/critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provider-api-key-theft": {
+    "slug": "news/ai-security/critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-provider-api-key-theft",
+    "meta_description": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds,...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft\",\n  \"description\": \"Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds,...\",\n  \"datePublished\": \"2026-12-23T21:28:58.593643+00:00\",\n  \"dateModified\": \"2026-12-23T21:28:58.593643+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T21:29:45.455994+00:00"
+  },
   "news/ai-security/critical-mikrotik-vulnerability-patch-now-sun-sep-6th": {
     "slug": "news/ai-security/critical-mikrotik-vulnerability-patch-now-sun-sep-6th",
     "meta_description": "Sign In Sign Up Handler on Duty: Johannes Ullrich Threat Level: green [](/j/research) Homepage Diaries Podcasts Jobs Data + TCP/UDP Port Activity...",
@@ -10834,6 +10841,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts\",\n  \"description\": \"Ravie Lakshmanan Dec 16, 2026 Vulnerability / Enterprise Security Threat actors are actively exploiting a now-patched, maximum-severity security...\",\n  \"datePublished\": \"2026-12-22T00:56:34.158303+00:00\",\n  \"dateModified\": \"2026-12-22T00:56:34.158303+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-22T00:57:07.815368+00:00"
+  },
+  "news/ai-security/hackers-exploit-eight-mitel-micollab-and-mivoice-flaws-including-critical-rce-bugs": {
+    "slug": "news/ai-security/hackers-exploit-eight-mitel-micollab-and-mivoice-flaws-including-critical-rce-bugs",
+    "meta_description": "Ravie Lakshmanan Dec 18, 2026 Vulnerability / Cyber Attack Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs\",\n  \"description\": \"Ravie Lakshmanan Dec 18, 2026 Vulnerability / Cyber Attack Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in...\",\n  \"datePublished\": \"2026-12-23T21:28:58.230049+00:00\",\n  \"dateModified\": \"2026-12-23T21:28:58.230049+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T21:29:46.754957+00:00"
   },
   "news/ai-security/hackers-exploit-metro4shell-rce-flaw-in-react-native-cli-npm-package": {
     "slug": "news/ai-security/hackers-exploit-metro4shell-rce-flaw-in-react-native-cli-npm-package",
@@ -15252,6 +15266,13 @@
     "agent_callout": "",
     "generated_at": "2026-06-01T01:11:09.125506+00:00"
   },
+  "news/ai-security/new-rust-based-suomirat-backdoor-with-worming-capabilities-deployed-via-clickfix-attacks": {
+    "slug": "news/ai-security/new-rust-based-suomirat-backdoor-with-worming-capabilities-deployed-via-clickfix-attacks",
+    "meta_description": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system ( TDS ) are...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks\",\n  \"description\": \"ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system ( TDS ) are...\",\n  \"datePublished\": \"2026-12-23T21:28:57.823460+00:00\",\n  \"dateModified\": \"2026-12-23T21:28:57.823460+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T21:29:45.844250+00:00"
+  },
   "news/ai-security/new-serious-php-vulnerabilities-released-and-patched": {
     "slug": "news/ai-security/new-serious-php-vulnerabilities-released-and-patched",
     "meta_description": "PHP maintainers have released fixes for two critical vulnerabilities: &gt; PHP 8.5.12, 8.4.27, 8.3.36 and 8.2.35 fix two critical vulnerabilities...",
@@ -18017,6 +18038,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-19T18:32:33.083812+00:00"
   },
+  "news/ai-security/suspected-iranian-hackers-use-fake-atlantic-council-and-cbs-news-sites-to-deliver-backdoors": {
+    "slug": "news/ai-security/suspected-iranian-hackers-use-fake-atlantic-council-and-cbs-news-sites-to-deliver-backdoors",
+    "meta_description": "Ravie Lakshmanan Dec 18, 2026 Cyber Espionage / Malware A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors\",\n  \"description\": \"Ravie Lakshmanan Dec 18, 2026 Cyber Espionage / Malware A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS...\",\n  \"datePublished\": \"2026-12-23T21:28:58.893659+00:00\",\n  \"dateModified\": \"2026-12-23T21:28:58.893659+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T21:29:45.062105+00:00"
+  },
   "news/ai-security/suspected-kazu-ransomware-operator-arrested-in-morocco": {
     "slug": "news/ai-security/suspected-kazu-ransomware-operator-arrested-in-morocco",
     "meta_description": "Authorities have announced the arrest of a Moroccan national suspected of operating the Kazu ransomware group. Active since mid-2025, Kazu...",
@@ -18212,6 +18240,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Testing ubiquitous binary formats, Part 1: zlib(s)\",\n  \"description\": \"Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are...\",\n  \"datePublished\": \"2026-12-15T23:31:16.211509+00:00\",\n  \"dateModified\": \"2026-12-15T23:31:16.211509+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://projectzero.google/2026/12/ubiquitous-binary-zlib.html\"\n  },\n  \"url\": \"https://projectzero.google/2026/12/ubiquitous-binary-zlib.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-15T23:31:55.139118+00:00"
+  },
+  "news/ai-security/thank-you-dr-j-fri-dec-18th": {
+    "slug": "news/ai-security/thank-you-dr-j-fri-dec-18th",
+    "meta_description": "Dr. Johannes Ullrich (Dr. J) will step down as Director of the Internet Storm Center on December 31, 2026, as many readers will have noticed from...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Thank You Dr. J&#x21;, (Fri, Dec 18th)\",\n  \"description\": \"Dr. Johannes Ullrich (Dr. J) will step down as Director of the Internet Storm Center on December 31, 2026, as many readers will have noticed from...\",\n  \"datePublished\": \"2026-12-23T21:28:57.399493+00:00\",\n  \"dateModified\": \"2026-12-23T21:28:57.399493+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33638\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33638\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T21:29:46.286707+00:00"
   },
   "news/ai-security/thank-you-johannes-twenty-five-years-of-isc-diaries-wed-dec-16th": {
     "slug": "news/ai-security/thank-you-johannes-twenty-five-years-of-isc-diaries-wed-dec-16th",
