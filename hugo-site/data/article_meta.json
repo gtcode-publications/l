@@ -5494,6 +5494,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-21T08:16:09.460812+00:00"
   },
+  "news/ai-security/abbott-data-breach-reportedly-impacts-14-5-million-people": {
+    "slug": "news/ai-security/abbott-data-breach-reportedly-impacts-14-5-million-people",
+    "meta_description": "A cyberattack disclosed by healthcare giant Abbott in July has reportedly impacted nearly 14.5 million individuals. The company announced on...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Abbott Data Breach Reportedly Impacts 14.5 Million People\",\n  \"description\": \"A cyberattack disclosed by healthcare giant Abbott in July has reportedly impacted nearly 14.5 million individuals. The company announced on...\",\n  \"datePublished\": \"2026-12-23T20:30:49.439882+00:00\",\n  \"dateModified\": \"2026-12-23T20:30:49.439882+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people\"\n  },\n  \"url\": \"https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T20:31:42.354444+00:00"
+  },
   "news/ai-security/abusing-dlls-entrypoint-for-the-fun": {
     "slug": "news/ai-security/abusing-dlls-entrypoint-for-the-fun",
     "meta_description": "In the Microsoft Windows ecosystem, DLLs (Dynamic Load Libraries) are PE files like regular programs. One of the main differences is that they...",
@@ -8097,6 +8104,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Cloudflare Fixes Flaw That Let One Container Read Another Customer's Leftover Disk Data\",\n  \"description\": \"A flaw in Cloudflare Containers let a paying customer read data that other customers' containers had left behind on the same server, Cloudflare...\",\n  \"datePublished\": \"2026-10-04T04:54:50.617393+00:00\",\n  \"dateModified\": \"2026-10-04T04:54:50.617393+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/09/cloudflare-fixes-flaw-that-let-one.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/09/cloudflare-fixes-flaw-that-let-one.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-04T04:56:04.116202+00:00"
+  },
+  "news/ai-security/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks": {
+    "slug": "news/ai-security/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks",
+    "meta_description": "Cisco on Wednesday warned that threat actors have been exploiting a critical-severity remote code execution (RCE) vulnerability in its firewalls.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Code Execution Flaw in Cisco Firewalls Exploited in Attacks\",\n  \"description\": \"Cisco on Wednesday warned that threat actors have been exploiting a critical-severity remote code execution (RCE) vulnerability in its firewalls.\",\n  \"datePublished\": \"2026-12-23T20:30:49.774109+00:00\",\n  \"dateModified\": \"2026-12-23T20:30:49.774109+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks\"\n  },\n  \"url\": \"https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T20:31:43.251189+00:00"
   },
   "news/ai-security/cohere-ai-terrarium-sandbox-flaw-enables-root-code-execution-container-escape": {
     "slug": "news/ai-security/cohere-ai-terrarium-sandbox-flaw-enables-root-code-execution-container-escape",
@@ -11738,6 +11752,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-13T04:40:53.449472+00:00"
   },
+  "news/ai-security/irregular-bags-200-million-at-1-5-billion-valuation": {
+    "slug": "news/ai-security/irregular-bags-200-million-at-1-5-billion-valuation",
+    "meta_description": "Frontier security lab Irregular has announced raising $200 million in a Series B funding round, bringing the total raised by the company to $280...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Irregular Bags $200 Million at $1.5 Billion Valuation\",\n  \"description\": \"Frontier security lab Irregular has announced raising $200 million in a Series B funding round, bringing the total raised by the company to $280...\",\n  \"datePublished\": \"2026-12-23T20:30:50.094321+00:00\",\n  \"dateModified\": \"2026-12-23T20:30:50.094321+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation\"\n  },\n  \"url\": \"https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T20:31:42.782541+00:00"
+  },
   "news/ai-security/is-ai-generated-code-secure": {
     "slug": "news/ai-security/is-ai-generated-code-secure",
     "meta_description": "The title of this diary is perhaps a bit catchy but the question is important. I don’t consider myself as a good developer.",
@@ -12304,6 +12325,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Thursday, December 11th, 2025 https://isc.sans.edu/podcastdetail/9734, (Thu, Dec 11th)\",\n  \"description\": \"ISC Stormcast For Thursday, December 11th, 2025\",\n  \"datePublished\": \"2025-12-14T01:06:53.751330+00:00\",\n  \"dateModified\": \"2025-12-14T01:06:53.751330+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/32558\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/32558\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:46.059922+00:00"
+  },
+  "news/ai-security/isc-stormcast-for-thursday-december-17th-2026-https-isc-sans-edu-podcastdetail-10222-thu-dec-17th": {
+    "slug": "news/ai-security/isc-stormcast-for-thursday-december-17th-2026-https-isc-sans-edu-podcastdetail-10222-thu-dec-17th",
+    "meta_description": "ISC Stormcast For Thursday, December 17th, 2026 &lt;https://isc.sans.edu/podcastdetail/10222&gt;",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)\",\n  \"description\": \"ISC Stormcast For Thursday, December 17th, 2026 &lt;https://isc.sans.edu/podcastdetail/10222&gt;\",\n  \"datePublished\": \"2026-12-23T20:30:52.259787+00:00\",\n  \"dateModified\": \"2026-12-23T20:30:52.259787+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33634\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33634\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T20:31:41.937548+00:00"
   },
   "news/ai-security/isc-stormcast-for-thursday-december-18th-2025-https-isc-sans-edu-podcastdetail-9744": {
     "slug": "news/ai-security/isc-stormcast-for-thursday-december-18th-2025-https-isc-sans-edu-podcastdetail-9744",
@@ -16385,6 +16413,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Privacy Violations in LLMs\",\n  \"description\": \"Turns out LLMs regularly violate privacy : &gt; We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then...\",\n  \"datePublished\": \"2026-12-15T02:40:45.123434+00:00\",\n  \"dateModified\": \"2026-12-15T02:40:45.123434+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-15T02:41:21.925279+00:00"
+  },
+  "news/ai-security/probing-for-ai-tooling-mcp-scans-and-ai-named-ssh-logins-guest-diary-thu-dec-17th": {
+    "slug": "news/ai-security/probing-for-ai-tooling-mcp-scans-and-ai-named-ssh-logins-guest-diary-thu-dec-17th",
+    "meta_description": "This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu [BACS program] Introduction In July 2026, an ISC diary described...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)\",\n  \"description\": \"This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu [BACS program] Introduction In July 2026, an ISC diary described...\",\n  \"datePublished\": \"2026-12-23T20:30:51.288002+00:00\",\n  \"dateModified\": \"2026-12-23T20:30:51.288002+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33596\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33596\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T20:31:43.673677+00:00"
   },
   "news/ai-security/product-walkthrough-how-mesh-csma-reveals-and-breaks-attack-paths-to-crown-jewels": {
     "slug": "news/ai-security/product-walkthrough-how-mesh-csma-reveals-and-breaks-attack-paths-to-crown-jewels",
