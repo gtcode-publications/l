@@ -44,6 +44,8 @@
       </div>
     </header>
 
+    {{ partial "house-ads/render.html" $page }}
+
     {{ with ($active.Params.hero_image | default $active.Params.og_image) }}
     <figure class="ou-article-hero">
       {{ partial "media/responsive-image.html" (dict

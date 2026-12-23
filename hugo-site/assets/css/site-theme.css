@@ -2692,3 +2692,96 @@ body::before,
     align-items: center;
   }
 }
+
+/* ==================================================
+   GTCode house advertisements
+   ================================================== */
+
+.gt-house-ad {
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+  margin: 1.25rem 0 1.75rem;
+  padding: clamp(1rem, 2.5vw, 1.65rem);
+  background: var(--theme-surface);
+  color: var(--theme-ink);
+  border: 1px solid var(--theme-border);
+  border-inline-start: 4px solid var(--theme-accent);
+  border-radius: var(--radius-lg);
+  font-family: var(--font-sans);
+  overflow-wrap: anywhere;
+}
+
+.gt-house-ad__label {
+  margin: 0 0 0.7rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.075em;
+  line-height: 1.5;
+  text-transform: uppercase;
+  color: var(--theme-muted);
+}
+
+.gt-house-ad__link {
+  display: block;
+  color: var(--theme-ink);
+  text-decoration: none;
+}
+
+.gt-house-ad__headline {
+  display: block;
+  font-family: var(--theme-heading);
+  font-size: clamp(1.2rem, 2.5vw, 1.7rem);
+  font-weight: 750;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  color: var(--theme-ink);
+}
+
+.gt-house-ad__description {
+  display: block;
+  margin-top: 0.6rem;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--theme-copy);
+}
+
+.gt-house-ad__cta {
+  display: block;
+  margin-top: 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--theme-accent);
+}
+
+.gt-house-ad__link:hover .gt-house-ad__headline {
+  color: var(--theme-accent-hover);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.gt-house-ad__link:hover .gt-house-ad__cta {
+  text-decoration: underline;
+}
+
+.gt-house-ad__link:focus-visible {
+  outline: 2px solid var(--theme-accent);
+  outline-offset: 5px;
+}
+
+@media (max-width: 600px) {
+  .gt-house-ad {
+    margin: 1rem 0 1.25rem;
+    padding: 1rem;
+  }
+
+  .gt-house-ad__label {
+    font-size: 0.66rem;
+  }
+}
+
+@media print {
+  .gt-house-ad {
+    display: none;
+  }
+}

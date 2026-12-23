@@ -5620,6 +5620,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:59.463974+00:00"
   },
+  "news/ai-security/ai-agents-at-fortune-500-firms-download-researcher-planted-packages-in-supply-chain-experiment": {
+    "slug": "news/ai-security/ai-agents-at-fortune-500-firms-download-researcher-planted-packages-in-supply-chain-experiment",
+    "meta_description": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment\",\n  \"description\": \"Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver...\",\n  \"datePublished\": \"2026-12-23T03:36:11.220127+00:00\",\n  \"dateModified\": \"2026-12-23T03:36:11.220127+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T03:37:01.329427+00:00"
+  },
   "news/ai-security/ai-agents-the-next-wave-identity-dark-matter-powerful-invisible-and-unmanaged": {
     "slug": "news/ai-security/ai-agents-the-next-wave-identity-dark-matter-powerful-invisible-and-unmanaged",
     "meta_description": "The Model Context Protocol (MCP) is quickly becoming a practical way to push LLMs from “chat” into real work. By providing structured access to...",
@@ -5731,6 +5738,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI Found Twelve New Vulnerabilities in OpenSSL\",\n  \"description\": \"The title of the post is” What AI Security Research Looks Like When It Works ,” and I agree: > In the latest > OpenSSL security release> > on...\",\n  \"datePublished\": \"2026-03-02T01:12:33.787113+00:00\",\n  \"dateModified\": \"2026-03-02T01:12:33.787113+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/02/ai-found-twelve-new-vulnerabilities-in-openssl.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/02/ai-found-twelve-new-vulnerabilities-in-openssl.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-05T01:06:12.632401+00:00"
+  },
+  "news/ai-security/ai-generated-attack-on-bitcoin-and-ethereum-cryptography-goes-public-but-stays-impractical": {
+    "slug": "news/ai-security/ai-generated-attack-on-bitcoin-and-ethereum-cryptography-goes-public-but-stays-impractical",
+    "meta_description": "A new algorithm for breaking elliptic curve cryptography , the signature math that secures Bitcoin , Ethereum , and much else online, went public...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical\",\n  \"description\": \"A new algorithm for breaking elliptic curve cryptography , the signature math that secures Bitcoin , Ethereum , and much else online, went public...\",\n  \"datePublished\": \"2026-12-23T03:36:11.707424+00:00\",\n  \"dateModified\": \"2026-12-23T03:36:11.707424+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T03:37:00.862467+00:00"
   },
   "news/ai-security/ai-generated-text-and-the-detection-arms-race": {
     "slug": "news/ai-security/ai-generated-text-and-the-detection-arms-race",
@@ -7138,6 +7152,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Canadian Man Pleads Guilty in Snowflake Extortions\",\n  \"description\": \"A 26-year-old Canadian man once described as one of the most consequential cybercrime threat actors of 2024 has pleaded guilty to computer fraud...\",\n  \"datePublished\": \"2026-08-25T01:46:06.768093+00:00\",\n  \"dateModified\": \"2026-08-25T01:46:06.768093+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://krebsonsecurity.com/2026/08/canadian-man-pleads-guilty-in-snowflake-extortions\"\n  },\n  \"url\": \"https://krebsonsecurity.com/2026/08/canadian-man-pleads-guilty-in-snowflake-extortions\"\n}",
     "agent_callout": "",
     "generated_at": "2026-08-25T01:47:17.645798+00:00"
+  },
+  "news/ai-security/candiru-linked-wechat-exploit-enabled-zero-click-code-execution-on-android-via-friend-requests": {
+    "slug": "news/ai-security/candiru-linked-wechat-exploit-enabled-zero-click-code-execution-on-android-via-friend-requests",
+    "meta_description": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests\",\n  \"description\": \"A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later...\",\n  \"datePublished\": \"2026-12-23T03:36:12.045627+00:00\",\n  \"dateModified\": \"2026-12-23T03:36:12.045627+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T03:37:02.563070+00:00"
   },
   "news/ai-security/canisterworm-springs-wiper-attack-targeting-iran": {
     "slug": "news/ai-security/canisterworm-springs-wiper-attack-targeting-iran",
@@ -10694,6 +10715,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hacker Conversations: Corey Thuen and the Evil Bit\",\n  \"description\": \"Corey Thuen is a hacker with a hacker mindset that is focused on the right way to do wrong things to get the right result.\",\n  \"datePublished\": \"2026-11-08T05:55:50.748886+00:00\",\n  \"dateModified\": \"2026-11-08T05:55:50.748886+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/hacker-conversations-corey-thuen-and-the-evil-bit\"\n  },\n  \"url\": \"https://www.securityweek.com/hacker-conversations-corey-thuen-and-the-evil-bit\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-08T05:56:25.847882+00:00"
+  },
+  "news/ai-security/hackers-abuse-jsdelivr-and-lowe-s-cdns-to-deploy-webrtc-payment-card-skimmers": {
+    "slug": "news/ai-security/hackers-abuse-jsdelivr-and-lowe-s-cdns-to-deploy-webrtc-payment-card-skimmers",
+    "meta_description": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers\",\n  \"description\": \"Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network...\",\n  \"datePublished\": \"2026-12-23T03:36:12.440369+00:00\",\n  \"dateModified\": \"2026-12-23T03:36:12.440369+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T03:37:01.720016+00:00"
   },
   "news/ai-security/hackers-actively-exploiting-7-zip-symbolic-link-based-rce-vulnerability-cve-2025-11001": {
     "slug": "news/ai-security/hackers-actively-exploiting-7-zip-symbolic-link-based-rce-vulnerability-cve-2025-11001",
@@ -20354,6 +20382,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"When an AI Agent Goes Wrong, Can You Stop It?\",\n  \"description\": \"Suppose an AI agent is asked to sort support tickets and look up account details. A ticket contains instructions that lead the agent to export...\",\n  \"datePublished\": \"2026-11-15T07:14:00.791336+00:00\",\n  \"dateModified\": \"2026-11-15T07:14:00.791336+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/when-ai-agent-goes-wrong-can-you-stop-it.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/when-ai-agent-goes-wrong-can-you-stop-it.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-15T07:14:29.906088+00:00"
+  },
+  "news/ai-security/when-attackers-move-at-machine-speed-7-predictions-for-cybersecurity-in-2027": {
+    "slug": "news/ai-security/when-attackers-move-at-machine-speed-7-predictions-for-cybersecurity-in-2027",
+    "meta_description": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027\",\n  \"description\": \"AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in...\",\n  \"datePublished\": \"2026-12-23T03:36:12.768142+00:00\",\n  \"dateModified\": \"2026-12-23T03:36:12.768142+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T03:37:02.125795+00:00"
   },
   "news/ai-security/when-attacks-come-faster-than-patches-why-2026-will-be-the-year-of-machine-speed-security": {
     "slug": "news/ai-security/when-attacks-come-faster-than-patches-why-2026-will-be-the-year-of-machine-speed-security",

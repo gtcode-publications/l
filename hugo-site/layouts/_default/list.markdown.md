@@ -29,3 +29,5 @@ _No entries available in this section._
 {{- end -}}
 
 Original content: all rights reserved. Linking is permitted. Republication requires prior written permission. [Content-use policy]({{ "policies/content-use/" | absURL }}).
+
+{{- partial "house-ads/markdown.md" . -}}

@@ -113,8 +113,14 @@
     {{ $canonical = replace $canonical "http://" "https://" }}
     {{ $page.Scratch.Set "_seo_canonical" $canonical }}
     <link rel="canonical" href="{{ $canonical }}" />
+    {{ if not (in (lower $robots) "noindex") }}
+      {{ $canonicalHost := (urls.Parse $canonical).Host }}
+      {{ $siteHost := (urls.Parse .Site.BaseURL).Host }}
+      {{ if eq (lower $canonicalHost) (lower $siteHost) }}
     <link rel="alternate" hreflang="{{ $pageLang }}" href="{{ $canonical }}" />
     <link rel="alternate" hreflang="x-default" href="{{ $canonical }}" />
+      {{ end }}
+    {{ end }}
     {{ with .Site.Home.OutputFormats.Get "RSS" }}
     <link rel="alternate" type="application/rss+xml" title="{{ $seoSiteName }}" href="{{ .RelPermalink }}">
     {{ end }}

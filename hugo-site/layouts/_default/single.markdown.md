@@ -25,3 +25,5 @@ Published {{ $page.Date.Format "January 2, 2006" }} · Updated {{ $page.Lastmod.
 {{ end }}
 {{ end -}}
 {{ with partial "content-use-notice.txt" . }}{{ "\n\n---\n\n" }}{{ . }}{{ "\n" }}{{ end }}
+
+{{- partial "house-ads/markdown.md" . -}}

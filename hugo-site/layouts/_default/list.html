@@ -38,6 +38,8 @@
     {{ end }}
   </div>
 
+  {{ partial "house-ads/render.html" $page }}
+
   {{ with $active.Content }}
     <div class="section-body">
       {{ . | safeHTML }}

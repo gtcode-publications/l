@@ -1,0 +1,7 @@
+{{- $key := "gt-house-ads-build-seed" -}}
+{{- $seed := .Site.Store.Get $key -}}
+{{- if not $seed -}}
+  {{- $seed = printf "%.17g" math.Rand -}}
+  {{- .Site.Store.Set $key $seed -}}
+{{- end -}}
+{{- return $seed -}}

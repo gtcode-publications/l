@@ -1,0 +1,128 @@
+{
+  "enabled": true,
+  "rotation": 0,
+  "weekly_rotation": false,
+  "label": "Oʻahu Underground · Original Investigations",
+  "entries": [
+    {
+      "id": "zero-commission",
+      "page": "/hawaii-courts/zero-commission-judicial-conduct",
+      "title": "651 inquiries. Zero complaints processed.",
+      "description": "A public-records examination of Hawaiʻi's judicial oversight system and how it classifies complaints."
+    },
+    {
+      "id": "the-nod",
+      "page": "/hawaii-courts/the-nod-visual-allegation",
+      "title": "A courtroom gesture the audio cannot show.",
+      "description": "A firsthand courtroom account, an interrupted record statement, and the evidence needed for independent review."
+    },
+    {
+      "id": "report-numbers",
+      "page": "/hawaii-courts/the-report-numbers",
+      "title": "Two police report numbers. Where is the report?",
+      "description": "Examining discrepancies in Honolulu police records and identifying the documents that could resolve them."
+    },
+    {
+      "id": "self-investigation",
+      "page": "/hawaii-courts/paper-bag-self-investigation",
+      "title": "Who investigates the investigators?",
+      "description": "Public records and questions about the architecture of executive-branch self-investigation in Hawaiʻi."
+    },
+    {
+      "id": "review-gap",
+      "page": "/hawaii-courts/review-gap-police-judicial-oversight",
+      "title": "When the record is sealed, who reviews it?",
+      "description": "Tracing the gap between police reporting, prosecutorial decisions, and judicial oversight."
+    },
+    {
+      "id": "the-record",
+      "page": "/record",
+      "title": "A public record of unanswered questions.",
+      "description": "Firsthand accounts, public records, dated corrections, and specific requests for institutional accountability."
+    },
+    {
+      "id": "hypothetical-gun",
+      "page": "/hawaii-courts/the-hypothetical-gun",
+      "title": "The Hypothetical Gun",
+      "description": "A firsthand account of a prosecutor's closing argument involving an imaginary weapon, and the evidence presented to the jury."
+    },
+    {
+      "id": "defense-table",
+      "page": "/hawaii-courts/the-defense-table-went-quiet",
+      "title": "The Defense Table Went Quiet",
+      "description": "An examination of defense counsel's decisions, unchallenged evidence, and pressure to accept a plea during jury deliberations."
+    },
+    {
+      "id": "vehicle-attacks",
+      "page": "/hawaii-courts/the-man-who-tried-to-run-me-down",
+      "title": "The Man Who Tried to Run Me Down",
+      "description": "A firsthand chronology of reported vehicle attacks, harassment, police reports, and subsequent court proceedings."
+    },
+    {
+      "id": "threat-report",
+      "page": "/hawaii-courts/the-threat-report",
+      "title": "What happens when a death threat is dismissed?",
+      "description": "A firsthand account of a reported death threat during a defense investigation and the response from assigned counsel."
+    },
+    {
+      "id": "reporting-duty",
+      "page": "/hawaii-courts/reporting-duty-hrpc-8-3b",
+      "title": "When must a lawyer report a judge?",
+      "description": "An examination of judicial-misconduct reporting duties, confidentiality, actual knowledge, and professional responsibility."
+    },
+    {
+      "id": "lawyer-in-room",
+      "page": "/hawaii-courts/lawyer-in-the-room-bosko-petricevic",
+      "title": "The Lawyer in the Room",
+      "description": "Questions about what opposing counsel witnessed during a disputed courtroom exchange and what professional duties applied."
+    },
+    {
+      "id": "two-questions",
+      "page": "/hawaii-courts/two-questions-wilson-loo",
+      "title": "One witness. Two questions.",
+      "description": "A concrete proposal for independently examining a disputed courtroom incident through witness testimony and sealed court records."
+    },
+    {
+      "id": "closed-loop",
+      "page": "/hawaii-courts/closed-loop-oversight-failure",
+      "title": "The Closed Loop",
+      "description": "An investigative series examining the limits of institutional self-review across Hawaiʻi's government and judicial oversight systems."
+    },
+    {
+      "id": "federal-triage",
+      "page": "/hawaii-courts/federal-triage-governance-proximity",
+      "title": "Federal Triage: The Wilson Loo Referral",
+      "description": "A federal referral chronology, legal requirements, sealed evidence, and unanswered questions about agency review."
+    },
+    {
+      "id": "information-trail",
+      "page": "/hawaii-courts/information-trail-2015-2022",
+      "title": "The Information Trail",
+      "description": "What did officials know, when did they know it, and which records could establish how information traveled?"
+    },
+    {
+      "id": "review-mechanisms",
+      "page": "/hawaii-courts/mechanisms-of-review-failure",
+      "title": "Mechanisms of Review Failure",
+      "description": "How sealed records, complaint routing, and institutional dispositions affect the possibility of independent review."
+    },
+    {
+      "id": "civil-rights",
+      "page": "/hawaii-courts/rights-are-not-a-character-reference",
+      "title": "Rights Are Not a Character Reference",
+      "description": "An examination of reported official misconduct through civil-rights law, professional obligations, and research on criminal stigma."
+    },
+    {
+      "id": "before-tax-office",
+      "page": "/disclosures/before-the-tax-office",
+      "title": "Before the Tax Office",
+      "description": "A reporter's firsthand account of the events preceding a Hawaiʻi prosecution, the threats that followed, and unresolved evidentiary questions."
+    },
+    {
+      "id": "other-customers",
+      "page": "/hawaii-courts/your-lawyer-has-other-customers",
+      "title": "Your Lawyer Has Other Customers",
+      "description": "What does a second lawyer buy you if both lawyers give sound advice about the same incomplete file?"
+    }
+  ]
+}

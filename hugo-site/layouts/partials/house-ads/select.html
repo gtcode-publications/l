@@ -1,0 +1,91 @@
+{{- $page := . -}}
+{{- $selected := dict -}}
+
+{{- if and
+    (eq $page.Section "news")
+    (or $page.IsPage $page.IsSection)
+    (not (partial "exception/enabled.html" $page))
+    (not (partial "exception/is-hidden.html" $page))
+-}}
+
+  {{- with hugo.Data.house_ads -}}
+    {{- if .enabled -}}
+      {{- $config := . -}}
+      {{- $eligible := slice -}}
+
+      {{- range $config.entries -}}
+        {{- $entry := . -}}
+
+        {{- with $page.Site.GetPage $entry.page -}}
+          {{- $target := . -}}
+
+          {{- if not (partial "exception/is-hidden.html" $target) -}}
+            {{- with $target.OutputFormats.Get "html" -}}
+
+              {{- $eligible = $eligible | append (dict
+                "id" $entry.id
+                "title" $entry.title
+                "description" $entry.description
+                "label" $config.label
+                "url" .RelPermalink
+                "absolute" .Permalink
+              ) -}}
+
+            {{- end -}}
+          {{- end -}}
+
+        {{- else -}}
+          {{- errorf "House advertisement %q: destination %q could not be resolved" $entry.id $entry.page -}}
+        {{- end -}}
+
+      {{- end -}}
+
+      {{- if gt (len $eligible) 0 -}}
+
+        {{- $offset := int ($config.rotation | default 0) -}}
+
+        {{- if $config.weekly_rotation -}}
+          {{- $clock := now -}}
+          {{- $offset = add $offset (div $clock.Unix 604800) -}}
+        {{- end -}}
+
+        {{- $robots := lower ($page.Params.robots | default "") -}}
+        {{- $syndicated := and
+          $page.Params.source_url
+          (not $page.Params.news_original)
+          (not ($page.Site.Params.news_index_syndicated | default false))
+        -}}
+        {{- $noindex := or
+          (in $robots "noindex")
+          (and (not $robots) $syndicated)
+        -}}
+
+        {{- $hash := hash.FNV32a $page.Path -}}
+
+        {{- if and $page.IsPage $noindex -}}
+          {{- $seed := partialCached "house-ads/build-seed.html" $page -}}
+          {{- $hash = hash.FNV32a (printf "%s:%s" $seed $page.Path) -}}
+        {{- end -}}
+        {{- $index := mod (add $hash $offset) (len $eligible) -}}
+
+        {{- if lt $index 0 -}}
+          {{- $index = add $index (len $eligible) -}}
+        {{- end -}}
+
+        {{- if $page.IsSection -}}
+          {{- $gateway := where $eligible "id" "the-record" -}}
+          {{- if eq (len $gateway) 1 -}}
+            {{- $selected = index $gateway 0 -}}
+          {{- else -}}
+            {{- errorf "House ads: missing the-record gateway campaign" -}}
+          {{- end -}}
+        {{- else -}}
+          {{- $selected = index $eligible $index -}}
+        {{- end -}}
+
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- return $selected -}}

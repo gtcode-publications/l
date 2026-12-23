@@ -1,0 +1,17 @@
+{{- with partial "house-ads/select.html" . }}
+<aside
+  class="gt-house-ad"
+  aria-label="Featured original investigation"
+  data-house-ad-id="{{ .id }}"
+>
+  <p class="gt-house-ad__label">{{ .label }}</p>
+
+  <a class="gt-house-ad__link" href="{{ .url }}">
+    <span class="gt-house-ad__headline">{{ .title }}</span>
+    <span class="gt-house-ad__description">{{ .description }}</span>
+    <span class="gt-house-ad__cta">
+      Read investigation <span aria-hidden="true">&rarr;</span>
+    </span>
+  </a>
+</aside>
+{{- end }}
