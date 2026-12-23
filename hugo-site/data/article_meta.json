@@ -4073,6 +4073,13 @@
     "agent_callout": "",
     "generated_at": "2026-09-27T18:36:40.663472+00:00"
   },
+  "news/ai-research/samuel-madden-named-head-of-the-department-of-electrical-engineering-and-computer-science": {
+    "slug": "news/ai-research/samuel-madden-named-head-of-the-department-of-electrical-engineering-and-computer-science",
+    "meta_description": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Samuel Madden named head of the Department of Electrical Engineering and Computer Science\",\n  \"description\": \"A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.\",\n  \"datePublished\": \"2026-12-23T18:05:33.607460+00:00\",\n  \"dateModified\": \"2026-12-23T18:05:33.607460+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223\"\n  },\n  \"url\": \"https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T18:06:10.305463+00:00"
+  },
   "news/ai-research/scaling-ai-in-science-and-education-a-google-deepmind": {
     "slug": "news/ai-research/scaling-ai-in-science-and-education-a-google-deepmind",
     "meta_description": "Introducing our National Partnerships for AI and collaboration in India We believe AI will be the most transformative technology in human history...",
@@ -14139,6 +14146,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-15T06:10:36.052822+00:00"
   },
+  "news/ai-security/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability": {
+    "slug": "news/ai-security/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability",
+    "meta_description": "Threat actors are exploiting IIS2Bleed, a vulnerability in HTTP.sys, the Windows kernel HTTP driver under Microsoft Internet Information Services...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability\",\n  \"description\": \"Threat actors are exploiting IIS2Bleed, a vulnerability in HTTP.sys, the Windows kernel HTTP driver under Microsoft Internet Information Services...\",\n  \"datePublished\": \"2026-12-23T18:05:16.721669+00:00\",\n  \"dateModified\": \"2026-12-23T18:05:16.721669+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability\"\n  },\n  \"url\": \"https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T18:06:09.858014+00:00"
+  },
   "news/ai-security/microsoft-flags-multi-stage-aitm-phishing-and-bec-attacks-targeting-energy-firms": {
     "slug": "news/ai-security/microsoft-flags-multi-stage-aitm-phishing-and-bec-attacks-targeting-energy-firms",
     "meta_description": "Microsoft has warned of a multi‑stage adversary‑in‑the‑middle ( AitM ) phishing and business email compromise (BEC) campaign targeting multiple...",
@@ -14957,6 +14971,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"New Chrome Zero-Day CVE-2026-5281 Under Active Exploitation — Patch Released\",\n  \"description\": \"Ravie Lakshmanan Apr 01, 2026 Vulnerability / Browser Security Google on Thursday released security updates for its Chrome web browser to address...\",\n  \"datePublished\": \"2026-04-02T06:15:16.145096+00:00\",\n  \"dateModified\": \"2026-04-02T06:15:16.145096+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/04/new-chrome-zero-day-cve-2026-5281-under.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/04/new-chrome-zero-day-cve-2026-5281-under.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-04-02T06:16:09.823075+00:00"
+  },
+  "news/ai-security/new-cryptanalytic-results-against-ecc": {
+    "slug": "news/ai-security/new-cryptanalytic-results-against-ecc",
+    "meta_description": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"New Cryptanalytic Results Against ECC\",\n  \"description\": \"Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published...\",\n  \"datePublished\": \"2026-12-23T18:05:15.182624+00:00\",\n  \"dateModified\": \"2026-12-23T18:05:15.182624+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T18:06:08.167215+00:00"
   },
   "news/ai-security/new-css-attacks-can-break-webmail-defenses-to-steal-passwords-and-tokens": {
     "slug": "news/ai-security/new-css-attacks-can-break-webmail-defenses-to-steal-passwords-and-tokens",
@@ -16141,6 +16162,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-23T01:53:33.703909+00:00"
   },
+  "news/ai-security/php-security-updates-resolve-critical-code-execution-vulnerabilities": {
+    "slug": "news/ai-security/php-security-updates-resolve-critical-code-execution-vulnerabilities",
+    "meta_description": "PHP on Thursday rolled out new security updates as part of its regular four-week release cycle, addressing 15 vulnerabilities, including five...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"PHP Security Updates Resolve Critical Code Execution Vulnerabilities\",\n  \"description\": \"PHP on Thursday rolled out new security updates as part of its regular four-week release cycle, addressing 15 vulnerabilities, including five...\",\n  \"datePublished\": \"2026-12-23T18:05:15.560064+00:00\",\n  \"dateModified\": \"2026-12-23T18:05:15.560064+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities\"\n  },\n  \"url\": \"https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T18:06:08.570544+00:00"
+  },
   "news/ai-security/php2shell-exploitation-started-days-before-patches": {
     "slug": "news/ai-security/php2shell-exploitation-started-days-before-patches",
     "meta_description": "Threat actors started probing for servers affected by two critical remote code execution (RCE) vulnerabilities in PHP four days before the fixes,...",
@@ -16644,6 +16672,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Reconstructing an Akira Ransomware Kill Chain from Perimeter and Endpoint Logs, (Wed, May 27th)\",\n  \"description\": \"Most Akira write-ups focus on the ransom note or the encryption routine. By the time those show up the interesting forensic work is over.\",\n  \"datePublished\": \"2026-06-04T05:11:45.472422+00:00\",\n  \"dateModified\": \"2026-06-04T05:11:45.472422+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33024\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33024\"\n}",
     "agent_callout": "",
     "generated_at": "2026-06-04T05:12:51.968219+00:00"
+  },
+  "news/ai-security/redis-development-systems-hacked-customer-data-exposed": {
+    "slug": "news/ai-security/redis-development-systems-hacked-customer-data-exposed",
+    "meta_description": "On Wednesday, Redis (Remote Dictionary Server), one of the most widely used databases, confirmed it has fallen victim to a cyberattack.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Redis Development Systems Hacked, Customer Data Exposed\",\n  \"description\": \"On Wednesday, Redis (Remote Dictionary Server), one of the most widely used databases, confirmed it has fallen victim to a cyberattack.\",\n  \"datePublished\": \"2026-12-23T18:05:16.046938+00:00\",\n  \"dateModified\": \"2026-12-23T18:05:16.046938+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed\"\n  },\n  \"url\": \"https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T18:06:09.006200+00:00"
   },
   "news/ai-security/research-on-models-engaging-in-genie-like-behavior": {
     "slug": "news/ai-security/research-on-models-engaging-in-genie-like-behavior",
@@ -19570,6 +19605,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks\",\n  \"description\": \"At least 80 US government servers have been hacked as the exploitation of the new Microsoft .NET Framework vulnerability dubbed NemesIIS is...\",\n  \"datePublished\": \"2026-12-18T01:00:17.930611+00:00\",\n  \"dateModified\": \"2026-12-18T01:00:17.930611+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks\"\n  },\n  \"url\": \"https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-18T01:01:03.368836+00:00"
+  },
+  "news/ai-security/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability": {
+    "slug": "news/ai-security/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability",
+    "meta_description": "The US Department of Justice (DOJ) on Wednesday confirmed it suffered a cyberattack. The incident reportedly involved exploitation of the recently...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"US Justice Department Reportedly Hacked via NemesIIS Vulnerability\",\n  \"description\": \"The US Department of Justice (DOJ) on Wednesday confirmed it suffered a cyberattack. The incident reportedly involved exploitation of the recently...\",\n  \"datePublished\": \"2026-12-23T18:05:16.408037+00:00\",\n  \"dateModified\": \"2026-12-23T18:05:16.408037+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability\"\n  },\n  \"url\": \"https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T18:06:09.499583+00:00"
   },
   "news/ai-security/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days": {
     "slug": "news/ai-security/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days",
@@ -24226,6 +24268,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-09T22:09:58.821017+00:00"
   },
+  "news/comp-journalism/michael-finley-leaves-regional-press-legacy-after-death-aged-94": {
+    "slug": "news/comp-journalism/michael-finley-leaves-regional-press-legacy-after-death-aged-94",
+    "meta_description": "Michael Finley. Picture: Submitted Michael John Finley, distinguished journalist, newspaper editor and publishing executive, has died peacefully...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Michael Finley leaves regional press legacy after death aged 94\",\n  \"description\": \"Michael Finley. Picture: Submitted Michael John Finley, distinguished journalist, newspaper editor and publishing executive, has died peacefully...\",\n  \"datePublished\": \"2026-12-23T18:06:00.430987+00:00\",\n  \"dateModified\": \"2026-12-23T18:06:00.430987+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/the-wire/obituaries/michael-finley-leaves-regional-press-legacy-after-death-aged-94\"\n  },\n  \"url\": \"https://pressgazette.co.uk/the-wire/obituaries/michael-finley-leaves-regional-press-legacy-after-death-aged-94\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T18:06:11.103935+00:00"
+  },
   "news/comp-journalism/micropayments-for-news-have-failed-everywhere-can-they-succeed-in-kenya": {
     "slug": "news/comp-journalism/micropayments-for-news-have-failed-everywhere-can-they-succeed-in-kenya",
     "meta_description": "Reader revenue models are under strain worldwide. Audiences are overwhelmed by paywalls, trust in news is shrinking, and publishers are searching...",
@@ -27172,6 +27221,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Who What Wear on how publishers can think like retailers\",\n  \"description\": \"Who What Wear The UK-based managing editor of fashion website Who What Wear has shared her insights into how publishers can mimic the success of...\",\n  \"datePublished\": \"2026-05-14T21:17:34.507589+00:00\",\n  \"dateModified\": \"2026-05-14T21:17:34.507589+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/marketing/who-what-wear-on-how-publishers-can-think-like-retailers\"\n  },\n  \"url\": \"https://pressgazette.co.uk/marketing/who-what-wear-on-how-publishers-can-think-like-retailers\"\n}",
     "agent_callout": "",
     "generated_at": "2026-05-14T21:17:50.589473+00:00"
+  },
+  "news/comp-journalism/why-ad-agency-stagwell-is-becoming-a-publisher": {
+    "slug": "news/comp-journalism/why-ad-agency-stagwell-is-becoming-a-publisher",
+    "meta_description": "Advertising agency owner Stagwell has explained more of the rationale behind its move into publishing with the acquisition of Future’s B2B titles.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Why ad agency Stagwell is becoming a publisher\",\n  \"description\": \"Advertising agency owner Stagwell has explained more of the rationale behind its move into publishing with the acquisition of Future’s B2B titles.\",\n  \"datePublished\": \"2026-12-23T18:06:01.537983+00:00\",\n  \"dateModified\": \"2026-12-23T18:06:01.537983+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://pressgazette.co.uk/publishers/b2b/why-ad-agency-stagwell-is-becoming-a-publisher\"\n  },\n  \"url\": \"https://pressgazette.co.uk/publishers/b2b/why-ad-agency-stagwell-is-becoming-a-publisher\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T18:06:10.667889+00:00"
   },
   "news/comp-journalism/why-adweeks-tech-team-was-happy-to-be-bored-during-the-super-bowl": {
     "slug": "news/comp-journalism/why-adweeks-tech-team-was-happy-to-be-bored-during-the-super-bowl",
