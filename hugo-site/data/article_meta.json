@@ -7790,6 +7790,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:31.922355+00:00"
   },
+  "news/ai-security/cisco-discloses-actively-exploited-cvss-10-0-vpn-rce-flaw-in-asa-and-ftd-firewalls": {
+    "slug": "news/ai-security/cisco-discloses-actively-exploited-cvss-10-0-vpn-rce-flaw-in-asa-and-ftd-firewalls",
+    "meta_description": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls\",\n  \"description\": \"A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524...\",\n  \"datePublished\": \"2026-12-23T01:52:44.161377+00:00\",\n  \"dateModified\": \"2026-12-23T01:52:44.161377+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T01:53:33.289727+00:00"
+  },
   "news/ai-security/cisco-fixes-actively-exploited-zero-day-cve-2026-20045-in-unified-cm-and-webex": {
     "slug": "news/ai-security/cisco-fixes-actively-exploited-zero-day-cve-2026-20045-in-unified-cm-and-webex",
     "meta_description": "Ravie Lakshmanan Jan 22, 2026 Vulnerability / Zero-Day Cisco has released fresh patches to address what it described as a \"critical\" security...",
@@ -8342,6 +8349,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Critical n8n Flaws Allow Remote Code Execution and Exposure of Stored Credentials\",\n  \"description\": \"Ravie Lakshmanan Mar 11, 2026 Vulnerability / Application Security Cybersecurity researchers have disclosed details of two now-patched security...\",\n  \"datePublished\": \"2026-03-11T16:15:14.015636+00:00\",\n  \"dateModified\": \"2026-03-11T16:15:14.015636+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/03/critical-n8n-flaws-allow-remote-code.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/03/critical-n8n-flaws-allow-remote-code.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-11T16:16:03.708534+00:00"
+  },
+  "news/ai-security/critical-node-js-26-json-parse-flaw-could-allow-unauthenticated-remote-code-execution": {
+    "slug": "news/ai-security/critical-node-js-26-json-parse-flaw-could-allow-unauthenticated-remote-code-execution",
+    "meta_description": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution\",\n  \"description\": \"A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login...\",\n  \"datePublished\": \"2026-12-23T01:52:44.596966+00:00\",\n  \"dateModified\": \"2026-12-23T01:52:44.596966+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T01:53:32.917159+00:00"
   },
   "news/ai-security/critical-node-js-vulnerability-can-cause-server-crashes-via-async-hooks-stack-overflow": {
     "slug": "news/ai-security/critical-node-js-vulnerability-can-cause-server-crashes-via-async-hooks-stack-overflow",
@@ -15014,6 +15028,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-30T10:16:07.615439+00:00"
   },
+  "news/ai-security/new-linux-dirty-wrap-exploit-lets-unprivileged-users-gain-root-across-major-distributions": {
+    "slug": "news/ai-security/new-linux-dirty-wrap-exploit-lets-unprivileged-users-gain-root-across-major-distributions",
+    "meta_description": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap , lets an unprivileged local user gain root on affected systems.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions\",\n  \"description\": \"A newly disclosed flaw in the Linux kernel, called Dirty Wrap , lets an unprivileged local user gain root on affected systems.\",\n  \"datePublished\": \"2026-12-23T01:52:43.761221+00:00\",\n  \"dateModified\": \"2026-12-23T01:52:43.761221+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T01:53:34.069860+00:00"
+  },
   "news/ai-security/new-linux-pamdoora-backdoor-uses-pam-modules-to-steal-ssh-credentials": {
     "slug": "news/ai-security/new-linux-pamdoora-backdoor-uses-pam-modules-to-steal-ssh-credentials",
     "meta_description": "Ravie Lakshmanan May 08, 2026 Malware / Threat Intelligence Cybersecurity researchers have disclosed details of a new Linux backdoor named...",
@@ -16084,6 +16105,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Phishing Campaign Hits 80+ Orgs Using SimpleHelp and ScreenConnect RMM Tools\",\n  \"description\": \"Ravie Lakshmanan May 04, 2026 Network Security / Endpoint Security An active phishing campaign has been observed targeting multiple vectors since...\",\n  \"datePublished\": \"2026-05-04T18:15:13.733586+00:00\",\n  \"dateModified\": \"2026-05-04T18:15:13.733586+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/05/phishing-campaign-hits-80-orgs-using.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/05/phishing-campaign-hits-80-orgs-using.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-05-04T18:16:20.304742+00:00"
+  },
+  "news/ai-security/php-patches-5-critical-flaws-including-decades-old-command-execution-bugs-in-its-apache-module": {
+    "slug": "news/ai-security/php-patches-5-critical-flaws-including-decades-old-command-execution-bugs-in-its-apache-module",
+    "meta_description": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module\",\n  \"description\": \"The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical.\",\n  \"datePublished\": \"2026-12-23T01:52:45.372372+00:00\",\n  \"dateModified\": \"2026-12-23T01:52:45.372372+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T01:53:33.703909+00:00"
   },
   "news/ai-security/php2shell-exploitation-started-days-before-patches": {
     "slug": "news/ai-security/php2shell-exploitation-started-days-before-patches",
@@ -18499,6 +18527,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories\",\n  \"description\": \"Ravie Lakshmanan Nov 26, 2026 Hacking News / Cybersecurity News A website can look perfectly fine to the person running it.\",\n  \"datePublished\": \"2026-12-11T05:13:22.520389+00:00\",\n  \"dateModified\": \"2026-12-11T05:13:22.520389+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-11T05:14:11.254396+00:00"
+  },
+  "news/ai-security/threatsday-18-second-account-hijack-ai-powered-bank-hacks-100-critical-flaws-and-17-more-stories": {
+    "slug": "news/ai-security/threatsday-18-second-account-hijack-ai-powered-bank-hacks-100-critical-flaws-and-17-more-stories",
+    "meta_description": "Ravie Lakshmanan Dec 17, 2026 Hacking News / Cybersecurity How much work does a hacker actually have to do these days? Less than you might think.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories\",\n  \"description\": \"Ravie Lakshmanan Dec 17, 2026 Hacking News / Cybersecurity How much work does a hacker actually have to do these days? Less than you might think.\",\n  \"datePublished\": \"2026-12-23T01:52:44.986783+00:00\",\n  \"dateModified\": \"2026-12-23T01:52:44.986783+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-23T01:53:32.466563+00:00"
   },
   "news/ai-security/threatsday-59-linux-kernel-bugs-falcon-spyware-gsocket-backdoors-17-more-stories": {
     "slug": "news/ai-security/threatsday-59-linux-kernel-bugs-falcon-spyware-gsocket-backdoors-17-more-stories",
