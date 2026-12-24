@@ -3086,6 +3086,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-08T07:02:50.605615+00:00"
   },
+  "news/ai-research/mit-at-cop31-progress-beyond-the-negotiating-table": {
+    "slug": "news/ai-research/mit-at-cop31-progress-beyond-the-negotiating-table",
+    "meta_description": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"MIT at COP31: Progress beyond the negotiating table\",\n  \"description\": \"From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led...\",\n  \"datePublished\": \"2026-12-24T17:39:32.509960+00:00\",\n  \"dateModified\": \"2026-12-24T17:39:32.509960+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224\"\n  },\n  \"url\": \"https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-24T17:39:51.973625+00:00"
+  },
   "news/ai-research/mit-community-members-elected-to-the-national-academy-of-inventors-for-2026": {
     "slug": "news/ai-research/mit-community-members-elected-to-the-national-academy-of-inventors-for-2026",
     "meta_description": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions. The National Academy of...",
@@ -5144,6 +5151,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:14.282756+00:00"
   },
+  "news/ai-security/1password-hack-began-with-a-fake-job-interview-and-led-to-customer-account-data-theft": {
+    "slug": "news/ai-security/1password-hack-began-with-a-fake-job-interview-and-led-to-customer-account-data-theft",
+    "meta_description": "An attacker used a stolen developer token to push unreviewed code to one of 1Password 's production services and download customer account records...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft\",\n  \"description\": \"An attacker used a stolen developer token to push unreviewed code to one of 1Password 's production services and download customer account records...\",\n  \"datePublished\": \"2026-12-24T17:39:17.488238+00:00\",\n  \"dateModified\": \"2026-12-24T17:39:17.488238+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-24T17:39:50.514918+00:00"
+  },
   "news/ai-security/1password-s-ai-patching-benchmark-is-misleading": {
     "slug": "news/ai-security/1password-s-ai-patching-benchmark-is-misleading",
     "meta_description": "1Password’s FLAWED report , published on August 6, 2026, gives defenders a misleading picture of AI patching. Its headline says models produced...",
@@ -6228,6 +6242,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Apache Patches Critical HTTP Server RCE Found by Anthropic, Google\",\n  \"description\": \"Apache has patched a critical HTTP Server vulnerability that could allow unauthenticated remote code execution (RCE), following independent...\",\n  \"datePublished\": \"2026-11-15T06:10:06.691295+00:00\",\n  \"dateModified\": \"2026-11-15T06:10:06.691295+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/apache-patches-critical-http-server-rce-found-by-anthropic-google\"\n  },\n  \"url\": \"https://www.securityweek.com/apache-patches-critical-http-server-rce-found-by-anthropic-google\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-15T06:10:37.523367+00:00"
+  },
+  "news/ai-security/apache-traffic-server-patches-39-vulnerabilities-including-two-cvss-3-1-flaws-scoring-10-0": {
+    "slug": "news/ai-security/apache-traffic-server-patches-39-vulnerabilities-including-two-cvss-3-1-flaws-scoring-10-0",
+    "meta_description": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server , an open-source caching proxy that sits in front of websites...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0\",\n  \"description\": \"The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server , an open-source caching proxy that sits in front of websites...\",\n  \"datePublished\": \"2026-12-24T17:39:16.761780+00:00\",\n  \"dateModified\": \"2026-12-24T17:39:16.761780+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-24T17:39:51.021339+00:00"
   },
   "news/ai-security/apify-confirms-customer-data-accessed-in-cyberattack": {
     "slug": "news/ai-security/apify-confirms-customer-data-accessed-in-cyberattack",
@@ -7684,6 +7705,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"CISA Confirms Active Exploitation of FileZen CVE-2026-25108 Vulnerability\",\n  \"description\": \"Ravie Lakshmanan Feb 25, 2026 Vulnerability / Software Security The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added...\",\n  \"datePublished\": \"2026-02-25T06:57:46.986171+00:00\",\n  \"dateModified\": \"2026-02-25T06:57:46.986171+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/02/cisa-confirms-active-exploitation-of.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/02/cisa-confirms-active-exploitation-of.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:18:02.826973+00:00"
+  },
+  "news/ai-security/cisa-flags-21-flaws-under-active-attack-including-pingam-barracuda-esg-and-drupal": {
+    "slug": "news/ai-security/cisa-flags-21-flaws-under-active-attack-including-pingam-barracuda-esg-and-drupal",
+    "meta_description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal\",\n  \"description\": \"The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email...\",\n  \"datePublished\": \"2026-12-24T17:39:17.153857+00:00\",\n  \"dateModified\": \"2026-12-24T17:39:17.153857+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-24T17:39:50.140419+00:00"
   },
   "news/ai-security/cisa-flags-actively-exploited-digiever-nvr-vulnerability-allowing-remote-code-execution": {
     "slug": "news/ai-security/cisa-flags-actively-exploited-digiever-nvr-vulnerability-allowing-remote-code-execution",
@@ -10121,6 +10149,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-21T22:37:46.039620+00:00"
   },
+  "news/ai-security/friday-squid-blogging-two-hours-of-squid": {
+    "slug": "news/ai-security/friday-squid-blogging-two-hours-of-squid",
+    "meta_description": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Friday Squid Blogging: Two Hours of Squid\",\n  \"description\": \"The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing.\",\n  \"datePublished\": \"2026-12-24T17:39:18.003163+00:00\",\n  \"dateModified\": \"2026-12-24T17:39:18.003163+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-24T17:39:49.707344+00:00"
+  },
   "news/ai-security/from-chrome-renderer-code-exec-to-kernel-with-msg-oob": {
     "slug": "news/ai-security/from-chrome-renderer-code-exec-to-kernel-with-msg-oob",
     "meta_description": "Posted by Jann Horn, Google Project Zero In early June, I was reviewing a new Linux kernel feature when I learned about the MSG\\OOB feature...",
@@ -11226,6 +11261,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"How to Protect Your SaaS from Bot Attacks with SafeLine WAF\",\n  \"description\": \"Most SaaS teams remember the day their user traffic started growing fast. Few notice the day bots started targeting them.\",\n  \"datePublished\": \"2026-03-09T04:45:09.551679+00:00\",\n  \"dateModified\": \"2026-03-09T04:45:09.551679+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/03/how-to-protect-your-saas-from-bot.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/03/how-to-protect-your-saas-from-bot.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-09T04:46:12.120522+00:00"
+  },
+  "news/ai-security/how-to-prove-your-ai-guardrails-stop-real-attacks": {
+    "slug": "news/ai-security/how-to-prove-your-ai-guardrails-stop-real-attacks",
+    "meta_description": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"How to Prove Your AI Guardrails Stop Real Attacks\",\n  \"description\": \"Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control...\",\n  \"datePublished\": \"2026-12-24T17:39:16.353962+00:00\",\n  \"dateModified\": \"2026-12-24T17:39:16.353962+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-24T17:39:51.499807+00:00"
   },
   "news/ai-security/how-to-scale-phishing-detection-in-your-soc-3-steps-for-cisos": {
     "slug": "news/ai-security/how-to-scale-phishing-detection-in-your-soc-3-steps-for-cisos",
