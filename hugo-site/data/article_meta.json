@@ -5865,6 +5865,13 @@
     "agent_callout": "",
     "generated_at": "2026-06-09T03:16:23.259896+00:00"
   },
+  "news/ai-security/ai-used-to-recover-shredded-documents": {
+    "slug": "news/ai-security/ai-used-to-recover-shredded-documents",
+    "meta_description": "This technology isn’t new, but now it’s commonly available : &gt; 6.3 astra can reconstruct shredded documents given just an overhead scan of the...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI Used to Recover Shredded Documents\",\n  \"description\": \"This technology isn’t new, but now it’s commonly available : &gt; 6.3 astra can reconstruct shredded documents given just an overhead scan of the...\",\n  \"datePublished\": \"2026-12-24T21:55:05.857197+00:00\",\n  \"dateModified\": \"2026-12-24T21:55:05.857197+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-24T21:55:41.443015+00:00"
+  },
   "news/ai-security/ai-vs-human-drivers": {
     "slug": "news/ai-security/ai-vs-human-drivers",
     "meta_description": "Two competing arguments are making the rounds. The first is by a neurosurgeon in the New York Times . In an op-ed that honestly sounds like it was...",
@@ -9365,6 +9372,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:18:03.032247+00:00"
   },
+  "news/ai-security/fake-job-interview-led-to-1password-data-breach": {
+    "slug": "news/ai-security/fake-job-interview-led-to-1password-data-breach",
+    "meta_description": "A fake job interview led to the compromise of customer data in November, the password management and identity protection company 1Password has...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Fake Job Interview Led to 1Password Data Breach\",\n  \"description\": \"A fake job interview led to the compromise of customer data in November, the password management and identity protection company 1Password has...\",\n  \"datePublished\": \"2026-12-24T21:55:06.479371+00:00\",\n  \"dateModified\": \"2026-12-24T21:55:06.479371+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach\"\n  },\n  \"url\": \"https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-24T21:55:39.694351+00:00"
+  },
   "news/ai-security/fake-laravel-packages-on-packagist-deploy-rat-on-windows-macos-and-linux": {
     "slug": "news/ai-security/fake-laravel-packages-on-packagist-deploy-rat-on-windows-macos-and-linux",
     "meta_description": "Ravie Lakshmanan Mar 04, 2026 Threat Intelligence / Application Security Cybersecurity researchers have flagged malicious Packagist PHP packages...",
@@ -11464,6 +11478,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban\",\n  \"description\": \"Not every important security story gets its own article. SecurityWeek’s weekly cybersecurity news roundup fills that gap with brief summaries of...\",\n  \"datePublished\": \"2026-12-16T19:34:57.997452+00:00\",\n  \"dateModified\": \"2026-12-16T19:34:57.997452+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban\"\n  },\n  \"url\": \"https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-16T19:35:41.987396+00:00"
+  },
+  "news/ai-security/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft": {
+    "slug": "news/ai-security/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft",
+    "meta_description": "Not every important security story gets its own article. SecurityWeek’s weekly cybersecurity news roundup fills that gap with brief summaries of...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft\",\n  \"description\": \"Not every important security story gets its own article. SecurityWeek’s weekly cybersecurity news roundup fills that gap with brief summaries of...\",\n  \"datePublished\": \"2026-12-24T21:55:06.240714+00:00\",\n  \"dateModified\": \"2026-12-24T21:55:06.240714+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft\"\n  },\n  \"url\": \"https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-24T21:55:41.001597+00:00"
   },
   "news/ai-security/in-other-news-new-cisa-director-nominee-connected-car-hacking-baker-tilly-data-breach": {
     "slug": "news/ai-security/in-other-news-new-cisa-director-nominee-connected-car-hacking-baker-tilly-data-breach",
@@ -14489,6 +14510,13 @@
     "agent_callout": "",
     "generated_at": "2026-05-14T21:17:46.318856+00:00"
   },
+  "news/ai-security/microsoft-security-scan-triggered-major-azure-outage": {
+    "slug": "news/ai-security/microsoft-security-scan-triggered-major-azure-outage",
+    "meta_description": "The major outage that hit Azure on December 13-14 was triggered by an internal security scan, Microsoft revealed on Wednesday.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Microsoft Security Scan Triggered Major Azure Outage\",\n  \"description\": \"The major outage that hit Azure on December 13-14 was triggered by an internal security scan, Microsoft revealed on Wednesday.\",\n  \"datePublished\": \"2026-12-24T21:55:06.804668+00:00\",\n  \"dateModified\": \"2026-12-24T21:55:06.804668+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage\"\n  },\n  \"url\": \"https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-24T21:55:40.521295+00:00"
+  },
   "news/ai-security/microsoft-silently-patches-windows-lnk-flaw-after-years-of-active-exploitation": {
     "slug": "news/ai-security/microsoft-silently-patches-windows-lnk-flaw-after-years-of-active-exploitation",
     "meta_description": "Dec 03, 2025 Ravie Lakshmanan Vulnerability / Endpoint Security Microsoft has silently plugged a security flaw that has been exploited by several...",
@@ -16105,6 +16133,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Palo Alto Fixes GlobalProtect DoS Flaw That Can Crash Firewalls Without Login\",\n  \"description\": \"Jan 15, 2026 Ravie Lakshmanan Network Security / Vulnerability Palo Alto Networks has released security updates for a high-severity security flaw...\",\n  \"datePublished\": \"2026-01-15T10:15:12.877229+00:00\",\n  \"dateModified\": \"2026-01-15T10:15:12.877229+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/01/palo-alto-fixes-globalprotect-dos-flaw.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/01/palo-alto-fixes-globalprotect-dos-flaw.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:16.560398+00:00"
+  },
+  "news/ai-security/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks": {
+    "slug": "news/ai-security/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks",
+    "meta_description": "Palo Alto Networks on Thursday announced plans to acquire Clutch Security, an Israeli startup that helps enterprises find AI agents and secure...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks\",\n  \"description\": \"Palo Alto Networks on Thursday announced plans to acquire Clutch Security, an Israeli startup that helps enterprises find AI agents and secure...\",\n  \"datePublished\": \"2026-12-24T21:55:07.152184+00:00\",\n  \"dateModified\": \"2026-12-24T21:55:07.152184+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks\"\n  },\n  \"url\": \"https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-24T21:55:40.149725+00:00"
   },
   "news/ai-security/palo-alto-networks-warns-of-exploited-pan-os-saml-flaw-that-can-disrupt-firewalls": {
     "slug": "news/ai-security/palo-alto-networks-warns-of-exploited-pan-os-saml-flaw-that-can-disrupt-firewalls",
