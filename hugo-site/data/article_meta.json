@@ -6845,6 +6845,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-16T18:54:17.267818+00:00"
   },
+  "news/ai-security/barracuda-warns-of-third-exploited-esg-vulnerability-since-november": {
+    "slug": "news/ai-security/barracuda-warns-of-third-exploited-esg-vulnerability-since-november",
+    "meta_description": "Barracuda on Wednesday disclosed a critical vulnerability that threat actors have exploited to compromise its Email Security Gateway (ESG)...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Barracuda Warns of Third Exploited ESG Vulnerability Since November\",\n  \"description\": \"Barracuda on Wednesday disclosed a critical vulnerability that threat actors have exploited to compromise its Email Security Gateway (ESG)...\",\n  \"datePublished\": \"2026-12-25T18:24:27.694457+00:00\",\n  \"dateModified\": \"2026-12-25T18:24:27.694457+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november\"\n  },\n  \"url\": \"https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-25T18:25:00.461535+00:00"
+  },
   "news/ai-security/battling-cryptojacking-botnets-and-iabs-guest-diary": {
     "slug": "news/ai-security/battling-cryptojacking-botnets-and-iabs-guest-diary",
     "meta_description": "This is a Guest Diary by Matthew Presnal, an ISC intern as part of the SANS.edu [BACS program] Cryptojacking and botnets can pose a greater threat...",
@@ -8175,6 +8182,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:35.857255+00:00"
   },
+  "news/ai-security/concurrency-in-the-linux-ip-stack-using-rss-and-ip-fragmentation": {
+    "slug": "news/ai-security/concurrency-in-the-linux-ip-stack-using-rss-and-ip-fragmentation",
+    "meta_description": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Concurrency in the Linux IP stack using RSS and IP fragmentation\",\n  \"description\": \"The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a...\",\n  \"datePublished\": \"2026-12-25T18:24:28.477666+00:00\",\n  \"dateModified\": \"2026-12-25T18:24:28.477666+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://projectzero.google/2026/12/linux-ip-concurrency.html\"\n  },\n  \"url\": \"https://projectzero.google/2026/12/linux-ip-concurrency.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-25T18:25:01.644667+00:00"
+  },
   "news/ai-security/connected-cars-are-a-surveillance-platform": {
     "slug": "news/ai-security/connected-cars-are-a-surveillance-platform",
     "meta_description": "Researchers at Northeastern University, in collaboration with Consumer Reports , evaluated how much modern cars spy in their drivers: &gt; The new...",
@@ -8461,6 +8475,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Critical PHP Vulnerability (CVE-2026-109618, CVE-2026-109619) &#x5b;infocon yellow&#x5d;, (Wed, Oct 21st)\",\n  \"description\": \"PHP.net announced that it will release a critical update today. We decided to change the infoCon to YELLOW due to the widespread use of PHP, the...\",\n  \"datePublished\": \"2026-11-12T21:37:49.543748+00:00\",\n  \"dateModified\": \"2026-11-12T21:37:49.543748+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33440\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33440\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-12T21:38:30.264786+00:00"
+  },
+  "news/ai-security/critical-ping-identity-vulnerability-exploited-in-attacks": {
+    "slug": "news/ai-security/critical-ping-identity-vulnerability-exploited-in-attacks",
+    "meta_description": "The US cybersecurity agency CISA on Thursday warned that a critical-severity vulnerability in Ping Identity PingAM servers has been exploited in...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Critical Ping Identity Vulnerability Exploited in Attacks\",\n  \"description\": \"The US cybersecurity agency CISA on Thursday warned that a critical-severity vulnerability in Ping Identity PingAM servers has been exploited in...\",\n  \"datePublished\": \"2026-12-25T18:24:27.101374+00:00\",\n  \"dateModified\": \"2026-12-25T18:24:27.101374+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks\"\n  },\n  \"url\": \"https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-25T18:25:02.068622+00:00"
   },
   "news/ai-security/critical-react2shell-flaw-added-to-cisa-kev-after-confirmed-active-exploitation": {
     "slug": "news/ai-security/critical-react2shell-flaw-added-to-cisa-kev-after-confirmed-active-exploitation",
@@ -17520,6 +17541,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:56.774946+00:00"
   },
+  "news/ai-security/second-anthropic-found-drupal-flaw-comes-under-attack": {
+    "slug": "news/ai-security/second-anthropic-found-drupal-flaw-comes-under-attack",
+    "meta_description": "Drupal is warning users that another vulnerability discovered by Anthropic’s OSS Scanner is being exploited in the wild. The vulnerability,...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Second Anthropic-Found Drupal Flaw Comes Under Attack\",\n  \"description\": \"Drupal is warning users that another vulnerability discovered by Anthropic’s OSS Scanner is being exploited in the wild. The vulnerability,...\",\n  \"datePublished\": \"2026-12-25T18:24:27.379088+00:00\",\n  \"dateModified\": \"2026-12-25T18:24:27.379088+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack\"\n  },\n  \"url\": \"https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-25T18:25:00.904700+00:00"
+  },
   "news/ai-security/second-sha1-hulud-wave-affects-25000-repositories-via-npm-preinstall-credential-theft": {
     "slug": "news/ai-security/second-sha1-hulud-wave-affects-25000-repositories-via-npm-preinstall-credential-theft",
     "meta_description": "Nov 24, 2025 Ravie Lakshmanan Cloud Security / Vulnerability Multiple security vendors are sounding the alarm about a second wave of attacks...",
@@ -17946,6 +17974,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"SonicWall Fixes Actively Exploited CVE-2025-40602 in SMA 100 Appliances\",\n  \"description\": \"Dec 17, 2025 Ravie Lakshmanan Vulnerability / Network Security SonicWall has rolled out fixes to address a security flaw in Secure Mobile Access...\",\n  \"datePublished\": \"2025-12-19T04:44:03.844236+00:00\",\n  \"dateModified\": \"2025-12-19T04:44:03.844236+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2025/12/sonicwall-fixes-actively-exploited-cve.html\"\n  },\n  \"url\": \"https://thehackernews.com/2025/12/sonicwall-fixes-actively-exploited-cve.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:18:05.308255+00:00"
+  },
+  "news/ai-security/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks": {
+    "slug": "news/ai-security/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks",
+    "meta_description": "SonicWall on Thursday released emergency fixes for a critical vulnerability in SMA 1000 series appliances that may have been exploited in the wild.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"SonicWall Fixes SMA 1000 Flaw After Suspected Attacks\",\n  \"description\": \"SonicWall on Thursday released emergency fixes for a critical vulnerability in SMA 1000 series appliances that may have been exploited in the wild.\",\n  \"datePublished\": \"2026-12-25T18:24:27.982052+00:00\",\n  \"dateModified\": \"2026-12-25T18:24:27.982052+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks\"\n  },\n  \"url\": \"https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-25T18:25:01.254683+00:00"
   },
   "news/ai-security/sonicwall-patches-cvss-10-0-pre-authentication-ssrf-flaw-in-sma1000-appliances": {
     "slug": "news/ai-security/sonicwall-patches-cvss-10-0-pre-authentication-ssrf-flaw-in-sma1000-appliances",
