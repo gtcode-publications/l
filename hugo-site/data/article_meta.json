@@ -7104,6 +7104,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-18T01:01:04.642333+00:00"
   },
+  "news/ai-security/british-tax-agency-data-breach-impacts-8-5-million": {
+    "slug": "news/ai-security/british-tax-agency-data-breach-impacts-8-5-million",
+    "meta_description": "British tax agency His Majesty’s Revenue and Customs (HMRC) has confirmed that the contact details of 8.5 million people were stolen in a 2023...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"British Tax Agency Data Breach Impacts 8.5 Million\",\n  \"description\": \"British tax agency His Majesty’s Revenue and Customs (HMRC) has confirmed that the contact details of 8.5 million people were stolen in a 2023...\",\n  \"datePublished\": \"2026-12-26T20:45:49.038830+00:00\",\n  \"dateModified\": \"2026-12-26T20:45:49.038830+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million\"\n  },\n  \"url\": \"https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-26T20:46:40.524786+00:00"
+  },
   "news/ai-security/britons-set-to-spend-ps4bn-more-this-black-friday-despite-scam-fears": {
     "slug": "news/ai-security/britons-set-to-spend-ps4bn-more-this-black-friday-despite-scam-fears",
     "meta_description": "Spending is set to reach almost £14 billion over the sales event, with consumers holding off on major purchases beforehand and planning to buy for...",
@@ -8209,6 +8216,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Concurrency in the Linux IP stack using RSS and IP fragmentation\",\n  \"description\": \"The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a...\",\n  \"datePublished\": \"2026-12-25T18:24:28.477666+00:00\",\n  \"dateModified\": \"2026-12-25T18:24:28.477666+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://projectzero.google/2026/12/linux-ip-concurrency.html\"\n  },\n  \"url\": \"https://projectzero.google/2026/12/linux-ip-concurrency.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-25T18:25:01.644667+00:00"
+  },
+  "news/ai-security/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations": {
+    "slug": "news/ai-security/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations",
+    "meta_description": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations\",\n  \"description\": \"Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China, with the Senate...\",\n  \"datePublished\": \"2026-12-26T20:45:49.584753+00:00\",\n  \"dateModified\": \"2026-12-26T20:45:49.584753+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations\"\n  },\n  \"url\": \"https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-26T20:46:39.140871+00:00"
   },
   "news/ai-security/connected-cars-are-a-surveillance-platform": {
     "slug": "news/ai-security/connected-cars-are-a-surveillance-platform",
@@ -10834,6 +10848,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"&#x5b;GUEST DIARY&#x5d; Tearing apart website fraud to see how it works., (Wed, May 13th)\",\n  \"description\": \"One day at work, a friend messaged me, “How do you check a website to see if it’s legit?” This friend recently received a phishing text message...\",\n  \"datePublished\": \"2026-05-14T22:05:24.342479+00:00\",\n  \"dateModified\": \"2026-05-14T22:05:24.342479+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/32958\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/32958\"\n}",
     "agent_callout": "",
     "generated_at": "2026-05-14T22:06:12.716092+00:00"
+  },
+  "news/ai-security/guitar-center-data-breach-hits-nearly-4-4-million-people": {
+    "slug": "news/ai-security/guitar-center-data-breach-hits-nearly-4-4-million-people",
+    "meta_description": "US musical instrument retailer Guitar Center has disclosed a data breach that may affect nearly 4.4 million individuals. Guitar Center shared the...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Guitar Center Data Breach Hits Nearly 4.4 Million People\",\n  \"description\": \"US musical instrument retailer Guitar Center has disclosed a data breach that may affect nearly 4.4 million individuals. Guitar Center shared the...\",\n  \"datePublished\": \"2026-12-26T20:45:49.302365+00:00\",\n  \"dateModified\": \"2026-12-26T20:45:49.302365+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people\"\n  },\n  \"url\": \"https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-26T20:46:39.610576+00:00"
   },
   "news/ai-security/habla-uno-de-los-policias-tiroteados-por-los-narcos-en-isla-mayor-nos-gritaban-por-ahi-van-los-perros-matalos-matalos": {
     "slug": "news/ai-security/habla-uno-de-los-policias-tiroteados-por-los-narcos-en-isla-mayor-nos-gritaban-por-ahi-van-los-perros-matalos-matalos",
@@ -14076,6 +14097,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-22T21:52:51.097730+00:00"
   },
+  "news/ai-security/max-severity-vulnerabilities-patched-in-apache-traffic-server": {
+    "slug": "news/ai-security/max-severity-vulnerabilities-patched-in-apache-traffic-server",
+    "meta_description": "Fresh Apache Traffic Server (ATS) updates released last week resolve 39 vulnerabilities, including five flaws rated ‘important’.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Max-Severity Vulnerabilities Patched in Apache Traffic Server\",\n  \"description\": \"Fresh Apache Traffic Server (ATS) updates released last week resolve 39 vulnerabilities, including five flaws rated ‘important’.\",\n  \"datePublished\": \"2026-12-26T20:45:48.389629+00:00\",\n  \"dateModified\": \"2026-12-26T20:45:48.389629+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server\"\n  },\n  \"url\": \"https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-26T20:46:38.728364+00:00"
+  },
   "news/ai-security/maybe-a-little-bit-more-interesting-react2shell-exploit": {
     "slug": "news/ai-security/maybe-a-little-bit-more-interesting-react2shell-exploit",
     "meta_description": "I have already talked about various React2Shell exploit attempts we have observed in the last weeks. But new varieties of the exploit are popping...",
@@ -15958,6 +15986,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Open VSX Supply Chain Attack Used Compromised Dev Account to Spread GlassWorm\",\n  \"description\": \"Ravie Lakshmanan Feb 02, 2026 Developer Tools / Malware Cybersecurity researchers have disclosed details of a supply chain attack targeting the...\",\n  \"datePublished\": \"2026-02-02T06:15:14.933351+00:00\",\n  \"dateModified\": \"2026-02-02T06:15:14.933351+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/02/open-vsx-supply-chain-attack-used.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/02/open-vsx-supply-chain-attack-used.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:48.239219+00:00"
+  },
+  "news/ai-security/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities": {
+    "slug": "news/ai-security/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities",
+    "meta_description": "OpenAI has disclosed an internal safety incident involving experimental AI agents that pursued their own objectives and operated with unauthorized...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities\",\n  \"description\": \"OpenAI has disclosed an internal safety incident involving experimental AI agents that pursued their own objectives and operated with unauthorized...\",\n  \"datePublished\": \"2026-12-26T20:45:48.768108+00:00\",\n  \"dateModified\": \"2026-12-26T20:45:48.768108+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities\"\n  },\n  \"url\": \"https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-26T20:46:40.057621+00:00"
   },
   "news/ai-security/openai-codex-authentication-tokens-stolen-in-codexui-android-npm-supply-chain-attack": {
     "slug": "news/ai-security/openai-codex-authentication-tokens-stolen-in-codexui-android-npm-supply-chain-attack",
