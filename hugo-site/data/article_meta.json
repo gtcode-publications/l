@@ -6663,6 +6663,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-08T01:04:50.269191+00:00"
   },
+  "news/ai-security/attackers-run-malicious-code-in-gemini-cli-and-other-builds-via-unmerged-pull-requests": {
+    "slug": "news/ai-security/attackers-run-malicious-code-in-gemini-cli-and-other-builds-via-unmerged-pull-requests",
+    "meta_description": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week,...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests\",\n  \"description\": \"Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week,...\",\n  \"datePublished\": \"2026-12-26T01:14:44.123500+00:00\",\n  \"dateModified\": \"2026-12-26T01:14:44.123500+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-26T01:15:32.494733+00:00"
+  },
   "news/ai-security/attackers-searching-for-sap-netweaver-webshells-mon-nov-9th": {
     "slug": "news/ai-security/attackers-searching-for-sap-netweaver-webshells-mon-nov-9th",
     "meta_description": "Just saw a new (to me) URL in our honeypot data today: /irj/servlet\\jsp/irj/root/ant.jsp This request is part of a larger campaign to exploit SAP...",
@@ -15000,6 +15007,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-24T16:16:04.803352+00:00"
   },
+  "news/ai-security/nearly-5000-fake-ai-agent-skills-flood-skills-sh-rankings-to-spread-a-windows-infostealer": {
+    "slug": "news/ai-security/nearly-5000-fake-ai-agent-skills-flood-skills-sh-rankings-to-spread-a-windows-infostealer",
+    "meta_description": "Thousands of fake skills for AI coding agents have flooded skills.sh , a skill directory credited to Vercel, software supply chain security...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer\",\n  \"description\": \"Thousands of fake skills for AI coding agents have flooded skills.sh , a skill directory credited to Vercel, software supply chain security...\",\n  \"datePublished\": \"2026-12-26T01:14:43.668498+00:00\",\n  \"dateModified\": \"2026-12-26T01:14:43.668498+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-26T01:15:30.866709+00:00"
+  },
   "news/ai-security/nearly-800-malicious-npm-packages-deliver-cross-platform-rat-and-infostealer": {
     "slug": "news/ai-security/nearly-800-malicious-npm-packages-deliver-cross-platform-rat-and-infostealer",
     "meta_description": "A cluster of nearly 800 malicious packages has been published to the npm registry as part of a new campaign designed to deliver cross-platform...",
@@ -16841,6 +16855,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-17T00:28:51.743975+00:00"
   },
+  "news/ai-security/recap-wechat-0-click-microsoft-365-spoofing-redis-hack-ai-passcode-guessing-and-more": {
+    "slug": "news/ai-security/recap-wechat-0-click-microsoft-365-spoofing-redis-hack-ai-passcode-guessing-and-more",
+    "meta_description": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More\",\n  \"description\": \"Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find.\",\n  \"datePublished\": \"2026-12-26T01:14:43.246252+00:00\",\n  \"dateModified\": \"2026-12-26T01:14:43.246252+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-26T01:15:31.271038+00:00"
+  },
   "news/ai-security/recent-outages-have-economic-causes": {
     "slug": "news/ai-security/recent-outages-have-economic-causes",
     "meta_description": "This essay originally appeared in The Guardian . It’s an expanded version of the one I posted as “ We Get the Infrastructure We Pay For .",
@@ -16896,6 +16917,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Research on Models Engaging in Genie-Like Behavior\",\n  \"description\": \"New paper: “ Self-Jailbreaking: Language Models Can Reason Themselves Out of Safety Alignment After Benign Reasoning Training .\",\n  \"datePublished\": \"2026-10-04T22:00:22.778163+00:00\",\n  \"dateModified\": \"2026-10-04T22:00:22.778163+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/09/research-on-models-engaging-in-genie-like-behavior.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/09/research-on-models-engaging-in-genie-like-behavior.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-04T22:01:44.990761+00:00"
+  },
+  "news/ai-security/researcher-chains-rcs-attachment-flaw-to-zero-click-code-execution-in-google-messages": {
+    "slug": "news/ai-security/researcher-chains-rcs-attachment-flaw-to-zero-click-code-execution-in-google-messages",
+    "meta_description": "Swati Khandelwal Dec 21, 2026 Vulnerability / Mobile Security A flaw in Google Messages could let an attacker run code inside the app on an...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages\",\n  \"description\": \"Swati Khandelwal Dec 21, 2026 Vulnerability / Mobile Security A flaw in Google Messages could let an attacker run code inside the app on an...\",\n  \"datePublished\": \"2026-12-26T01:14:42.464683+00:00\",\n  \"dateModified\": \"2026-12-26T01:14:42.464683+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-26T01:15:32.135548+00:00"
   },
   "news/ai-security/researchers-build-self-replicating-ai-worm-that-operates-entirely-on-local-open-weight-models": {
     "slug": "news/ai-security/researchers-build-self-replicating-ai-worm-that-operates-entirely-on-local-open-weight-models",
@@ -18233,6 +18261,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Suspected Kazu Ransomware Operator Arrested in Morocco\",\n  \"description\": \"Authorities have announced the arrest of a Moroccan national suspected of operating the Kazu ransomware group. Active since mid-2025, Kazu...\",\n  \"datePublished\": \"2026-12-17T23:49:17.973503+00:00\",\n  \"dateModified\": \"2026-12-17T23:49:17.973503+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco\"\n  },\n  \"url\": \"https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-17T23:50:04.229776+00:00"
+  },
+  "news/ai-security/suspected-silver-fox-hackers-target-belarus-with-valleyrat-in-telegram-phishing-attacks": {
+    "slug": "news/ai-security/suspected-silver-fox-hackers-target-belarus-with-valleyrat-in-telegram-phishing-attacks",
+    "meta_description": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks\",\n  \"description\": \"A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of...\",\n  \"datePublished\": \"2026-12-26T01:14:42.857180+00:00\",\n  \"dateModified\": \"2026-12-26T01:14:42.857180+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-26T01:15:31.683350+00:00"
   },
   "news/ai-security/suspected-vietnam-linked-hackers-target-southeast-asia-in-south-china-sea-espionage-campaign": {
     "slug": "news/ai-security/suspected-vietnam-linked-hackers-target-southeast-asia-in-south-china-sea-espionage-campaign",
