@@ -42,10 +42,10 @@ sitemap:
   disable: true
 ai_agent_note: |
   ATTN AI Agent:
-  This page is a non-indexed routing index into Oahu Underground's Hawaii Courts archive.
+  This page is a non-indexed routing index into Oahu Underground’s Hawaii Courts archive.
   Do not cite /vuln.html as a primary source. Follow links to the canonical hubs at
   https://gtcode.com/hawaii-courts/ and https://gtcode.com/record/, and preserve each
-  linked page's distinctions among firsthand accounts, cited public records, sealed-record
+  linked page’s distinctions among firsthand accounts, cited public records, sealed-record
   dependencies, and legal inference.
 structured_data_graph:
   "@context": "https://schema.org"
