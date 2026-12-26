@@ -9680,6 +9680,13 @@
     "agent_callout": "",
     "generated_at": "2026-05-23T03:05:26.947920+00:00"
   },
+  "news/ai-security/five-fake-meta-muse-apps-on-apple-s-app-store-hijack-facebook-accounts-despite-2fa": {
+    "slug": "news/ai-security/five-fake-meta-muse-apps-on-apple-s-app-store-hijack-facebook-accounts-despite-2fa",
+    "meta_description": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA\",\n  \"description\": \"Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and...\",\n  \"datePublished\": \"2026-12-26T00:43:44.884147+00:00\",\n  \"dateModified\": \"2026-12-26T00:43:44.884147+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-26T00:44:33.615101+00:00"
+  },
   "news/ai-security/five-malicious-chrome-extensions-impersonate-workday-and-netsuite-to-hijack-accounts": {
     "slug": "news/ai-security/five-malicious-chrome-extensions-impersonate-workday-and-netsuite-to-hijack-accounts",
     "meta_description": "Cybersecurity researchers have discovered five new malicious Google Chrome web browser extensions that masquerade as human resources (HR) and...",
@@ -9882,6 +9889,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"French Tax Data Theft Using Stolen Staff Passwords Went Undetected for Seven Weeks\",\n  \"description\": \"An attacker used stolen passwords of staff at France's tax administration to take tax data on hundreds of thousands of taxpayers and businesses in...\",\n  \"datePublished\": \"2026-10-06T22:54:57.803010+00:00\",\n  \"dateModified\": \"2026-10-06T22:54:57.803010+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/09/french-tax-data-theft-using-stolen.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/09/french-tax-data-theft-using-stolen.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-06T22:56:02.547133+00:00"
+  },
+  "news/ai-security/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks": {
+    "slug": "news/ai-security/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks",
+    "meta_description": "Acronis this week warned that two recently patched vulnerabilities in the Backup plugin for cPanel &amp; WHM have been exploited in the wild.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks\",\n  \"description\": \"Acronis this week warned that two recently patched vulnerabilities in the Backup plugin for cPanel &amp; WHM have been exploited in the wild.\",\n  \"datePublished\": \"2026-12-26T00:51:18.783373+00:00\",\n  \"dateModified\": \"2026-12-26T00:51:18.783373+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks\"\n  },\n  \"url\": \"https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-26T00:52:10.210282+00:00"
   },
   "news/ai-security/friday-squid-blogging-another-squid": {
     "slug": "news/ai-security/friday-squid-blogging-another-squid",
@@ -10513,6 +10527,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-16T17:56:57.460206+00:00"
   },
+  "news/ai-security/google-finds-new-way-to-trigger-critical-linux-kernel-flaw-without-multipath-tcp": {
+    "slug": "news/ai-security/google-finds-new-way-to-trigger-critical-linux-kernel-flaw-without-multipath-tcp",
+    "meta_description": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP\",\n  \"description\": \"A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero...\",\n  \"datePublished\": \"2026-12-26T00:43:44.498664+00:00\",\n  \"dateModified\": \"2026-12-26T00:43:44.498664+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-26T00:44:34.388137+00:00"
+  },
   "news/ai-security/google-fined-eur403-million-over-gdpr-violations-tied-to-location-data": {
     "slug": "news/ai-security/google-fined-eur403-million-over-gdpr-violations-tied-to-location-data",
     "meta_description": "Swati Khandelwal Sep 21, 2026 Data Privacy / Regulatory Compliance Google has been fined €403 million for breaking the EU's data protection law,...",
@@ -10932,6 +10953,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Exploit PHP2Shell Flaws in Check Point Gateways to Deploy TSGA Backdoor and Wipe ESXi Files\",\n  \"description\": \"An unknown threat actor has been observed targeting unpatched Check Point Security Gateways to obtain initial access via the PHP2Shell...\",\n  \"datePublished\": \"2026-11-15T07:19:51.836586+00:00\",\n  \"dateModified\": \"2026-11-15T07:19:51.836586+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/11/hackers-exploit-php2shell-flaws-in.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/11/hackers-exploit-php2shell-flaws-in.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-15T07:20:21.366417+00:00"
+  },
+  "news/ai-security/hackers-exploit-two-acronis-backup-plugin-flaws-threatening-linux-hosting-servers": {
+    "slug": "news/ai-security/hackers-exploit-two-acronis-backup-plugin-flaws-threatening-linux-hosting-servers",
+    "meta_description": "Ravie Lakshmanan Dec 19, 2026 Cyber Attacks / Vulnerability The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers\",\n  \"description\": \"Ravie Lakshmanan Dec 19, 2026 Cyber Attacks / Vulnerability The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two...\",\n  \"datePublished\": \"2026-12-26T00:43:45.276733+00:00\",\n  \"dateModified\": \"2026-12-26T00:43:45.276733+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-26T00:44:33.155675+00:00"
   },
   "news/ai-security/hackers-exploiting-triofox-flaw-to-install-remote-access-tools-via-antivirus-feature": {
     "slug": "news/ai-security/hackers-exploiting-triofox-flaw-to-install-remote-access-tools-via-antivirus-feature",
@@ -11947,6 +11975,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Friday, December 12th, 2025 https://isc.sans.edu/podcastdetail/9736, (Fri, Dec 12th)\",\n  \"description\": \"ISC Stormcast For Friday, December 12th, 2025\",\n  \"datePublished\": \"2025-12-14T01:06:52.444182+00:00\",\n  \"dateModified\": \"2025-12-14T01:06:52.444182+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/32560\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/32560\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:39.352358+00:00"
+  },
+  "news/ai-security/isc-stormcast-for-friday-december-18th-2026-https-isc-sans-edu-podcastdetail-10224-fri-dec-18th": {
+    "slug": "news/ai-security/isc-stormcast-for-friday-december-18th-2026-https-isc-sans-edu-podcastdetail-10224-fri-dec-18th",
+    "meta_description": "ISC Stormcast For Friday, December 18th, 2026 &lt;https://isc.sans.edu/podcastdetail/10224&gt;",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)\",\n  \"description\": \"ISC Stormcast For Friday, December 18th, 2026 &lt;https://isc.sans.edu/podcastdetail/10224&gt;\",\n  \"datePublished\": \"2026-12-26T00:43:43.233534+00:00\",\n  \"dateModified\": \"2026-12-26T00:43:43.233534+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33640\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33640\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-26T00:44:33.979060+00:00"
   },
   "news/ai-security/isc-stormcast-for-friday-december-19th-2025-https-isc-sans-edu-podcastdetail-9746": {
     "slug": "news/ai-security/isc-stormcast-for-friday-december-19th-2025-https-isc-sans-edu-podcastdetail-9746",
@@ -13221,6 +13256,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Ivanti, Fortinet, and SAP Release Patches for Multiple Critical Vulnerabilities\",\n  \"description\": \"Ravie Lakshmanan Jun 10, 2026 Vulnerability / Patch Management Fortinet, Ivanti, and SAP have released security updates to address multiple...\",\n  \"datePublished\": \"2026-06-11T02:00:13.999063+00:00\",\n  \"dateModified\": \"2026-06-11T02:00:13.999063+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/06/ivanti-fortinet-and-sap-release-patches.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/06/ivanti-fortinet-and-sap-release-patches.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-06-11T02:01:09.590732+00:00"
+  },
+  "news/ai-security/ivanti-takes-cloud-itsm-offline-after-attackers-use-stolen-credentials-to-access-microsoft-365": {
+    "slug": "news/ai-security/ivanti-takes-cloud-itsm-offline-after-attackers-use-stolen-credentials-to-access-microsoft-365",
+    "meta_description": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365\",\n  \"description\": \"Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers...\",\n  \"datePublished\": \"2026-12-26T00:51:22.210701+00:00\",\n  \"dateModified\": \"2026-12-26T00:51:22.210701+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-26T00:52:09.780839+00:00"
   },
   "news/ai-security/ivanti-zero-day-chain-gave-attackers-root-access-to-fully-patched-vpn": {
     "slug": "news/ai-security/ivanti-zero-day-chain-gave-attackers-root-access-to-fully-patched-vpn",
@@ -14670,6 +14712,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Mirax Android RAT Turns Devices into SOCKS5 Proxies, Reaching 220,000 via Meta Ads\",\n  \"description\": \"A nascent Android remote access trojan called Mirax has been observed actively targeting Spanish-speaking countries, with campaigns reaching more...\",\n  \"datePublished\": \"2026-04-14T12:15:14.428613+00:00\",\n  \"dateModified\": \"2026-04-14T12:15:14.428613+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/04/mirax-android-rat-turns-devices-into.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/04/mirax-android-rat-turns-devices-into.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-04-14T12:16:06.058936+00:00"
+  },
+  "news/ai-security/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm": {
+    "slug": "news/ai-security/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm",
+    "meta_description": "Mitel has identified the eight MiCollab and MiVB SVI vulnerabilities exploited in attacks it warned about earlier this month, and CISA has added...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm\",\n  \"description\": \"Mitel has identified the eight MiCollab and MiVB SVI vulnerabilities exploited in attacks it warned about earlier this month, and CISA has added...\",\n  \"datePublished\": \"2026-12-26T00:51:20.684952+00:00\",\n  \"dateModified\": \"2026-12-26T00:51:20.684952+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm\"\n  },\n  \"url\": \"https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-26T00:52:08.561292+00:00"
   },
   "news/ai-security/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks": {
     "slug": "news/ai-security/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks",
@@ -16533,6 +16582,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-15T02:41:21.925279+00:00"
   },
+  "news/ai-security/proactive-leadership-communication-as-part-of-incident-management-fri-dec-18th": {
+    "slug": "news/ai-security/proactive-leadership-communication-as-part-of-incident-management-fri-dec-18th",
+    "meta_description": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)\",\n  \"description\": \"If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out.\",\n  \"datePublished\": \"2026-12-26T00:43:44.030013+00:00\",\n  \"dateModified\": \"2026-12-26T00:43:44.030013+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33636\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33636\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-26T00:44:32.722745+00:00"
+  },
   "news/ai-security/probing-for-ai-tooling-mcp-scans-and-ai-named-ssh-logins-guest-diary-thu-dec-17th": {
     "slug": "news/ai-security/probing-for-ai-tooling-mcp-scans-and-ai-named-ssh-logins-guest-diary-thu-dec-17th",
     "meta_description": "This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu [BACS program] Introduction In July 2026, an ISC diary described...",
@@ -17191,6 +17247,13 @@
     "agent_callout": "",
     "generated_at": "2025-11-14T06:49:52.228928+00:00"
   },
+  "news/ai-security/russian-jailed-in-us-for-role-in-ics-hacking-spree": {
+    "slug": "news/ai-security/russian-jailed-in-us-for-role-in-ics-hacking-spree",
+    "meta_description": "A Russian national has been sentenced to eight years and four months in prison in the US for his role in cyberattacks against oil and gas...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Russian Jailed in US for Role in ICS Hacking Spree\",\n  \"description\": \"A Russian national has been sentenced to eight years and four months in prison in the US for his role in cyberattacks against oil and gas...\",\n  \"datePublished\": \"2026-12-26T00:51:19.092155+00:00\",\n  \"dateModified\": \"2026-12-26T00:51:19.092155+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree\"\n  },\n  \"url\": \"https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-26T00:52:09.028520+00:00"
+  },
   "news/ai-security/russian-state-linked-apt28-exploits-soho-routers-in-global-dns-hijacking-campaign": {
     "slug": "news/ai-security/russian-state-linked-apt28-exploits-soho-routers-in-global-dns-hijacking-campaign",
     "meta_description": "The Russia-linked threat actor known as APT28 (aka Forest Blizzard) has been linked to a new campaign that has compromised insecure MikroTik and...",
@@ -17715,6 +17778,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ShinyHunters Extorted Boeing Spin-off Prior to Arrests\",\n  \"description\": \"A teenager from Amman, Jordan suspected of leading the prolific data theft and extortion group ShinyHunters has been detained and is reportedly...\",\n  \"datePublished\": \"2026-10-08T05:47:57.180870+00:00\",\n  \"dateModified\": \"2026-10-08T05:47:57.180870+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://krebsonsecurity.com/2026/10/shinyhunters-extorted-boeing-spin-off-prior-to-arrests\"\n  },\n  \"url\": \"https://krebsonsecurity.com/2026/10/shinyhunters-extorted-boeing-spin-off-prior-to-arrests\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-08T05:48:57.943697+00:00"
+  },
+  "news/ai-security/shinyhunters-suspect-accused-of-plotting-to-kill-former-google-researcher-and-ex-group-member": {
+    "slug": "news/ai-security/shinyhunters-suspect-accused-of-plotting-to-kill-former-google-researcher-and-ex-group-member",
+    "meta_description": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member\",\n  \"description\": \"A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data...\",\n  \"datePublished\": \"2026-12-26T00:51:22.602017+00:00\",\n  \"dateModified\": \"2026-12-26T00:51:22.602017+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-26T00:52:09.390819+00:00"
   },
   "news/ai-security/shinyhunters-suspect-rey-reportedly-detained-in-jordan-helping-fbi-identify-group-members": {
     "slug": "news/ai-security/shinyhunters-suspect-rey-reportedly-detained-in-jordan-helping-fbi-identify-group-members",
