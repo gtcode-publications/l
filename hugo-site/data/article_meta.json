@@ -6411,6 +6411,13 @@
     "agent_callout": "",
     "generated_at": "2026-04-23T10:16:17.931013+00:00"
   },
+  "news/ai-security/apple-patches-iphone-zero-day-vulnerability-suspected-of-exploitation-in-targeted-attacks": {
+    "slug": "news/ai-security/apple-patches-iphone-zero-day-vulnerability-suspected-of-exploitation-in-targeted-attacks",
+    "meta_description": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks\",\n  \"description\": \"Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.\",\n  \"datePublished\": \"2026-12-27T20:55:50.334225+00:00\",\n  \"dateModified\": \"2026-12-27T20:55:50.334225+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-27T20:56:28.148153+00:00"
+  },
   "news/ai-security/apple-plans-tighter-macos-full-disk-access-controls-over-ai-agent-data-access": {
     "slug": "news/ai-security/apple-plans-tighter-macos-full-disk-access-controls-over-ai-agent-data-access",
     "meta_description": "Ravie Lakshmanan Oct 05, 2026 Vulnerability / Artificial Intelligence Apple has announced that it's taking steps to tighten controls around a...",
@@ -14468,6 +14475,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:31.771147+00:00"
   },
+  "news/ai-security/microsoft-links-ivanti-credential-abuse-to-suspected-ai-assisted-storm-3429-campaign": {
+    "slug": "news/ai-security/microsoft-links-ivanti-credential-abuse-to-suspected-ai-assisted-storm-3429-campaign",
+    "meta_description": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign\",\n  \"description\": \"Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and...\",\n  \"datePublished\": \"2026-12-27T20:55:50.681958+00:00\",\n  \"dateModified\": \"2026-12-27T20:55:50.681958+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-27T20:56:27.746845+00:00"
+  },
   "news/ai-security/microsoft-may-2026-patch-tuesday-tue-may-12th": {
     "slug": "news/ai-security/microsoft-may-2026-patch-tuesday-tue-may-12th",
     "meta_description": "Published : 2026-05-12. Last Updated : 2026-05-12 18:29:36 UTC by Johannes Ullrich (Version: 1) 0 comment(s) Today's Microsoft patch Tuesday fixes...",
@@ -16175,6 +16189,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Opening a 400-Year-Old Cryptex\",\n  \"description\": \"Researchers used CT scanning technology to recover the code and open a 400-year-old cryptex padlock. You can buy a USB-drive cryptex .\",\n  \"datePublished\": \"2026-11-21T22:37:15.972026+00:00\",\n  \"dateModified\": \"2026-11-21T22:37:15.972026+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/11/opening-a-400-year-old-cryptex.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/11/opening-a-400-year-old-cryptex.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-11-21T22:37:45.640068+00:00"
+  },
+  "news/ai-security/openwrt-patches-13-year-old-router-web-interface-flaw-that-can-give-attackers-root-access": {
+    "slug": "news/ai-security/openwrt-patches-13-year-old-router-web-interface-flaw-that-can-give-attackers-root-access",
+    "meta_description": "Swati Khandelwal Dec 22, 2026 Vulnerability / Network Security OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access\",\n  \"description\": \"Swati Khandelwal Dec 22, 2026 Vulnerability / Network Security OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone...\",\n  \"datePublished\": \"2026-12-27T20:55:49.301412+00:00\",\n  \"dateModified\": \"2026-12-27T20:55:49.301412+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-27T20:56:29.061733+00:00"
   },
   "news/ai-security/operation-endgame-dismantles-rhadamanthys-venom-rat-and-elysium-botnet-in-global-crackdown": {
     "slug": "news/ai-security/operation-endgame-dismantles-rhadamanthys-venom-rat-and-elysium-botnet-in-global-crackdown",
@@ -19284,6 +19305,13 @@
     "agent_callout": "",
     "generated_at": "2026-05-02T02:16:25.681059+00:00"
   },
+  "news/ai-security/tophant-s-mopmonk-security-llm-lifts-deepseek-score-by-58-on-exploitgym": {
+    "slug": "news/ai-security/tophant-s-mopmonk-security-llm-lifts-deepseek-score-by-58-on-exploitgym",
+    "meta_description": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym\",\n  \"description\": \"Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind...\",\n  \"datePublished\": \"2026-12-27T20:55:48.878194+00:00\",\n  \"dateModified\": \"2026-12-27T20:55:48.878194+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-27T20:56:28.666019+00:00"
+  },
   "news/ai-security/tor-updates-dos-defenses-again-as-relay-attacks-continue": {
     "slug": "news/ai-security/tor-updates-dos-defenses-again-as-relay-attacks-continue",
     "meta_description": "The Tor Project has released new security fixes for its core software as a distributed denial-of-service (DDoS) attack continues to strain the...",
@@ -19654,6 +19682,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"U.S. Treasury Lifts Sanctions on Three Individuals Linked to Intellexa and Predator Spyware\",\n  \"description\": \"Dec 31, 2026 Ravie Lakshmanan Spyware / Mobile Security The U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC) on Tuesday...\",\n  \"datePublished\": \"2025-12-31T12:15:13.029774+00:00\",\n  \"dateModified\": \"2025-12-31T12:15:13.029774+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2025/12/us-treasury-lifts-sanctions-on-three.html\"\n  },\n  \"url\": \"https://thehackernews.com/2025/12/us-treasury-lifts-sanctions-on-three.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:52.745400+00:00"
+  },
+  "news/ai-security/u-s-unseals-shinyhunters-indictment-over-alleged-hacks-of-more-than-60-companies": {
+    "slug": "news/ai-security/u-s-unseals-shinyhunters-indictment-over-alleged-hacks-of-more-than-60-companies",
+    "meta_description": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies\",\n  \"description\": \"The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters...\",\n  \"datePublished\": \"2026-12-27T20:55:49.725496+00:00\",\n  \"dateModified\": \"2026-12-27T20:55:49.725496+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-27T20:56:27.247040+00:00"
   },
   "news/ai-security/uac-0050-targets-european-financial-institution-with-spoofed-domain-and-rms-malware": {
     "slug": "news/ai-security/uac-0050-targets-european-financial-institution-with-spoofed-domain-and-rms-malware",
