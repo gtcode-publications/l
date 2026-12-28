@@ -5074,6 +5074,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-13T03:11:33.992407+00:00"
   },
+  "news/ai-security/1-1-1-1-leaves-belgium-what-about-your-iot-devices-tue-dec-22nd": {
+    "slug": "news/ai-security/1-1-1-1-leaves-belgium-what-about-your-iot-devices-tue-dec-22nd",
+    "meta_description": "Being based in Belgium, I'm directly affected by the latest \"belgian joke\": Merely blocking a critical internet resource.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)\",\n  \"description\": \"Being based in Belgium, I'm directly affected by the latest \\\"belgian joke\\\": Merely blocking a critical internet resource.\",\n  \"datePublished\": \"2026-12-28T23:57:40.733101+00:00\",\n  \"dateModified\": \"2026-12-28T23:57:40.733101+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33648\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33648\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-28T23:58:21.060255+00:00"
+  },
   "news/ai-security/1-billion-funding-round-lifts-cyera-valuation-to-20-billion": {
     "slug": "news/ai-security/1-billion-funding-round-lifts-cyera-valuation-to-20-billion",
     "meta_description": "Data security company Cyera announced Wednesday that it raised $1 billion in a Series H funding round, bringing the company’s valuation to $20...",
@@ -10940,6 +10947,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-12T00:34:51.192401+00:00"
   },
+  "news/ai-security/hacker-breaches-w3c-via-critical-html-validator-flaw-steals-account-password-hashes": {
+    "slug": "news/ai-security/hacker-breaches-w3c-via-critical-html-validator-flaw-steals-account-password-hashes",
+    "meta_description": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes\",\n  \"description\": \"The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network...\",\n  \"datePublished\": \"2026-12-28T23:57:45.235929+00:00\",\n  \"dateModified\": \"2026-12-28T23:57:45.235929+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-28T23:58:21.462202+00:00"
+  },
   "news/ai-security/hacker-conversations-corey-thuen-and-the-evil-bit": {
     "slug": "news/ai-security/hacker-conversations-corey-thuen-and-the-evil-bit",
     "meta_description": "Corey Thuen is a hacker with a hacker mindset that is focused on the right way to do wrong things to get the right result.",
@@ -12858,6 +12872,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-14T22:18:06.040864+00:00"
   },
+  "news/ai-security/isc-stormcast-for-tuesday-december-22nd-2026-https-isc-sans-edu-podcastdetail-10228-tue-dec-22nd": {
+    "slug": "news/ai-security/isc-stormcast-for-tuesday-december-22nd-2026-https-isc-sans-edu-podcastdetail-10228-tue-dec-22nd",
+    "meta_description": "ISC Stormcast For Tuesday, December 22nd, 2026 &lt;https://isc.sans.edu/podcastdetail/10228&gt;",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)\",\n  \"description\": \"ISC Stormcast For Tuesday, December 22nd, 2026 &lt;https://isc.sans.edu/podcastdetail/10228&gt;\",\n  \"datePublished\": \"2026-12-28T23:57:44.760854+00:00\",\n  \"dateModified\": \"2026-12-28T23:57:44.760854+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33646\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33646\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-28T23:58:22.192432+00:00"
+  },
   "news/ai-security/isc-stormcast-for-tuesday-december-8th-2026-https-isc-sans-edu-podcastdetail-10208-tue-dec-8th": {
     "slug": "news/ai-security/isc-stormcast-for-tuesday-december-8th-2026-https-isc-sans-edu-podcastdetail-10208-tue-dec-8th",
     "meta_description": "ISC Stormcast For Tuesday, December 8th, 2026 &lt;https://isc.sans.edu/podcastdetail/10208&gt;",
@@ -13144,6 +13165,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Wednesday, December 17th, 2025 https://isc.sans.edu/podcastdetail/9742, (Wed, Dec 17th)\",\n  \"description\": \"ISC Stormcast For Wednesday, December 17th, 2025\",\n  \"datePublished\": \"2025-12-19T00:03:17.478087+00:00\",\n  \"dateModified\": \"2025-12-19T00:03:17.478087+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/32576\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/32576\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:16:47.905863+00:00"
+  },
+  "news/ai-security/isc-stormcast-for-wednesday-december-23rd-2026-https-isc-sans-edu-podcastdetail-10230-wed-dec-23rd": {
+    "slug": "news/ai-security/isc-stormcast-for-wednesday-december-23rd-2026-https-isc-sans-edu-podcastdetail-10230-wed-dec-23rd",
+    "meta_description": "ISC Stormcast For Wednesday, December 23rd, 2026 &lt;https://isc.sans.edu/podcastdetail/10230&gt;",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)\",\n  \"description\": \"ISC Stormcast For Wednesday, December 23rd, 2026 &lt;https://isc.sans.edu/podcastdetail/10230&gt;\",\n  \"datePublished\": \"2026-12-28T23:57:46.613939+00:00\",\n  \"dateModified\": \"2026-12-28T23:57:46.613939+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33652\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33652\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-28T23:58:20.506908+00:00"
   },
   "news/ai-security/isc-stormcast-for-wednesday-december-9th-2026-https-isc-sans-edu-podcastdetail-10210-wed-dec-9th": {
     "slug": "news/ai-security/isc-stormcast-for-wednesday-december-9th-2026-https-isc-sans-edu-podcastdetail-10210-wed-dec-9th",
@@ -15342,6 +15370,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"New CSS Attacks Can Break Webmail Defenses to Steal Passwords and Tokens\",\n  \"description\": \"Swati Khandelwal Aug 08, 2026 Email Security / Vulnerability New research shows content inside an email can escape its message boundary and...\",\n  \"datePublished\": \"2026-08-09T09:44:51.276020+00:00\",\n  \"dateModified\": \"2026-08-09T09:44:51.276020+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/08/new-css-attacks-can-break-webmail.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/08/new-css-attacks-can-break-webmail.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-08-09T09:46:16.015365+00:00"
+  },
+  "news/ai-security/new-demon-cookies-phishing-kit-enables-microsoft-365-account-takeover-despite-mfa": {
+    "slug": "news/ai-security/new-demon-cookies-phishing-kit-enables-microsoft-365-account-takeover-despite-mfa",
+    "meta_description": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA\",\n  \"description\": \"Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies...\",\n  \"datePublished\": \"2026-12-28T23:57:45.648822+00:00\",\n  \"dateModified\": \"2026-12-28T23:57:45.648822+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-28T23:58:21.844686+00:00"
   },
   "news/ai-security/new-dirtyclone-linux-kernel-flaw-lets-local-users-gain-root-via-cloned-packets": {
     "slug": "news/ai-security/new-dirtyclone-linux-kernel-flaw-lets-local-users-gain-root-via-cloned-packets",
