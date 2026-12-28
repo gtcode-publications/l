@@ -5081,6 +5081,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-22T17:46:45.629175+00:00"
   },
+  "news/ai-security/1-million-email-addresses-exposed-in-nestle-data-breach": {
+    "slug": "news/ai-security/1-million-email-addresses-exposed-in-nestle-data-breach",
+    "meta_description": "Over 1 million email addresses were likely exposed in a data breach the Swiss food and beverage company Nestle suffered earlier this month.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"1 Million Email Addresses Exposed in Nestle Data Breach\",\n  \"description\": \"Over 1 million email addresses were likely exposed in a data breach the Swiss food and beverage company Nestle suffered earlier this month.\",\n  \"datePublished\": \"2026-12-28T22:31:23.783963+00:00\",\n  \"dateModified\": \"2026-12-28T22:31:23.783963+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach\"\n  },\n  \"url\": \"https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-28T22:31:58.599936+00:00"
+  },
   "news/ai-security/10-year-old-nginx-http-2-flaw-lets-unauthenticated-attackers-execute-code-on-servers": {
     "slug": "news/ai-security/10-year-old-nginx-http-2-flaw-lets-unauthenticated-attackers-execute-code-on-servers",
     "meta_description": "A flaw in NGINX 's HTTP/2 support can allow an attacker to run code on servers with HTTP/2 enabled, without needing to log in.",
@@ -8714,6 +8721,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-16T18:22:21.140662+00:00"
   },
+  "news/ai-security/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners": {
+    "slug": "news/ai-security/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners",
+    "meta_description": "A cyberattack targeting healthcare software provider AdvancedMD has been disrupting medical practices across the United States.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners\",\n  \"description\": \"A cyberattack targeting healthcare software provider AdvancedMD has been disrupting medical practices across the United States.\",\n  \"datePublished\": \"2026-12-28T22:31:24.075326+00:00\",\n  \"dateModified\": \"2026-12-28T22:31:24.075326+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners\"\n  },\n  \"url\": \"https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-28T22:31:59.072132+00:00"
+  },
   "news/ai-security/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores": {
     "slug": "news/ai-security/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores",
     "meta_description": "Australian shoppers are facing empty shelves at the country’s biggest grocery store chain a week after cyberattacks targeting Woolworths exposed...",
@@ -9252,6 +9266,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"eScan Antivirus Update Servers Compromised to Deliver Multi-Stage Malware\",\n  \"description\": \"The update infrastructure for eScan antivirus, a security solution developed by Indian cybersecurity company MicroWorld Technologies, has been...\",\n  \"datePublished\": \"2026-02-02T06:15:14.792804+00:00\",\n  \"dateModified\": \"2026-02-02T06:15:14.792804+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/02/escan-antivirus-update-servers.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/02/escan-antivirus-update-servers.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:30.246520+00:00"
+  },
+  "news/ai-security/escaping-the-lean-web-editor-s-sandbox": {
+    "slug": "news/ai-security/escaping-the-lean-web-editor-s-sandbox",
+    "meta_description": "We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Escaping the Lean web editor's sandbox\",\n  \"description\": \"We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the...\",\n  \"datePublished\": \"2026-12-28T22:31:25.295965+00:00\",\n  \"dateModified\": \"2026-12-28T22:31:25.295965+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox\"\n  },\n  \"url\": \"https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-28T22:32:00.307099+00:00"
   },
   "news/ai-security/etherrat-distribution-spoofing-administrative-tools-via-github-facades": {
     "slug": "news/ai-security/etherrat-distribution-spoofing-administrative-tools-via-github-facades",
@@ -14376,6 +14397,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Microsoft Begins NTLM Phase-Out With Three-Stage Plan to Move Windows to Kerberos\",\n  \"description\": \"Ravie Lakshmanan Feb 02, 2026 Kerberos / Enterprise Security Microsoft has announced a three-phase approach to phase out New Technology LAN...\",\n  \"datePublished\": \"2026-02-02T16:15:14.785437+00:00\",\n  \"dateModified\": \"2026-02-02T16:15:14.785437+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/02/microsoft-begins-ntlm-phase-out-with.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/02/microsoft-begins-ntlm-phase-out-with.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:55.937042+00:00"
+  },
+  "news/ai-security/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense": {
+    "slug": "news/ai-security/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense",
+    "meta_description": "Heightened concern about cybersecurity and how artificial intelligence is being used to exploit technological vulnerabilities has Microsoft CEO...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense\",\n  \"description\": \"Heightened concern about cybersecurity and how artificial intelligence is being used to exploit technological vulnerabilities has Microsoft CEO...\",\n  \"datePublished\": \"2026-12-28T22:31:24.599544+00:00\",\n  \"dateModified\": \"2026-12-28T22:31:24.599544+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense\"\n  },\n  \"url\": \"https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-28T22:31:59.451157+00:00"
   },
   "news/ai-security/microsoft-confirms-active-exploitation-of-windows-shell-cve-2026-32202": {
     "slug": "news/ai-security/microsoft-confirms-active-exploitation-of-windows-shell-cve-2026-32202",
@@ -20046,6 +20074,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"US Bans All Foreign-Made Consumer Routers\",\n  \"description\": \"This is for new routers ; you don’t have to throw away your existing ones: > The Executive Branch determination noted that foreign-produced...\",\n  \"datePublished\": \"2026-04-02T18:15:14.604381+00:00\",\n  \"dateModified\": \"2026-04-02T18:15:14.604381+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/04/us-bans-all-foreign-made-consumer-routers.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/04/us-bans-all-foreign-made-consumer-routers.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-04-02T18:16:05.953732+00:00"
+  },
+  "news/ai-security/us-charges-two-suspected-shinyhunters-hackers-held-in-france": {
+    "slug": "news/ai-security/us-charges-two-suspected-shinyhunters-hackers-held-in-france",
+    "meta_description": "Two French nationals have been indicted in the US for their alleged participation in the ShinyHunters hacking operations and for founding the...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"US Charges Two Suspected ShinyHunters Hackers Held in France\",\n  \"description\": \"Two French nationals have been indicted in the US for their alleged participation in the ShinyHunters hacking operations and for founding the...\",\n  \"datePublished\": \"2026-12-28T22:31:24.333298+00:00\",\n  \"dateModified\": \"2026-12-28T22:31:24.333298+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france\"\n  },\n  \"url\": \"https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-28T22:31:59.864601+00:00"
   },
   "news/ai-security/us-declassifies-information-on-jumpseat-spy-satellites": {
     "slug": "news/ai-security/us-declassifies-information-on-jumpseat-spy-satellites",
