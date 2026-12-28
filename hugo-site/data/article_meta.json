@@ -6782,6 +6782,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-20T21:29:38.409963+00:00"
   },
+  "news/ai-security/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks": {
+    "slug": "news/ai-security/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+    "meta_description": "Data breaches targeting dozens of Australian businesses and institutions this month were orchestrated by criminal syndicates overseas, rather than...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks\",\n  \"description\": \"Data breaches targeting dozens of Australian businesses and institutions this month were orchestrated by criminal syndicates overseas, rather than...\",\n  \"datePublished\": \"2026-12-28T02:25:39.423350+00:00\",\n  \"dateModified\": \"2026-12-28T02:25:39.423350+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks\"\n  },\n  \"url\": \"https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-28T02:26:12.906907+00:00"
+  },
   "news/ai-security/authorities-dismantle-chaos-ransomware-infrastructure": {
     "slug": "news/ai-security/authorities-dismantle-chaos-ransomware-infrastructure",
     "meta_description": "German police this week announced that they have dismantled the infrastructure behind the Chaos ransomware operation. Likely active since February...",
@@ -8146,6 +8153,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Cleartext Passwords in MS Edge&#x3f; In 2026&#x3f;, (Mon, May 4th)\",\n  \"description\": \"Yup, that is for real. For me, this started with a post in X at hxxps://x.com/intcyberdigest/status/2051406295828250963?s=61 , which highlighted...\",\n  \"datePublished\": \"2026-05-05T12:15:19.292822+00:00\",\n  \"dateModified\": \"2026-05-05T12:15:19.292822+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/32954\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/32954\"\n}",
     "agent_callout": "",
     "generated_at": "2026-05-05T12:16:11.532639+00:00"
+  },
+  "news/ai-security/clickdimensions-takes-platform-offline-as-hackers-abuse-app-secrets-across-18-tenants": {
+    "slug": "news/ai-security/clickdimensions-takes-platform-offline-as-hackers-abuse-app-secrets-across-18-tenants",
+    "meta_description": "Ravie Lakshmanan Dec 22, 2026 Cyber Attack / Enterprise Security Marketing automation platform Click (formerly ClickDimensions) has taken its...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants\",\n  \"description\": \"Ravie Lakshmanan Dec 22, 2026 Cyber Attack / Enterprise Security Marketing automation platform Click (formerly ClickDimensions) has taken its...\",\n  \"datePublished\": \"2026-12-28T02:25:38.049336+00:00\",\n  \"dateModified\": \"2026-12-28T02:25:38.049336+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-28T02:26:14.310055+00:00"
   },
   "news/ai-security/clickfix-attacks-deliver-macos-stealer-that-can-drain-crypto-wallets": {
     "slug": "news/ai-security/clickfix-attacks-deliver-macos-stealer-that-can-drain-crypto-wallets",
@@ -10331,6 +10345,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:29.107856+00:00"
   },
+  "news/ai-security/game-over-continue": {
+    "slug": "news/ai-security/game-over-continue",
+    "meta_description": "In video game arcades of yore, there was a fun bit of early addiction engineering going on: GAME OVER didn’t really mean GAME OVER.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Game Over: Continue?\",\n  \"description\": \"In video game arcades of yore, there was a fun bit of early addiction engineering going on: GAME OVER didn’t really mean GAME OVER.\",\n  \"datePublished\": \"2026-12-28T02:25:38.725410+00:00\",\n  \"dateModified\": \"2026-12-28T02:25:38.725410+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/game-over-continue\"\n  },\n  \"url\": \"https://www.securityweek.com/game-over-continue\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-28T02:26:14.763056+00:00"
+  },
   "news/ai-security/gegen-wladimir-putin-experte-benennt-militarische-schwachstellen": {
     "slug": "news/ai-security/gegen-wladimir-putin-experte-benennt-militarische-schwachstellen",
     "meta_description": "An expert identifies military vulnerabilities in Baltic states that could be exploited by Russia, despite Germany providing military support to Lithuania.",
@@ -10918,6 +10939,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials\",\n  \"description\": \"Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source...\",\n  \"datePublished\": \"2026-12-27T17:35:27.595724+00:00\",\n  \"dateModified\": \"2026-12-27T17:35:27.595724+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-12-27T17:36:16.742269+00:00"
+  },
+  "news/ai-security/hackers-accessed-data-of-26-5-million-yazio-users": {
+    "slug": "news/ai-security/hackers-accessed-data-of-26-5-million-yazio-users",
+    "meta_description": "Yazio GmbH, the German company behind the calorie-tracking, nutrition, and intermittent fasting application Yazio, has notified millions of users...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Accessed Data of 26.5 Million Yazio Users\",\n  \"description\": \"Yazio GmbH, the German company behind the calorie-tracking, nutrition, and intermittent fasting application Yazio, has notified millions of users...\",\n  \"datePublished\": \"2026-12-28T02:25:38.413094+00:00\",\n  \"dateModified\": \"2026-12-28T02:25:38.413094+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users\"\n  },\n  \"url\": \"https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-28T02:26:13.303021+00:00"
   },
   "news/ai-security/hackers-actively-exploiting-7-zip-symbolic-link-based-rce-vulnerability-cve-2025-11001": {
     "slug": "news/ai-security/hackers-actively-exploiting-7-zip-symbolic-link-based-rce-vulnerability-cve-2025-11001",
@@ -16168,6 +16196,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"OpenAI’s GPT-5.5 is as Good as Mythos at Finding Security Vulnerabilities\",\n  \"description\": \"The UK’s AI Security Institute evaluated GPT-5.5’s ability to find security vulnerabilities, and found that it is comparable to Claude Mythos.\",\n  \"datePublished\": \"2026-05-14T22:05:23.231082+00:00\",\n  \"dateModified\": \"2026-05-14T22:05:23.231082+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/05/openais-gpt-5-5-is-as-good-as-mythos-at-finding-security-vulnerabilities.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/05/openais-gpt-5-5-is-as-good-as-mythos-at-finding-security-vulnerabilities.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-05-14T22:06:13.536526+00:00"
+  },
+  "news/ai-security/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code": {
+    "slug": "news/ai-security/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code",
+    "meta_description": "OpenAI on Monday released GPT-6.2 Cyber, a specialized AI model that can analyze compiled software and firmware to uncover vulnerabilities,...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code\",\n  \"description\": \"OpenAI on Monday released GPT-6.2 Cyber, a specialized AI model that can analyze compiled software and firmware to uncover vulnerabilities,...\",\n  \"datePublished\": \"2026-12-28T02:25:38.996559+00:00\",\n  \"dateModified\": \"2026-12-28T02:25:38.996559+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code\"\n  },\n  \"url\": \"https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-28T02:26:13.850770+00:00"
   },
   "news/ai-security/openclaw-ai-agent-flaws-could-enable-prompt-injection-and-data-exfiltration": {
     "slug": "news/ai-security/openclaw-ai-agent-flaws-could-enable-prompt-injection-and-data-exfiltration",
