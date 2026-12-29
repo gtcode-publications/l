@@ -6663,6 +6663,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-15T06:22:50.951779+00:00"
   },
+  "news/ai-security/attacker-uses-ai-to-hijack-five-gaming-and-software-download-sites-to-spread-windows-malware": {
+    "slug": "news/ai-security/attacker-uses-ai-to-hijack-five-gaming-and-software-download-sites-to-spread-windows-malware",
+    "meta_description": "Ravie Lakshmanan Dec 23, 2026 Artificial Intelligence / Malware Cybersecurity researchers have disclosed details of a campaign in which a...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware\",\n  \"description\": \"Ravie Lakshmanan Dec 23, 2026 Artificial Intelligence / Malware Cybersecurity researchers have disclosed details of a campaign in which a...\",\n  \"datePublished\": \"2026-12-29T03:49:41.906591+00:00\",\n  \"dateModified\": \"2026-12-29T03:49:41.906591+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-29T03:50:17.125856+00:00"
+  },
   "news/ai-security/attackers-ai-agents-found-a-zero-day-in-medical-imaging-software-and-gained-root-access": {
     "slug": "news/ai-security/attackers-ai-agents-found-a-zero-day-in-medical-imaging-software-and-gained-root-access",
     "meta_description": "Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label , an open-source medical imaging server,...",
@@ -8525,6 +8532,13 @@
     "agent_callout": "",
     "generated_at": "2026-09-30T02:44:19.831400+00:00"
   },
+  "news/ai-security/critical-mongodb-ops-manager-flaw-lets-unauthenticated-attackers-reset-admin-passwords": {
+    "slug": "news/ai-security/critical-mongodb-ops-manager-flaw-lets-unauthenticated-attackers-reset-admin-passwords",
+    "meta_description": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords\",\n  \"description\": \"A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global...\",\n  \"datePublished\": \"2026-12-29T03:49:40.896834+00:00\",\n  \"dateModified\": \"2026-12-29T03:49:40.896834+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-29T03:50:18.305242+00:00"
+  },
   "news/ai-security/critical-n8n-flaw-cvss-9-9-enables-arbitrary-code-execution-across-thousands-of-instances": {
     "slug": "news/ai-security/critical-n8n-flaw-cvss-9-9-enables-arbitrary-code-execution-across-thousands-of-instances",
     "meta_description": "Dec 23, 2025 Ravie Lakshmanan Vulnerability / Workflow Automation A critical security vulnerability has been disclosed in the n8n workflow...",
@@ -9021,6 +9035,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Dismantling Defenses: Trump 2.0 Cyber Year in Review\",\n  \"description\": \"The Trump administration has pursued a staggering range of policy pivots this past year that threaten to weaken the nation’s ability and...\",\n  \"datePublished\": \"2025-12-21T00:03:13.306532+00:00\",\n  \"dateModified\": \"2025-12-21T00:03:13.306532+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://krebsonsecurity.com/2025/12/dismantling-defenses-trump-2-0-cyber-year-in-review\"\n  },\n  \"url\": \"https://krebsonsecurity.com/2025/12/dismantling-defenses-trump-2-0-cyber-year-in-review\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:18:02.185214+00:00"
+  },
+  "news/ai-security/dnssec-flaw-let-attackers-trick-major-dns-resolvers-into-authenticating-forged-answers": {
+    "slug": "news/ai-security/dnssec-flaw-let-attackers-trick-major-dns-resolvers-into-authenticating-forged-answers",
+    "meta_description": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers\",\n  \"description\": \"A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for...\",\n  \"datePublished\": \"2026-12-29T03:49:42.533008+00:00\",\n  \"dateModified\": \"2026-12-29T03:49:42.533008+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-29T03:50:17.540748+00:00"
   },
   "news/ai-security/docker-cve-2026-34040-lets-attackers-bypass-authorization-and-gain-host-access": {
     "slug": "news/ai-security/docker-cve-2026-34040-lets-attackers-bypass-authorization-and-gain-host-access",
@@ -10855,6 +10876,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Grafana GitHub Token Breach Led to Codebase Download and Extortion Attempt\",\n  \"description\": \"Ravie Lakshmanan May 17, 2026 Data Breach / Cybercrime Grafana has disclosed that an \\\"unauthorized party\\\" obtained a token that granted them the...\",\n  \"datePublished\": \"2026-05-17T16:12:22.285731+00:00\",\n  \"dateModified\": \"2026-05-17T16:12:22.285731+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/05/grafana-github-token-breach-led-to.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/05/grafana-github-token-breach-led-to.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-05-17T16:13:24.764114+00:00"
+  },
+  "news/ai-security/grafana-patches-critical-sql-expressions-flaw-that-could-let-viewers-execute-arbitrary-code": {
+    "slug": "news/ai-security/grafana-patches-critical-sql-expressions-flaw-that-could-let-viewers-execute-arbitrary-code",
+    "meta_description": "Grafana Labs has patched a critical vulnerability in Grafana , its monitoring and dashboard software, that could crash a server and \"could be used...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code\",\n  \"description\": \"Grafana Labs has patched a critical vulnerability in Grafana , its monitoring and dashboard software, that could crash a server and \\\"could be used...\",\n  \"datePublished\": \"2026-12-29T03:49:41.459296+00:00\",\n  \"dateModified\": \"2026-12-29T03:49:41.459296+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/grafana-patches-critical-sql.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/grafana-patches-critical-sql.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-29T03:50:17.929100+00:00"
   },
   "news/ai-security/grafana-patches-cvss-10-0-scim-flaw-enabling-impersonation-and-privilege-escalation": {
     "slug": "news/ai-security/grafana-patches-cvss-10-0-scim-flaw-enabling-impersonation-and-privilege-escalation",
@@ -15692,6 +15720,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"New VVS Stealer Malware Targets Discord Accounts via Obfuscated Python Code\",\n  \"description\": \"Jan 05, 2026 Ravie Lakshmanan Threat Intelligence / Windows Security Cybersecurity researchers have disclosed details of a new Python-based...\",\n  \"datePublished\": \"2026-01-05T12:15:13.082693+00:00\",\n  \"dateModified\": \"2026-01-05T12:15:13.082693+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/01/new-vvs-stealer-malware-targets-discord.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/01/new-vvs-stealer-malware-targets-discord.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:18:03.252164+00:00"
+  },
+  "news/ai-security/new-wa-sync-malware-steals-whatsapp-web-sessions-browser-cookies-and-saved-passwords": {
+    "slug": "news/ai-security/new-wa-sync-malware-steals-whatsapp-web-sessions-browser-cookies-and-saved-passwords",
+    "meta_description": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords\",\n  \"description\": \"Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the...\",\n  \"datePublished\": \"2026-12-29T03:49:40.404120+00:00\",\n  \"dateModified\": \"2026-12-29T03:49:40.404120+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-29T03:50:16.700546+00:00"
   },
   "news/ai-security/new-wave-of-dprk-attacks-uses-ai-inserted-npm-malware-fake-firms-and-rats": {
     "slug": "news/ai-security/new-wave-of-dprk-attacks-uses-ai-inserted-npm-malware-fake-firms-and-rats",
