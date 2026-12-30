@@ -7209,6 +7209,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-09T05:40:00.063909+00:00"
   },
+  "news/ai-security/build-a-cryptographic-inventory-with-cryptogrep": {
+    "slug": "news/ai-security/build-a-cryptographic-inventory-with-cryptogrep",
+    "meta_description": "Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses. Today we’re releasing...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Build a cryptographic inventory with Cryptogrep\",\n  \"description\": \"Before you can migrate to post-quantum cryptography, you need to know which cryptographic algorithms your code uses. Today we’re releasing...\",\n  \"datePublished\": \"2026-12-30T17:34:53.640042+00:00\",\n  \"dateModified\": \"2026-12-30T17:34:53.640042+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing\"\n  },\n  \"url\": \"https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-30T17:35:29.907483+00:00"
+  },
   "news/ai-security/building-a-high-impact-tier-1-the-3-steps-cisos-must-follow": {
     "slug": "news/ai-security/building-a-high-impact-tier-1-the-3-steps-cisos-must-follow",
     "meta_description": "Every CISO knows the uncomfortable truth about their Security Operations Center: the people most responsible for catching threats in real time are...",
@@ -7817,6 +7824,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"CISA Admin Leaked AWS GovCloud Keys on Github\",\n  \"description\": \"Until this past weekend, a contractor for the Cybersecurity &amp; Infrastructure Security Agency (CISA) maintained a public GitHub repository that...\",\n  \"datePublished\": \"2026-05-23T04:02:11.035863+00:00\",\n  \"dateModified\": \"2026-05-23T04:02:11.035863+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://krebsonsecurity.com/2026/05/cisa-admin-leaked-aws-govcloud-keys-on-github\"\n  },\n  \"url\": \"https://krebsonsecurity.com/2026/05/cisa-admin-leaked-aws-govcloud-keys-on-github\"\n}",
     "agent_callout": "",
     "generated_at": "2026-05-23T04:03:06.419488+00:00"
+  },
+  "news/ai-security/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day": {
+    "slug": "news/ai-security/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day",
+    "meta_description": "The US cybersecurity agency CISA is instructing federal agencies to immediately patch an exploited ServiceNow vulnerability.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day\",\n  \"description\": \"The US cybersecurity agency CISA is instructing federal agencies to immediately patch an exploited ServiceNow vulnerability.\",\n  \"datePublished\": \"2026-12-30T17:34:52.687899+00:00\",\n  \"dateModified\": \"2026-12-30T17:34:52.687899+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day\"\n  },\n  \"url\": \"https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-30T17:35:30.307759+00:00"
   },
   "news/ai-security/cisa-confirms-active-exploitation-of-filezen-cve-2026-25108-vulnerability": {
     "slug": "news/ai-security/cisa-confirms-active-exploitation-of-filezen-cve-2026-25108-vulnerability",
@@ -8643,6 +8657,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Critical SonicWall Vulnerability Exploited Days After Disclosure\",\n  \"description\": \"CVE-2026-102255 is a pre-authenticated SSRF flaw that could allow attackers to perform unauthorized operations. By Ionut Arghire | October 12,...\",\n  \"datePublished\": \"2026-10-13T04:39:47.871185+00:00\",\n  \"dateModified\": \"2026-10-13T04:39:47.871185+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/critical-sonicwall-vulnerability-exploited-days-after-disclosure\"\n  },\n  \"url\": \"https://www.securityweek.com/critical-sonicwall-vulnerability-exploited-days-after-disclosure\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-13T04:40:54.187569+00:00"
+  },
+  "news/ai-security/critical-trellix-vulnerabilities-linked-to-zero-day-attacks": {
+    "slug": "news/ai-security/critical-trellix-vulnerabilities-linked-to-zero-day-attacks",
+    "meta_description": "The Canadian Centre for Cyber Security on Tuesday warned organizations about vulnerabilities affecting Trellix HX appliances, highlighting reports...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Critical Trellix Vulnerabilities Linked to Zero-Day Attacks\",\n  \"description\": \"The Canadian Centre for Cyber Security on Tuesday warned organizations about vulnerabilities affecting Trellix HX appliances, highlighting reports...\",\n  \"datePublished\": \"2026-12-30T17:34:53.291646+00:00\",\n  \"dateModified\": \"2026-12-30T17:34:53.291646+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks\"\n  },\n  \"url\": \"https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-30T17:35:28.925050+00:00"
   },
   "news/ai-security/critical-unpatched-flaw-leaves-hugging-face-lerobot-open-to-unauthenticated-rce": {
     "slug": "news/ai-security/critical-unpatched-flaw-leaves-hugging-face-lerobot-open-to-unauthenticated-rce",
@@ -20320,6 +20341,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-13T06:16:02.984196+00:00"
   },
+  "news/ai-security/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk": {
+    "slug": "news/ai-security/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk",
+    "meta_description": "Japanese insurance giant Sompo says more than 27 million customer records might have been compromised in a data breach involving third-party...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk\",\n  \"description\": \"Japanese insurance giant Sompo says more than 27 million customer records might have been compromised in a data breach involving third-party...\",\n  \"datePublished\": \"2026-12-30T17:34:52.251420+00:00\",\n  \"dateModified\": \"2026-12-30T17:34:52.251420+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk\"\n  },\n  \"url\": \"https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-30T17:35:30.683543+00:00"
+  },
   "news/ai-security/vercel-breach-tied-to-context-ai-hack-exposes-limited-customer-credentials": {
     "slug": "news/ai-security/vercel-breach-tied-to-context-ai-hack-exposes-limited-customer-credentials",
     "meta_description": "Ravie Lakshmanan Apr 20, 2026 Cloud Security / Data Breach Web infrastructure provider Vercel has disclosed a security breach that allows bad...",
@@ -20375,6 +20403,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"VolkLocker Ransomware Exposed by Hard-Coded Master Key Allowing Free Decryption\",\n  \"description\": \"Dec 15, 2025 Ravie Lakshmanan Ransomware / Cybercrime The pro-Russian hacktivist group known as CyberVolk (aka GLORIAMIST) has resurfaced with a...\",\n  \"datePublished\": \"2025-12-16T00:03:28.161133+00:00\",\n  \"dateModified\": \"2025-12-16T00:03:28.161133+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2025/12/volklocker-ransomware-exposed-by-hard.html\"\n  },\n  \"url\": \"https://thehackernews.com/2025/12/volklocker-ransomware-exposed-by-hard.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:36.638665+00:00"
+  },
+  "news/ai-security/voya-financial-discloses-data-breach-impacting-thousands": {
+    "slug": "news/ai-security/voya-financial-discloses-data-breach-impacting-thousands",
+    "meta_description": "US financial services giant Voya Financial has disclosed a cyberattack that resulted in the theft of financial advisors’ personal information.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Voya Financial Discloses Data Breach Impacting Thousands\",\n  \"description\": \"US financial services giant Voya Financial has disclosed a cyberattack that resulted in the theft of financial advisors’ personal information.\",\n  \"datePublished\": \"2026-12-30T17:34:52.966012+00:00\",\n  \"dateModified\": \"2026-12-30T17:34:52.966012+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands\"\n  },\n  \"url\": \"https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-30T17:35:29.440678+00:00"
   },
   "news/ai-security/vulnerabilities-in-car-anti-theft-device": {
     "slug": "news/ai-security/vulnerabilities-in-car-anti-theft-device",
