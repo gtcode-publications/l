@@ -5333,6 +5333,13 @@
     "agent_callout": "",
     "generated_at": "2025-11-17T16:58:42.457187+00:00"
   },
+  "news/ai-security/548-linux-kernel-cves-land-in-one-day-led-by-14-year-old-local-kernel-memory-read-vulnerability": {
+    "slug": "news/ai-security/548-linux-kernel-cves-land-in-one-day-led-by-14-year-old-local-kernel-memory-read-vulnerability",
+    "meta_description": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability\",\n  \"description\": \"The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a...\",\n  \"datePublished\": \"2026-12-30T00:26:12.413326+00:00\",\n  \"dateModified\": \"2026-12-30T00:26:12.413326+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-30T00:26:54.986532+00:00"
+  },
   "news/ai-security/83-of-ivanti-epmm-exploits-linked-to-single-ip-on-bulletproof-hosting-infrastructure": {
     "slug": "news/ai-security/83-of-ivanti-epmm-exploits-linked-to-single-ip-on-bulletproof-hosting-infrastructure",
     "meta_description": "A significant chunk of the exploitation attempts targeting a newly disclosed security flaw in Ivanti Endpoint Manager Mobile (EPMM) can be traced...",
@@ -5710,6 +5717,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI and Voter Engagement\",\n  \"description\": \"Social media has been a familiar, even mundane, part of life for nearly two decades. It can be easy to forget it was not always that way.\",\n  \"datePublished\": \"2026-02-13T06:40:00.005313+00:00\",\n  \"dateModified\": \"2026-02-13T06:40:00.005313+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2025/11/ai-and-voter-engagement.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2025/11/ai-and-voter-engagement.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-02-13T06:41:58.040121+00:00"
+  },
+  "news/ai-security/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe": {
+    "slug": "news/ai-security/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe",
+    "meta_description": "More than 130 organizations in the aerospace and defense sectors in the US and Europe were targeted in an AI-assisted campaign, Hunt.io reports.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe\",\n  \"description\": \"More than 130 organizations in the aerospace and defense sectors in the US and Europe were targeted in an AI-assisted campaign, Hunt.io reports.\",\n  \"datePublished\": \"2026-12-30T00:26:14.219710+00:00\",\n  \"dateModified\": \"2026-12-30T00:26:14.219710+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe\"\n  },\n  \"url\": \"https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-30T00:26:53.002238+00:00"
   },
   "news/ai-security/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million": {
     "slug": "news/ai-security/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million",
@@ -6263,6 +6277,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Anthropic’s Fable 5 Model Jailbroken Within Days\",\n  \"description\": \"Fable 5 is the supposed safe version of Anthropic’s Mythos Preview, with guardrails to ensure that it can’t be used to create cyberattacks.\",\n  \"datePublished\": \"2026-06-27T03:43:13.028793+00:00\",\n  \"dateModified\": \"2026-06-27T03:43:13.028793+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/06/anthropics-fable-5-model-jailbroken-within-days.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/06/anthropics-fable-5-model-jailbroken-within-days.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-06-27T03:44:13.124319+00:00"
+  },
+  "news/ai-security/anthropics-offer-to-fund-biology-research": {
+    "slug": "news/ai-security/anthropics-offer-to-fund-biology-research",
+    "meta_description": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Anthropic’s Offer to Fund Biology Research\",\n  \"description\": \"This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced...\",\n  \"datePublished\": \"2026-12-30T00:26:13.740635+00:00\",\n  \"dateModified\": \"2026-12-30T00:26:13.740635+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-30T00:26:55.853197+00:00"
   },
   "news/ai-security/anthropics-project-glasswing-update": {
     "slug": "news/ai-security/anthropics-project-glasswing-update",
@@ -17163,6 +17184,13 @@
     "agent_callout": "",
     "generated_at": "2026-06-04T05:12:51.968219+00:00"
   },
+  "news/ai-security/redis-confirms-stolen-credentials-were-used-to-gain-unauthorized-access-after-breach": {
+    "slug": "news/ai-security/redis-confirms-stolen-credentials-were-used-to-gain-unauthorized-access-after-breach",
+    "meta_description": "Swati Khandelwal Dec 23, 2026 Cloud Security / Data Breach Credentials exposed in last week's breach of Redis's development systems have been used...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach\",\n  \"description\": \"Swati Khandelwal Dec 23, 2026 Cloud Security / Data Breach Credentials exposed in last week's breach of Redis's development systems have been used...\",\n  \"datePublished\": \"2026-12-30T00:26:12.859998+00:00\",\n  \"dateModified\": \"2026-12-30T00:26:12.859998+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-30T00:26:55.389374+00:00"
+  },
   "news/ai-security/redis-development-systems-hacked-customer-data-exposed": {
     "slug": "news/ai-security/redis-development-systems-hacked-customer-data-exposed",
     "meta_description": "On Wednesday, Redis (Remote Dictionary Server), one of the most widely used databases, confirmed it has fallen victim to a cyberattack.",
@@ -21124,6 +21152,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Why Data Security and Privacy Need to Start in Code\",\n  \"description\": \"AI-assisted coding and AI app generation platforms have created an unprecedented surge in software development. Companies are now facing rapid...\",\n  \"datePublished\": \"2025-12-17T00:03:11.903456+00:00\",\n  \"dateModified\": \"2025-12-17T00:03:11.903456+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2025/12/why-data-security-and-privacy-need-to.html\"\n  },\n  \"url\": \"https://thehackernews.com/2025/12/why-data-security-and-privacy-need-to.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:58.547833+00:00"
+  },
+  "news/ai-security/why-helpdesk-verification-has-to-work-both-ways": {
+    "slug": "news/ai-security/why-helpdesk-verification-has-to-work-both-ways",
+    "meta_description": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Why Helpdesk Verification Has to Work Both Ways\",\n  \"description\": \"A Teams message arrives from \\\"IT Service Desk.\\\" Teams marks the sender as external, but the request sounds routine. There's a problem with the...\",\n  \"datePublished\": \"2026-12-30T00:26:13.301424+00:00\",\n  \"dateModified\": \"2026-12-30T00:26:13.301424+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-30T00:26:53.496925+00:00"
   },
   "news/ai-security/why-it-admins-choose-samsung-for-mobile-security": {
     "slug": "news/ai-security/why-it-admins-choose-samsung-for-mobile-security",
