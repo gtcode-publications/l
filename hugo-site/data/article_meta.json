@@ -6264,6 +6264,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-05T01:06:28.701130+00:00"
   },
+  "news/ai-security/anthropic-says-open-source-maintainers-patched-21337-flaws-found-by-its-ai-scanner": {
+    "slug": "news/ai-security/anthropic-says-open-source-maintainers-patched-21337-flaws-found-by-its-ai-scanner",
+    "meta_description": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner\",\n  \"description\": \"Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported...\",\n  \"datePublished\": \"2026-12-30T21:48:31.772333+00:00\",\n  \"dateModified\": \"2026-12-30T21:48:31.772333+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-30T21:49:08.004740+00:00"
+  },
   "news/ai-security/anthropic-warns-small-ai-models-could-soon-form-self-propagating-iot-botnets": {
     "slug": "news/ai-security/anthropic-warns-small-ai-models-could-soon-form-self-propagating-iot-botnets",
     "meta_description": "Ravie Lakshmanan Oct 13, 2026 Artificial Intelligence / IoT Security Small artificial intelligence (AI) models may be months away from developing...",
@@ -11198,6 +11205,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Hijack Blender 3D Assets to Deploy StealC V2 Data-Stealing Malware\",\n  \"description\": \"Nov 25, 2025 Ravie Lakshmanan Malware / Browser Security Cybersecurity researchers have disclosed details of a new campaign that has leveraged...\",\n  \"datePublished\": \"2025-11-25T12:00:08.061671+00:00\",\n  \"dateModified\": \"2025-11-25T12:00:08.061671+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2025/11/hackers-hijack-blender-3d-assets-to.html\"\n  },\n  \"url\": \"https://thehackernews.com/2025/11/hackers-hijack-blender-3d-assets-to.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:21.628328+00:00"
+  },
+  "news/ai-security/hackers-plant-card-skimming-loaders-on-300-payment-pages-including-tax-and-social-security-portals": {
+    "slug": "news/ai-security/hackers-plant-card-skimming-loaders-on-300-payment-pages-including-tax-and-social-security-portals",
+    "meta_description": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals\",\n  \"description\": \"The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part...\",\n  \"datePublished\": \"2026-12-30T21:48:32.564919+00:00\",\n  \"dateModified\": \"2026-12-30T21:48:32.564919+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-30T21:49:09.003342+00:00"
   },
   "news/ai-security/hackers-probe-newly-disclosed-flaws-in-copeland-refrigeration-controllers": {
     "slug": "news/ai-security/hackers-probe-newly-disclosed-flaws-in-copeland-refrigeration-controllers",
@@ -16554,6 +16568,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-08T05:23:47.211958+00:00"
   },
+  "news/ai-security/papercut-warns-of-active-exploitation-of-multiple-unpatched-flaws-in-internet-facing-ng-mf-servers": {
+    "slug": "news/ai-security/papercut-warns-of-active-exploitation-of-multiple-unpatched-flaws-in-internet-facing-ng-mf-servers",
+    "meta_description": "Ravie Lakshmanan Dec 24, 2026 Cyber Attacks / Vulnerability PaperCut has warned that threat actors are actively exploiting multiple zero-day...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers\",\n  \"description\": \"Ravie Lakshmanan Dec 24, 2026 Cyber Attacks / Vulnerability PaperCut has warned that threat actors are actively exploiting multiple zero-day...\",\n  \"datePublished\": \"2026-12-30T21:48:32.139304+00:00\",\n  \"dateModified\": \"2026-12-30T21:48:32.139304+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-30T21:49:08.502469+00:00"
+  },
   "news/ai-security/parallels-desktop-flaw-lets-non-admin-mac-users-gain-root-but-intel-macs-can-t-install-fix": {
     "slug": "news/ai-security/parallels-desktop-flaw-lets-non-admin-mac-users-gain-root-but-intel-macs-can-t-install-fix",
     "meta_description": "Parallels Desktop for Mac has a flaw that lets an ordinary local account run code as root, the highest level of access on a Mac, software company...",
@@ -19396,6 +19417,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-08T19:08:58.820870+00:00"
   },
+  "news/ai-security/threatsday-signal-tip-line-hijack-malicious-ai-model-repo-83-country-botnet-and-17-more-stories": {
+    "slug": "news/ai-security/threatsday-signal-tip-line-hijack-malicious-ai-model-repo-83-country-botnet-and-17-more-stories",
+    "meta_description": "Ravie Lakshmanan Dec 24, 2026 Hacking News / Cybersecurity A few government websites in Australia are getting Christmas off.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories\",\n  \"description\": \"Ravie Lakshmanan Dec 24, 2026 Hacking News / Cybersecurity A few government websites in Australia are getting Christmas off.\",\n  \"datePublished\": \"2026-12-30T21:48:32.999406+00:00\",\n  \"dateModified\": \"2026-12-30T21:48:32.999406+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-30T21:49:07.518024+00:00"
+  },
   "news/ai-security/three-flaws-in-anthropic-mcp-git-server-enable-file-access-and-code-execution": {
     "slug": "news/ai-security/three-flaws-in-anthropic-mcp-git-server-enable-file-access-and-code-execution",
     "meta_description": "Ravie Lakshmanan Jan 20, 2026 Vulnerability / Artificial Intelligence A set of three security vulnerabilities has been disclosed in mcp-server-git...",
@@ -21362,6 +21390,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Wireshark 4.6.9 Released, (Sun, Sep 27th)\",\n  \"description\": \"Published : 2026-09-27. Last Updated : 2026-09-27 15:04:49 UTC by Didier Stevens (Version: 1) 0 comment(s) Wireshark release 4.6.\",\n  \"datePublished\": \"2026-10-05T04:38:18.636157+00:00\",\n  \"dateModified\": \"2026-10-05T04:38:18.636157+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33372\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33372\"\n}",
     "agent_callout": "",
     "generated_at": "2026-10-05T04:39:28.612068+00:00"
+  },
+  "news/ai-security/wireshark-s-process-metadata-capture-wed-dec-23rd": {
+    "slug": "news/ai-security/wireshark-s-process-metadata-capture-wed-dec-23rd",
+    "meta_description": "Published : 2026-12-23. Last Updated : 2026-12-23 08:24:03 UTC by Didier Stevens (Version: 1) 2 comment(s) Wireshark has a new feature: process...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Wireshark's Process Metadata Capture, (Wed, Dec 23rd)\",\n  \"description\": \"Published : 2026-12-23. Last Updated : 2026-12-23 08:24:03 UTC by Didier Stevens (Version: 1) 2 comment(s) Wireshark has a new feature: process...\",\n  \"datePublished\": \"2026-12-30T21:48:31.366342+00:00\",\n  \"dateModified\": \"2026-12-30T21:48:31.366342+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://isc.sans.edu/diary/rss/33650\"\n  },\n  \"url\": \"https://isc.sans.edu/diary/rss/33650\"\n}",
+    "agent_callout": "",
+    "generated_at": "2026-12-30T21:49:06.994429+00:00"
   },
   "news/ai-security/wirte-leverages-ashenloader-sideloading-to-install-the-ashtag-espionage-backdoor": {
     "slug": "news/ai-security/wirte-leverages-ashenloader-sideloading-to-install-the-ashtag-espionage-backdoor",
