@@ -314,6 +314,13 @@
     "agent_callout": "",
     "generated_at": "2026-11-08T05:50:27.537407+00:00"
   },
+  "news/ai-research/agentic-resource-discovery-1-0-and-banyan-connecting-agents-to-the-world-s-open-data": {
+    "slug": "news/ai-research/agentic-resource-discovery-1-0-and-banyan-connecting-agents-to-the-world-s-open-data",
+    "meta_description": "TL;DR: Agentic Resource Discovery (ARD) 1.0 and the Open Knowledge Format (OKF) give agents a standard way to find and use data.",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data\",\n  \"description\": \"TL;DR: Agentic Resource Discovery (ARD) 1.0 and the Open Knowledge Format (OKF) give agents a standard way to find and use data.\",\n  \"datePublished\": \"2027-01-01T18:13:09.030907+00:00\",\n  \"dateModified\": \"2027-01-01T18:13:09.030907+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://huggingface.co/blog/agentic-resource-discovery\"\n  },\n  \"url\": \"https://huggingface.co/blog/agentic-resource-discovery\"\n}",
+    "agent_callout": "",
+    "generated_at": "2027-01-01T18:13:30.680776+00:00"
+  },
   "news/ai-research/agentic-resource-discovery-let-agents-search": {
     "slug": "news/ai-research/agentic-resource-discovery-let-agents-search",
     "meta_description": "If you build with agents today, you probably know three protocols. MCP gives agents a standard way to call tools. Skills give agents a way of...",
@@ -397,6 +404,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Gemini 3 Deep Think: Advancing science, research and engineering\",\n  \"description\": \"Today, we’re releasing a major upgrade to Gemini 3 Deep Think , our specialized reasoning mode, built to push the frontier of intelligence and...\",\n  \"datePublished\": \"2026-02-17T00:39:33.816337+00:00\",\n  \"dateModified\": \"2026-02-17T00:39:33.816337+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://deepmind.google/blog/gemini-3-deep-think-advancing-science-research-and-engineering\"\n  },\n  \"url\": \"https://deepmind.google/blog/gemini-3-deep-think-advancing-science-research-and-engineering\"\n}",
     "agent_callout": "",
     "generated_at": "2026-02-17T00:40:07.336774+00:00"
+  },
+  "news/ai-research/ai-powered-approach-could-unlock-more-powerful-magnets-for-fusion-energy": {
+    "slug": "news/ai-research/ai-powered-approach-could-unlock-more-powerful-magnets-for-fusion-energy",
+    "meta_description": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"AI-powered approach could unlock more powerful magnets for fusion energy\",\n  \"description\": \"MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion...\",\n  \"datePublished\": \"2027-01-01T18:13:08.447699+00:00\",\n  \"dateModified\": \"2027-01-01T18:13:08.447699+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231\"\n  },\n  \"url\": \"https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231\"\n}",
+    "agent_callout": "",
+    "generated_at": "2027-01-01T18:13:30.247105+00:00"
   },
   "news/ai-research/ai-system-learns-to-keep-warehouse-robot-traffic-running-smoothly": {
     "slug": "news/ai-research/ai-system-learns-to-keep-warehouse-robot-traffic-running-smoothly",
@@ -6278,6 +6292,13 @@
     "agent_callout": "",
     "generated_at": "2026-10-14T05:08:02.930101+00:00"
   },
+  "news/ai-security/anthropics-222-cryptography-research-results": {
+    "slug": "news/ai-security/anthropics-222-cryptography-research-results",
+    "meta_description": "Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Anthropic’s 222 Cryptography Research Results\",\n  \"description\": \"Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very...\",\n  \"datePublished\": \"2027-01-01T18:12:53.047531+00:00\",\n  \"dateModified\": \"2027-01-01T18:12:53.047531+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html\"\n  },\n  \"url\": \"https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2027-01-01T18:13:28.206578+00:00"
+  },
   "news/ai-security/anthropics-fable-5-model-jailbroken-within-days": {
     "slug": "news/ai-security/anthropics-fable-5-model-jailbroken-within-days",
     "meta_description": "Fable 5 is the supposed safe version of Anthropic’s Mythos Preview, with guardrails to ensure that it can’t be used to create cyberattacks.",
@@ -6718,6 +6739,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Attackers Don't Just Send Phishing Emails. They Weaponize Your SOC's Workload\",\n  \"description\": \"The most dangerous phishing campaigns aren’t just designed to fool employees. Many are designed to exhaust the analysts investigating them.\",\n  \"datePublished\": \"2026-03-12T22:15:15.934333+00:00\",\n  \"dateModified\": \"2026-03-12T22:15:15.934333+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/03/attackers-dont-just-send-phishing.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/03/attackers-dont-just-send-phishing.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-12T22:16:19.401643+00:00"
+  },
+  "news/ai-security/attackers-exploit-3-critical-trellix-hx-flaws-including-a-cvss-10-0-command-execution-flaw": {
+    "slug": "news/ai-security/attackers-exploit-3-critical-trellix-hx-flaws-including-a-cvss-10-0-command-execution-flaw",
+    "meta_description": "Ravie Lakshmanan Dec 24, 2026 Zero-Day / Vulnerability Multiple security vulnerabilities impacting Trellix HX appliances have come under active...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw\",\n  \"description\": \"Ravie Lakshmanan Dec 24, 2026 Zero-Day / Vulnerability Multiple security vulnerabilities impacting Trellix HX appliances have come under active...\",\n  \"datePublished\": \"2027-01-01T18:12:51.991004+00:00\",\n  \"dateModified\": \"2027-01-01T18:12:51.991004+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2027-01-01T18:13:28.792967+00:00"
   },
   "news/ai-security/attackers-exploit-ahsaycbs-flaws-to-deploy-xmrig-miners-disguised-as-microsoft-edge": {
     "slug": "news/ai-security/attackers-exploit-ahsaycbs-flaws-to-deploy-xmrig-miners-disguised-as-microsoft-edge",
@@ -11178,6 +11206,13 @@
     "agent_callout": "",
     "generated_at": "2026-12-26T00:44:33.155675+00:00"
   },
+  "news/ai-security/hackers-exploit-two-quantum-catdv-zero-days-to-create-admin-accounts-and-write-files": {
+    "slug": "news/ai-security/hackers-exploit-two-quantum-catdv-zero-days-to-create-admin-accounts-and-write-files",
+    "meta_description": "Ravie Lakshmanan Dec 24, 2026 Web Security / Cyber Attacks The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files\",\n  \"description\": \"Ravie Lakshmanan Dec 24, 2026 Web Security / Cyber Attacks The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added...\",\n  \"datePublished\": \"2027-01-01T18:12:52.651433+00:00\",\n  \"dateModified\": \"2027-01-01T18:12:52.651433+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2027-01-01T18:13:29.753802+00:00"
+  },
   "news/ai-security/hackers-exploiting-triofox-flaw-to-install-remote-access-tools-via-antivirus-feature": {
     "slug": "news/ai-security/hackers-exploiting-triofox-flaw-to-install-remote-access-tools-via-antivirus-feature",
     "meta_description": "Hackers are actively exploiting a Triofox vulnerability (CVE-2025-12480) to install remote access tools by abusing the antivirus feature, according to M...",
@@ -14930,6 +14965,13 @@
     "agent_callout": "",
     "generated_at": "2026-03-09T05:31:15.295135+00:00"
   },
+  "news/ai-security/microsoft-warns-of-unpatched-smb-flaw-that-defeats-signing-in-windows-11-and-windows-server": {
+    "slug": "news/ai-security/microsoft-warns-of-unpatched-smb-flaw-that-defeats-signing-in-windows-11-and-windows-server",
+    "meta_description": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server\",\n  \"description\": \"Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with...\",\n  \"datePublished\": \"2027-01-01T18:12:52.344578+00:00\",\n  \"dateModified\": \"2027-01-01T18:12:52.344578+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2027-01-01T18:13:29.209827+00:00"
+  },
   "news/ai-security/microsoft-warns-of-whatsapp-delivered-vbs-malware-hijacking-windows-via-uac-bypass": {
     "slug": "news/ai-security/microsoft-warns-of-whatsapp-delivered-vbs-malware-hijacking-windows-via-uac-bypass",
     "meta_description": "Ravie Lakshmanan Apr 01, 2026 Social Engineering / Malware Microsoft is calling attention to a new campaign that has leveraged WhatsApp messages...",
@@ -17386,6 +17428,13 @@
     "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Researchers Uncover 30+ Flaws in AI Coding Tools Enabling Data Theft and RCE Attacks\",\n  \"description\": \"Dec 06, 2025 Ravie Lakshmanan AI Security / Vulnerability Over 30 security vulnerabilities have been disclosed in various artificial intelligence...\",\n  \"datePublished\": \"2025-12-07T00:03:07.411869+00:00\",\n  \"dateModified\": \"2025-12-07T00:03:07.411869+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2025/12/researchers-uncover-30-flaws-in-ai.html\"\n  },\n  \"url\": \"https://thehackernews.com/2025/12/researchers-uncover-30-flaws-in-ai.html\"\n}",
     "agent_callout": "",
     "generated_at": "2026-03-10T00:17:33.372344+00:00"
+  },
+  "news/ai-security/researchers-uncover-40-hugging-face-repositories-used-to-test-attacks-on-ai-infrastructure": {
+    "slug": "news/ai-security/researchers-uncover-40-hugging-face-repositories-used-to-test-attacks-on-ai-infrastructure",
+    "meta_description": "Ravie Lakshmanan Dec 24, 2026 Cloud Security / Vulnerability Cybersecurity researchers have disclosed details of a coordinated campaign that's...",
+    "json_ld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"NewsArticle\",\n  \"headline\": \"Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure\",\n  \"description\": \"Ravie Lakshmanan Dec 24, 2026 Cloud Security / Vulnerability Cybersecurity researchers have disclosed details of a coordinated campaign that's...\",\n  \"datePublished\": \"2027-01-01T18:12:51.504437+00:00\",\n  \"dateModified\": \"2027-01-01T18:12:51.504437+00:00\",\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"GTCode\",\n    \"logo\": {\n      \"@type\": \"ImageObject\",\n      \"url\": \"https://gtcode.com/apple-touch-icon.png\"\n    }\n  },\n  \"mainEntityOfPage\": {\n    \"@type\": \"WebPage\",\n    \"@id\": \"https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html\"\n  },\n  \"url\": \"https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html\"\n}",
+    "agent_callout": "",
+    "generated_at": "2027-01-01T18:13:27.738490+00:00"
   },
   "news/ai-security/researchers-uncover-73-fake-vs-code-extensions-delivering-glassworm-v2-malware": {
     "slug": "news/ai-security/researchers-uncover-73-fake-vs-code-extensions-delivering-glassworm-v2-malware",
